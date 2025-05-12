@@ -22,3 +22,26 @@ python -m pip install -r requirements.txt
 
 python app.py
 
+
+
+## Git Hub
+
+```
+git clone git@github.com:GTMGRADE/cleaning_service.git
+
+## Code commit to development branch
+git status
+git add .
+# change the comments based on your code 
+git commit -m "Latest changes"
+git push 
+
+# to check the branch where code is pointing to 
+
+# one time to get the branches 
+git fetch origin 
+
+# to list all the branches 
+git branch 
+
+``` 
