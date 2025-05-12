@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Profiles</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <h1>User Profiles Management</h1>
+        <div>
+            <a href="{{ url_for('suspend_profile.view_suspended') }}">Suspended Profiles</a>
+            <a href="{{ url_for('user_admin_dashboard.dashboard') }}">Back to Dashboard</a>
+        </div>
+    </div>
+
+    <div class="flash-container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash-message {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+    </div>
+
+    <!-- Add below the flash messages -->
+    <div class="welcome-title">
+        <h1>Profiles:</h1>
+    </div>
+
+    <form class="search-bar" method="GET" action="{{ url_for('search_profile.search_profiles') }}">
+        <input type="text" name="query" placeholder="Enter profile ID/role" value="{{ query or '' }}">
+        <button type="submit">Search</button>
+    </form>
+
+    <div class="profiles-container centered-container">
+        {% if profiles %}
+            <div class="profile-grid">
+                {% for profile in profiles %}
+                    <div class="profile-card hover-grow">
+                        <div class="profile-header">
+                            <h3>{{ profile.role|title }} Profile</h3>
+                            <span class="profile-id">ID: {{ profile.id }}</span>
+                        </div>
+                        <div class="profile-details">
+                            <p><strong>Account:</strong> {{ profile.username }} ({{ profile.email }})</p>
+                            <p><strong>Description:</strong> {{ profile.description or 'No description' }}</p>
+                            <p><strong>Status:</strong> 
+                                {% if profile.account_status == 'suspended' %}
+                                    <span class="suspended-label">Account Suspended</span>
+                                {% else %}
+                                    <span class="{% if profile.status == 'suspended' %}suspended-label{% endif %}">
+                                        {{ profile.status|title }}
+                                    </span>
+                                {% endif %}
+                            </p>
+                        </div>
+                        <div class="profile-actions spaced-buttons">
+                            <a href="{{ url_for('admin_update_profile.render_update_profile', profile_id=profile.id) }}" 
+                               class="update-btn">Update</a>
+                            
+                            <!-- Only show suspend/unsuspend if account is active -->
+                            {% if profile.account_status != 'suspended' %}
+                                <form method="POST" action="{{ url_for('suspend_profile.toggle_status', profile_id=profile.id) }}">
+                                    <button type="submit" class="{% if profile.status == 'active' %}suspend-btn{% else %}unsuspend-btn{% endif %}">
+                                        {% if profile.status == 'active' %}Suspend{% else %}Unsuspend{% endif %}
+                                    </button>
+                                </form>
+                            {% endif %}
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <p class="no-profiles">No profiles found.</p>
+        {% endif %}
+    </div>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Accounts</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <h1>User Accounts Management</h1>
+        <div>
+            <a href="{{ url_for('suspend_account.view_suspended') }}">Suspended Accounts</a>
+            <a href="{{ url_for('user_admin_dashboard.dashboard') }}">Back to Dashboard</a>
+        </div>
+    </div>
+
+    <div class="flash-container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash-message {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+    </div>
+    <div class="welcome-title">
+        <h1>Accounts:</h1>
+    </div>
+    
+    <form class="search-bar" method="GET" action="{{ url_for('search_account.search_accounts') }}">
+        <input type="text" name="query" placeholder="Enter username/ID" value="{{ query or '' }}">
+        <button type="submit">Search</button>
+    </form>
+
+    <div class="profiles-container centered-container">
+        {% if accounts %}
+            <div class="profile-grid three-column">
+                {% for account in accounts %}
+                    <div class="profile-card hover-grow">
+                        <div class="profile-header">
+                            <h3>{{ account.username }}</h3>
+                            <span class="profile-id">ID: {{ account.id }}</span>
+                        </div>
+                        <div class="profile-content">
+                            <p><strong>Name:</strong> {{ account.first_name }} {{ account.last_name }}</p>
+                            <p><strong>Email:</strong> {{ account.email }}</p>
+                            <p><strong>Status:</strong> 
+                                <span class="{% if account.status == 'suspended' %}suspended-label{% endif %}">
+                                    {{ account.status|title }}
+                                </span>
+                            </p>
+                        </div>
+                        <div class="profile-actions spaced-buttons">
+                            <a href="{{ url_for('admin_update_account.render_update_account', account_id=account.id) }}" 
+                               class="update-btn">Update</a>
+                            <form method="POST" action="{{ url_for('suspend_account.toggle_status', account_id=account.id) }}">
+                                <button type="submit" class="{% if account.status == 'active' %}suspend-btn{% else %}unsuspend-btn{% endif %}">
+                                    {% if account.status == 'active' %}Suspend{% else %}Unsuspend{% endif %}
+                                </button>
+                            </form>
+                        </div>
+                    </div> <!-- Closing profile-card -->
+                {% endfor %}
+            </div> <!-- Closing profile-grid -->
+        {% else %}
+            <p class="no-profiles">No accounts found.</p>
+        {% endif %}
+    </div>
+
+    <script>
+        document.querySelectorAll('.show-password').forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                const passwordField = this.parentElement;
+                const placeholder = passwordField.querySelector('.password-placeholder');
+                const password = passwordField.dataset.password;
+                
+                if (placeholder.textContent === '••••••••') {
+                    placeholder.textContent = password;
+                    this.textContent = 'Hide';
+                } else {
+                    placeholder.textContent = '••••••••';
+                    this.textContent = 'Show';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

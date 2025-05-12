@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Admin Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <style>
+        .action-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            max-width: 800px;
+            margin: 2rem auto;
+        }
+        .action-btn.full-width {
+            width: 100%;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <h1>User Admin Dashboard</h1>
+        <div>
+            <a href="{{ url_for('user_login.login') }}">Logout</a>
+        </div>
+    </div>
+    
+    <div class="flash-container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash-message {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+    </div>
+
+    <div class="user-admin-dashboard">
+        <h1>Welcome, {{ session['fname'] }}!</h1>
+        
+        <div class="action-grid">
+            <a href="{{ url_for('create_account.render_create_account') }}" class="action-btn full-width">Create Account</a>
+            <a href="{{ url_for('create_profile.render_create_profile') }}" class="action-btn full-width">Create Profile</a>
+            <a href="{{ url_for('view_accounts.view_accounts') }}" class="action-btn full-width">View Accounts</a>
+            <a href="{{ url_for('view_profiles.view_profiles') }}" class="action-btn full-width">View Profiles</a>
+        </div>
+    </div>
+</body>
+</html>

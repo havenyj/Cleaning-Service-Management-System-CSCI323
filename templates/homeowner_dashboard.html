@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Homeowner Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Homeowner Dashboard</h1>
+        <div> 
+            <a href="{{ url_for('view_shortlisted_cleaners.view_shortlisted_cleaners') }}">View shortlisted cleaners</a>
+            <a href="{{ url_for('view_shortlisted_services.view_shortlisted_services') }}">View shortlisted services</a>
+            <a href="{{ url_for('homeowner_view_history_bp.view_history') }}">View History</a>
+            <a href="{{ url_for('user_login.login') }}">Logout</a> 
+        </div>
+    </div>
+    
+    <div class="welcome-title">
+        <h1>Welcome, {{ session["fname"] }}!</h1>
+        <h2>Available cleaners</h2>        
+    </div>
+
+    <!-- Flash message block -->
+    <div class="flash-container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash-message {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+    </div>
+
+    <form class="search-bar" method="GET" action="{{ url_for('search_cleaner.search') }}" onsubmit="return handleSearch(this)">
+        <input type="text" name="query" id="searchInput" placeholder="Search cleaners..." value="{{ query or '' }}">
+        <button type="submit">Search</button>
+    </form>
+    
+    <script>
+        function handleSearch(form) {
+            const input = form.querySelector('input[name="query"]');
+            const query = input.value.trim();
+
+            if (!query) {
+                window.location.href = "{{ url_for('search_cleaner.search') }}";
+            } else {
+                window.location.href = "{{ url_for('search_cleaner.search') }}" + "?query=" + encodeURIComponent(query);
+            }
+
+            return false;
+        }
+
+        window.addEventListener("DOMContentLoaded", () => {
+            document.getElementById('searchInput').value = '';
+        });
+    </script>
+
+    <div class="cleaner-cards">
+        {% for cleaner in cleaners %}
+            <div class="cleaner-cards-2">
+                <h3>{{ cleaner.name }}</h3>
+                <p><strong>Email:</strong> {{ cleaner.email }}</p>
+                <p><strong>Bio:</strong> {{ cleaner.bio or 'No bio provided' }}</p>
+                <a href="{{ url_for('homeowner_view_cleaner.view_cleaner_profile_func', cleaner_id=cleaner.id) }}">View Profile</a>
+
+                <form class="shortlist-btn"action="{{ url_for('homeowner_shortlist.shortlist_cleaner', cleaner_id=cleaner.id) }}" method="post" style="display:inline;">
+                    <button type="submit">Shortlist</button>
+                </form>
+            </div>
+        {% endfor %}
+    </div>
+
+    <script>
+        // Auto-dismiss flash messages after 3 seconds
+        window.addEventListener("DOMContentLoaded", () => {
+            const flashMessages = document.querySelectorAll('.flash-message');
+            const flashContainer = document.querySelector('.flash-container');
+    
+            if (flashMessages.length > 0) {
+                setTimeout(() => {
+                    flashMessages.forEach(msg => {
+                        msg.style.opacity = '0';
+                        msg.style.transition = 'opacity 0.5s ease-out';
+                    });
+    
+                    setTimeout(() => {
+                        if (flashContainer) {
+                            flashContainer.remove();  // Clean DOM & spacing
+                        }
+                    }, 600); // wait a bit after fade out
+                }, 3000); // Show for 3 seconds
+            }
+        });
+    </script>
+    
+
+</body>
+</html>

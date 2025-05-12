@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shortlisted Cleaners</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <h1>My Shortlisted Cleaners</h1>
+        <a href="{{ url_for('homeowner_dashboard.dashboard') }}">Back to Dashboard</a>
+    </div>
+
+    <form class="search-bar" method="GET" action="{{ url_for('search_shortlisted_cleaner.search_shortlisted') }}" onsubmit="return handleShortlistSearch(this)">
+        <input type="text" name="query" id="searchInput" placeholder="Search shortlisted cleaners..." value="{{ query or '' }}">
+        <button type="submit">Search</button>
+    </form>
+
+    <div class="shortlist_cleaner_card sh">
+    {% if cleaners %}
+        {% for cleaner in cleaners %}
+            <div class="cleaner-card">
+                <div class="cleaner-card-header">
+                    <h3>{{ cleaner.first_name }} {{ cleaner.last_name }}</h3>
+                </div>
+                <div class="cleaner-card-body">
+                    <p><strong>Email:</strong> {{ cleaner.email }}</p>
+                    <!-- You can add more details here -->
+                </div>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p class="no-cleaners-message">You haven't shortlisted any cleaners yet.</p>
+    {% endif %}
+    </div>
+    
+    <script>
+        function handleShortlistSearch(form) {
+            const query = form.querySelector('input[name="query"]').value.trim();
+            if (!query) {
+                // If search is empty, redirect to the same URL without query parameters
+                window.location.href = "{{ url_for('search_shortlisted_cleaner.search_shortlisted') }}";
+                return false; // Prevent the form from submitting
+            }
+            return true; // Allow the form to submit normally
+        }
+    </script>
+
+    
+</body>
+</html>

@@ -1,0 +1,95 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Platform Manager</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <h1>Platform Manager Dashboard</h1>
+        <div>  
+            <a href="{{ url_for('create_category.add_category') }}">Create Category</a>
+            <a href="{{ url_for('suspend_category.view_suspended') }}">Suspended Categories</a>
+            <a href="{{ url_for('user_login.login') }}">Logout</a> 
+        </div>
+    </div>
+    <div class="flash-container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash-message {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+    </div>
+    
+    <div class="welcome-title">
+        <h1>Welcome, {{ session["fname"] }}!</h1>
+        <h2>Service Categories</h2>
+    </div>
+
+    <!-- Search bar -->
+    <form class="search-bar" method="GET" action="{{ url_for('search_category.search') }}">
+        <input type="text" name="query" placeholder="Search categories by name or ID...">
+        <button type="submit">Search</button>
+    </form>
+
+    <!-- Display categories -->
+    <div class="platform-manager-dashboard">
+        {% if categories %}
+        <div class="services-list">
+            {% for category in categories %}
+                <div class="category-card">
+                    <div class="service-info">
+                        <strong>{{ category.name }}</strong>
+                        <span>Services: {{ Category.count_services(category.id) }}</span>
+                    </div>
+                    <!-- <div class="button-group">
+                        <a href="{{ url_for('view_category.view_category_services', category_id=category.id) }}">
+                            <button class="view-btn">View</button>
+                        </a>
+                        <a href="{{ url_for('update_category.update_category', category_id=category.id) }}">
+                            <button class="update-btn">Update</button>
+                        </a>
+                        <form method="POST" action="{{ url_for('suspend_category.toggle_status', category_id=category.id) }}">
+                            <button type="submit" class="suspend-btn">Suspend</button>
+                        </form>
+                    </div> -->
+                    <div class="button-group">
+                        <a href="{{ url_for('view_category.view_category_services', category_id=category.id) }}">
+                            <button class="view-btn">View</button>
+                        </a>
+                        <a href="{{ url_for('update_category.update_category', category_id=category.id) }}">
+                            <button class="update-btn">Update</button>
+                        </a>
+                        <form method="POST" action="{{ url_for('suspend_category.toggle_status', category_id=category.id) }}">
+                            {% if category.status == 'active' %}
+                                <button type="submit" class="suspend-btn">Suspend</button>
+                            {% else %}
+                                <button type="submit" class="unsuspend-btn">Unsuspend</button>
+                            {% endif %}
+                        </form>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+        {% else %}
+            <p>No categories found.</p>
+        {% endif %}
+    </div>
+
+    <script>
+        function handleSearch(form) {
+            const query = form.querySelector('input[name="query"]').value.trim();
+            if (!query) {
+                window.location.href = "{{ url_for('search_category.search') }}";
+                return false;
+            }
+            return true;
+        }
+    </script>
+</body>
+</html>

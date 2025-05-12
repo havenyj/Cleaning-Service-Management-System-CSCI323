@@ -1,0 +1,66 @@
+<!-- templates/admin_update_account.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Account</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Update Account</h1>
+        <div>
+            <a href="{{ url_for('view_accounts.view_accounts') }}">Back to Accounts</a>
+        </div>
+    </div>
+
+    <div class="flash-container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash-message {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+    </div>
+
+    <div class="profile-update-container">
+        <div class="profile-card-view">
+            <form method="POST">
+                <div class="profile-field">
+                    <label for="username">Username:</label>
+                    <input type="text" name="username" value="{{ account.username }}" 
+                           class="account-update-input" required>
+                </div>
+                
+                <div class="profile-field">
+                    <label for="first_name">First Name:</label>
+                    <input type="text" name="first_name" value="{{ account.first_name }}"
+                           class="account-update-input" required>
+                </div>
+                
+                <div class="profile-field">
+                    <label for="last_name">Last Name:</label>
+                    <input type="text" name="last_name" value="{{ account.last_name }}"
+                           class="account-update-input" required>
+                </div>
+                
+                <div class="profile-field">
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" value="{{ account.email }}"
+                           class="account-update-input" required>
+                </div>
+                
+                <div class="profile-field">
+                    <label for="password">New Password:</label>
+                    <input type="password" name="password" placeholder="Enter new password"
+                           class="account-update-input" required>
+                </div>
+
+                <div class="profile-actions">
+                    <button type="submit" class="update-btn">Update Account</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Shortlisted Services</title>
+</head>
+<body>
+    <h1>Your Shortlisted Services</h1>
+    
+    {% if services %}
+        <ul>
+        {% for service in services %}
+            <li>
+                <strong>{{ service.title }}</strong><br>
+                {{ service.description }}<br>
+                Price: ${{ service.price }}<br>
+            </li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>You have not shortlisted any services yet.</p>
+    {% endif %}
+
+    <a href="{{ url_for('homeowner_dashboard.dashboard') }}">Back to Dashboard</a>
+</body>
+</html>
+ -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User admin</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <h1>Service Details</h1>
+        <div>
+        <a href="{{ url_for('homeowner_dashboard.dashboard') }}">Back to Dashboard</a>
+        </div>
+    </div>
+    <div class="shortlisted-services">
+        <h1>Your Shortlisted Services</h1>
+        
+        {% if services %}
+            <ul>
+            {% for service in services %}
+                <li>
+                    <strong>{{ service.title }}</strong><br>
+                    {{ service.description }}<br>
+                    Price: ${{ service.price }}<br>
+                </li>
+            {% endfor %}
+            </ul>
+        {% else %}
+            <p>You have not shortlisted any services yet.</p>
+        {% endif %}
+</div>
+</body>
+</html>

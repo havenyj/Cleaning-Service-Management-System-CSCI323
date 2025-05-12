@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Cleaner Profile</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    </head>
+<body>
+    <div class="navbar">
+        <h1>{{ cleaner.first_name }}'s Profile</h1>
+        <div>
+            <a href="{{ url_for('homeowner_dashboard.dashboard') }}">Back to Dashboard</a>
+            <a href="{{ url_for('user_login.login') }}">Logout</a> 
+        </div>
+    </div>
+    
+    
+    <div class="flash-container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash-message {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+    </div>
+    <div class="cleaner-profile-details">
+        <h2>{{ cleaner.first_name }} {{ cleaner.last_name }}</h2>
+        <p><strong>Contact:</strong> {{ cleaner.email }}</p>
+    </div>
+    <h2 class="services-heading">Services Offered</h2>
+    <div class="services-container">
+        {% if services %}
+            <!-- In your cleaner profile template -->
+            <div class="service-cards">
+                {% for service in services %}
+                    <div class="service-card">
+                        <h3>{{ service.title }}</h3>
+                        <!-- View and Shortlist buttons -->
+                        <div class="service-actions">
+                            <form action="{{ url_for('view_count_bp.increment_view_count', service_id=service.id) }}" method="post">
+
+                                <button type="submit" class="view-btn">View Details</button>
+                            </form>
+                            
+                            <form action="{{ url_for('shortlist_service.shortlist_service', service_id=service.id) }}" method="post" style="display:inline-block; margin-left: 10px;">
+                                <button type="submit" class="shortlist-btn-cleaner-profile">Shortlist</button>
+                            </form>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <p>This cleaner hasn't added any services yet.</p>
+        {% endif %}
+    </div>
+
+</body>
+</html>
+

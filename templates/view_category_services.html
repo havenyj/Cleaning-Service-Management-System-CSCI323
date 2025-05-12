@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ category.name }} Services</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <h1>{{ category.name }} Services</h1>
+        <div>  
+            <a href="{{ url_for('platform_manager_dashboard.dashboard') }}">Back to Dashboard</a>
+            <!-- <a href="{{ url_for('update_profile.update_profile') }}">Update Profile</a> -->
+            <!-- <a href="{{ url_for('user_login.login') }}">Logout</a>  -->
+        </div>
+    </div>
+    <div class="flash-container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash-message {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+    </div>
+    
+    <div class="welcome-title">
+        <h2>Services: </h2>
+    </div>
+
+    <!-- Display services -->
+    <div class="platform-manager-dashboard">
+        {% if services %}
+        <div class="services-list">
+            {% for service in services %}
+                <div class="service-card">
+                    <div class="service-info">
+                        <strong>{{ service.title }}</strong>
+                        <span>Posted by: {{ service.first_name }} {{ service.last_name }}</span>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+        {% else %}
+            <p>No services found in this category at the moment.</p>
+        {% endif %}
+    </div>
+</body>
+</html>

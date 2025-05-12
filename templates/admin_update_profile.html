@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Profile</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Update Profile</h1>
+        <div>
+            <a href="{{ url_for('view_profiles.view_profiles') }}">Back to Profiles</a>
+        </div>
+    </div>
+
+    <div class="flash-container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash-message {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+    </div>
+
+    <div class="profile-update-container">
+        <div class="profile-card-view">
+            <div class="profile-header">
+                <h3>{{ profile.role|title }} Profile</h3>
+            </div>
+            
+            <div class="profile-content-view">
+                <div class="profile-field">
+                    <strong>Role:</strong>
+                    <span>{{ profile.role }}</span>
+                </div>
+                
+                <div class="profile-field">
+                    <strong>Account:</strong>
+                    <span>{{ profile.username }} ({{ profile.email }})</span>
+                </div>
+                
+                <form method="POST">
+                    <div class="profile-field">
+                        <label for="description"><strong>Description:</strong></label>
+                        <textarea name="description" class="profile-description-input">{{ profile.description or '' }}</textarea>
+                    </div>
+                    
+                    <div class="profile-actions">
+                        <button type="submit" class="update-btn">Update Profile</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

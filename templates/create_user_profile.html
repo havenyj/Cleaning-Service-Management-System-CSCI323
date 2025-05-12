@@ -1,0 +1,58 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Profile</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='forms.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Create New Profile</h1>
+        <div>
+            <a href="{{ url_for('user_admin_dashboard.dashboard') }}">Back to Dashboard</a>
+        </div>
+    </div>
+
+    <div class="form-container">
+        <h2>Create New User Profile</h2>
+        
+        <div class="flash-container">
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    {% for category, message in messages %}
+                        <div class="flash-message {{ category }}">{{ message }}</div>
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
+        </div>
+
+        <form method="POST">
+            <div class="form-group">
+                <label for="account_id">Account ID:</label>
+                <input type="number" id="account_id" name="account_id" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="role">Role:</label>
+                <select id="role" name="role" required>
+                    <option value="">Select Role</option>
+                    <option value="admin">Admin</option>
+                    <option value="cleaner">Cleaner</option>
+                    <option value="homeowner">Homeowner</option>
+                    <option value="platform_manager">Platform Manager</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="description">Description:</label>
+                <textarea id="description" name="description" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="action-btn">Create Profile</button>
+        </form>
+    </div>
+</body>
+</html>

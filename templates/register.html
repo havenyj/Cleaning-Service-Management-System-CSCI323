@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    
+    <script>
+        // JavaScript for form validation
+        function validateForm() {
+            var email = document.getElementById("email").value;
+            var username = document.getElementById("username").value;
+            var password = document.getElementById("password").value;
+            var role = document.getElementById("role").value;
+            var errorMessage = "";
+
+            // Validate email format
+            var emailRegex = /^[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9-.]+$/;
+            if (!email.match(emailRegex)) {
+                errorMessage += "Please enter a valid email.\n";
+            }
+
+            // Validate password strength
+            // if (password.length < 8) {
+            //     errorMessage += "Password must be at least 8 characters long.\n";
+            // }
+            if (!/\d/.test(password)) {
+                errorMessage += "Password must contain at least one digit.\n";
+            }
+            if (!/[!@#$%^&*()_+[\]{}|;:,.<>?/~`]/.test(password)) {
+                errorMessage += "Password must contain at least one special character.\n";
+            }
+
+            // Display error message
+            if (errorMessage) {
+                alert(errorMessage);
+                return false;
+            }
+
+            // Allow form submission if no errors
+            return true;
+        }
+    </script>
+</head>
+<body class="register-page">
+    <div class="form-container">
+        <h2>Create an account</h2>
+        <form method="POST" onsubmit="return validateForm()">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fname" required>
+
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lname" required>
+
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <label for="role">Role:</label>
+            <select id="role" name="role" required>
+                <option value="admin">User Admin</option>
+                <option value="cleaner">Cleaner</option>
+                <option value="homeowner">Homeowner</option>
+                <option value="platform_manager">Platform Manager</option>
+            </select>
+
+            <button type="submit">Register</button>
+        </form>
+        <p>Already have an account? <a href="{{ url_for('user_login.login') }}">Login here</a></p>
+    </div>
+</body>
+</html>
+

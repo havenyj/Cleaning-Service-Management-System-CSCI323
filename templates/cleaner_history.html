@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cleaner Service History Search</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Cleaner Dashboard</h1>
+        <div>
+            <a href="{{ url_for('cleaner_dashboard.dashboard') }}">Back to Dashboard</a>
+            <a href="{{ url_for('user_login.login') }}">Logout</a> 
+        </div>
+    </div>
+
+    <div class="history-container">
+        <h2>Search My Service History</h2>
+
+        <form method="POST" action="{{ url_for('search_history_bp.search_history') }}" class="history-search-form">
+            <label for="service_title">Service Title:</label>
+            <input type="text" id="service_title" name="service_title" value="{{ filters.service_title or '' }}">
+
+            <label for="start_date">Start Date:</label>
+            <input type="date" id="start_date" name="start_date" value="{{ filters.start_date or '' }}">
+
+            <label for="end_date">End Date:</label>
+            <input type="date" id="end_date" name="end_date" value="{{ filters.end_date or '' }}">
+
+            <button type="submit">Search</button>
+        </form>
+
+        <hr>
+
+        <h3>Results</h3>
+        <table class="history-result-table">
+            <thead>
+                <tr>
+                    <th>Service</th>
+                    <th>Booked by</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for booking in history %}
+                <tr>
+                    <td>{{ booking.service_title }}</td>
+                    <td>{{ booking.homeowner_first_name }} {{ booking.homeowner_last_name }}</td>
+                    <td>{{ booking.booking_date.strftime('%Y-%m-%d') }}</td>
+                    <td>
+                        <span class="badge bg-{{ 'success' if booking.status == 'completed' else 'warning' }}">
+                            {{ booking.status }}
+                        </span>
+                    </td>
+                </tr>
+                {% else %}
+                <tr>
+                    <td colspan="4">No matching history found.</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
