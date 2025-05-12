@@ -27,10 +27,12 @@ python app.py
 ## Git Hub
 
 ```
+# to bring the code to local, clone the repository 
 git clone git@github.com:GTMGRADE/cleaning_service.git
 
 ## Code commit to development branch
 git status
+# git add . will add all the files. add individual files if required
 git add .
 # change the comments based on your code 
 git commit -m "Latest changes"
