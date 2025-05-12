@@ -30,6 +30,14 @@ python app.py
 # to bring the code to local, clone the repository 
 git clone git@github.com:GTMGRADE/cleaning_service.git
 
+
+# to check the branch where code is pointing to and to list all brances 
+git branch 
+
+# one time to get the branches 
+git fetch origin 
+
+
 ## Code commit to development branch
 git status
 # git add . will add all the files. add individual files if required
@@ -38,12 +46,5 @@ git add .
 git commit -m "Latest changes"
 git push 
 
-# to check the branch where code is pointing to 
-
-# one time to get the branches 
-git fetch origin 
-
-# to list all the branches 
-git branch 
 
 ``` 
