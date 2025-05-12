@@ -4618,3 +4618,299 @@
 [2025-05-12 22:13:22,753] INFO in _internal: 127.0.0.1 - - [12/May/2025 22:13:22] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
 [2025-05-12 22:13:33,857] INFO in _internal: 127.0.0.1 - - [12/May/2025 22:13:33] "GET /auth/login HTTP/1.1" 200 -
 [2025-05-12 22:13:33,895] INFO in _internal: 127.0.0.1 - - [12/May/2025 22:13:33] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:15:12,468] INFO in app: Logger started successfully....
+[2025-05-13 02:15:12,538] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-13 02:15:12,540] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-13 02:15:12,542] INFO in _internal:  * Restarting with stat
+[2025-05-13 02:15:13,042] INFO in app: Logger started successfully....
+[2025-05-13 02:15:13,071] WARNING in _internal:  * Debugger is active!
+[2025-05-13 02:15:13,079] INFO in _internal:  * Debugger PIN: 764-120-128
+[2025-05-13 02:15:26,244] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:15:26] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-13 02:15:26,294] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:15:26] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:15:26,457] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:15:26] "GET /static/styles.css HTTP/1.1" 200 -
+[2025-05-13 02:15:39,441] INFO in user_login_controller: authenticate called
+[2025-05-13 02:15:39,462] INFO in user_login_controller: Login successful - UserID: 10, Role: user_admin
+[2025-05-13 02:15:39,464] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:15:39] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 02:15:39,471] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:15:39,489] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:15:39] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:15:39,530] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:15:39] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:15:42,398] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:15:42] "GET /admin/accounts HTTP/1.1" 200 -
+[2025-05-13 02:15:42,443] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:15:42] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:16:49,567] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:16:49] "GET /admin/accounts HTTP/1.1" 200 -
+[2025-05-13 02:16:49,593] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:16:49] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:23:10,975] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:10] "GET /admin/suspended HTTP/1.1" 200 -
+[2025-05-13 02:23:11,027] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:11] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:23:12,890] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:12] "GET /admin/accounts HTTP/1.1" 200 -
+[2025-05-13 02:23:12,918] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:12] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:23:15,412] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:15] "[32mPOST /suspend_account/12 HTTP/1.1[0m" 302 -
+[2025-05-13 02:23:15,433] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:15] "GET /admin/accounts HTTP/1.1" 200 -
+[2025-05-13 02:23:15,456] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:15] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:23:17,567] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:17] "GET /admin/suspended HTTP/1.1" 200 -
+[2025-05-13 02:23:17,595] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:17] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:23:39,088] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:39] "GET /admin/accounts HTTP/1.1" 200 -
+[2025-05-13 02:23:39,113] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:39] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:23:40,341] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:23:40,342] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:40] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:23:40,387] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:40] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:23:41,721] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:41] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:23:41,746] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:41] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:23:52,253] INFO in user_login_controller: authenticate called
+[2025-05-13 02:23:52,271] WARNING in user_login_controller: Login failed - Invalid credentials
+[2025-05-13 02:23:52,274] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:52] "POST /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:23:52,293] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:52] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:23:59,842] INFO in user_login_controller: authenticate called
+[2025-05-13 02:23:59,869] WARNING in user_login_controller: Login failed - Invalid credentials
+[2025-05-13 02:23:59,870] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:59] "POST /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:23:59,884] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:23:59] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:24:37,789] INFO in user_login_controller: authenticate called
+[2025-05-13 02:24:37,829] WARNING in user_login_controller: Login failed - Invalid credentials
+[2025-05-13 02:24:37,831] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:24:37] "POST /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:24:37,849] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:24:37] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:25:04,301] INFO in user_login_controller: authenticate called
+[2025-05-13 02:25:04,313] WARNING in user_login_controller: Login failed - Invalid credentials
+[2025-05-13 02:25:04,314] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:25:04] "POST /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:25:04,332] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:25:04] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:25:13,252] INFO in user_login_controller: authenticate called
+[2025-05-13 02:25:13,292] INFO in user_login_controller: Login successful - UserID: 10, Role: user_admin
+[2025-05-13 02:25:13,294] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:25:13] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 02:25:13,299] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:25:13,301] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:25:13] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:25:13,315] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:25:13] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:25:38,966] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:25:38] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:25:38,999] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:25:38] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:25:44,235] INFO in user_login_controller: authenticate called
+[2025-05-13 02:25:44,263] INFO in user_login_controller: Login successful - UserID: 15, Role: platform_manager
+[2025-05-13 02:25:44,264] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:25:44] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 02:25:44,272] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 02:25:44,272] INFO in category: get_all_categories called
+[2025-05-13 02:25:44,321] INFO in category: count_services called
+[2025-05-13 02:25:44,334] INFO in category: count_services called
+[2025-05-13 02:25:44,343] INFO in category: count_services called
+[2025-05-13 02:25:44,354] INFO in category: count_services called
+[2025-05-13 02:25:44,368] INFO in category: count_services called
+[2025-05-13 02:25:44,385] INFO in category: count_services called
+[2025-05-13 02:25:44,405] INFO in category: count_services called
+[2025-05-13 02:25:44,427] INFO in category: count_services called
+[2025-05-13 02:25:44,453] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:25:44] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:25:44,510] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:25:44] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:25:46,943] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:25:46] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:25:46,972] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:25:46] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:26:06,268] INFO in user_login_controller: authenticate called
+[2025-05-13 02:26:06,298] INFO in user_login_controller: Login successful - UserID: 14, Role: cleaner
+[2025-05-13 02:26:06,301] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:06] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 02:26:06,307] INFO in view_service_boundary: dashboard called
+[2025-05-13 02:26:06,308] INFO in view_service_controller: get_services_by_cleaner called
+[2025-05-13 02:26:06,308] INFO in service: get_services_by_cleaner_id called
+[2025-05-13 02:26:06,356] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:06] "GET /cleaner/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:26:06,389] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:06] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:26:09,689] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:09] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:26:09,728] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:09] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:26:19,717] INFO in user_login_controller: authenticate called
+[2025-05-13 02:26:19,754] WARNING in user_login_controller: Login failed - Invalid credentials
+[2025-05-13 02:26:19,757] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:19] "POST /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:26:19,783] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:19] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:26:34,604] INFO in user_login_controller: authenticate called
+[2025-05-13 02:26:34,626] INFO in user_login_controller: Login successful - UserID: 10, Role: user_admin
+[2025-05-13 02:26:34,629] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:34] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 02:26:34,634] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:26:34,637] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:34] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:26:34,652] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:34] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:26:37,309] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:37] "GET /admin/accounts HTTP/1.1" 200 -
+[2025-05-13 02:26:37,338] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:37] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:26:38,834] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:38] "GET /admin/suspended HTTP/1.1" 200 -
+[2025-05-13 02:26:38,857] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:38] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:26:40,629] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:40] "[32mPOST /suspend_account/12 HTTP/1.1[0m" 302 -
+[2025-05-13 02:26:40,664] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:40] "GET /admin/accounts HTTP/1.1" 200 -
+[2025-05-13 02:26:40,702] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:40] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:26:44,966] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:26:44,967] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:44] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:26:44,997] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:44] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:26:46,266] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:46] "GET /admin/profiles HTTP/1.1" 200 -
+[2025-05-13 02:26:46,286] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:46] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:26:53,046] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:26:53,048] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:53] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:26:53,095] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:53] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:26:55,388] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:55] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:26:55,423] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:26:55] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:27:03,164] INFO in user_login_controller: authenticate called
+[2025-05-13 02:27:03,195] WARNING in user_login_controller: Login failed - Invalid credentials
+[2025-05-13 02:27:03,197] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:27:03] "POST /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:27:03,216] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:27:03] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:27:10,317] INFO in user_login_controller: authenticate called
+[2025-05-13 02:27:10,358] WARNING in user_login_controller: Login failed - Invalid credentials
+[2025-05-13 02:27:10,361] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:27:10] "POST /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:27:10,387] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:27:10] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:27:17,303] INFO in user_login_controller: authenticate called
+[2025-05-13 02:27:17,343] INFO in user_login_controller: Login successful - UserID: 10, Role: user_admin
+[2025-05-13 02:27:17,344] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:27:17] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 02:27:17,349] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:27:17,349] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:27:17] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:27:17,366] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:27:17] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:27:18,849] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:27:18] "GET /admin/profiles HTTP/1.1" 200 -
+[2025-05-13 02:27:18,879] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:27:18] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:27:26,149] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:27:26,150] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:27:26] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:27:26,182] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:27:26] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:28:58,205] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:28:58] "GET /admin/accounts HTTP/1.1" 200 -
+[2025-05-13 02:28:58,234] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:28:58] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:30:31,686] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:30:31,687] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:30:31] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:30:31,721] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:30:31] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:30:32,831] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:30:32] "GET /admin/accounts HTTP/1.1" 200 -
+[2025-05-13 02:30:32,887] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:30:32] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:30:34,488] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:30:34,489] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:30:34] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:30:34,531] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:30:34] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:30:35,780] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:30:35] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:30:35,812] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:30:35] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:30:42,672] INFO in user_login_controller: authenticate called
+[2025-05-13 02:30:42,701] WARNING in user_login_controller: Login failed - Invalid credentials
+[2025-05-13 02:30:42,703] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:30:42] "POST /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:30:42,720] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:30:42] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:31:53,607] INFO in user_login_controller: authenticate called
+[2025-05-13 02:31:53,629] INFO in user_login_controller: Login successful - UserID: 10, Role: user_admin
+[2025-05-13 02:31:53,630] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:31:53] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 02:31:53,633] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:31:53,634] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:31:53] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:31:53,652] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:31:53] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:31:56,177] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:31:56] "GET /admin/profiles HTTP/1.1" 200 -
+[2025-05-13 02:31:56,198] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:31:56] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:32:30,957] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:32:30,958] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:32:30] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:32:31,006] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:32:31] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:32:35,394] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:32:35] "GET /admin/accounts HTTP/1.1" 200 -
+[2025-05-13 02:32:35,417] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:32:35] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:33:18,693] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:33:18,695] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:33:18] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:33:18,734] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:33:18] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:33:20,330] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:33:20] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:33:20,368] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:33:20] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:33:44,087] INFO in user_login_controller: authenticate called
+[2025-05-13 02:33:44,113] WARNING in user_login_controller: Login failed - Invalid credentials
+[2025-05-13 02:33:44,115] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:33:44] "POST /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:33:44,138] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:33:44] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:41:04,159] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\user_login_boundary.py', reloading
+[2025-05-13 02:41:04,219] INFO in _internal:  * Restarting with stat
+[2025-05-13 02:42:19,072] INFO in app: Logger started successfully....
+[2025-05-13 02:42:19,115] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-13 02:42:19,116] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-13 02:42:19,119] INFO in _internal:  * Restarting with stat
+[2025-05-13 02:42:19,601] INFO in app: Logger started successfully....
+[2025-05-13 02:42:19,627] WARNING in _internal:  * Debugger is active!
+[2025-05-13 02:42:19,631] INFO in _internal:  * Debugger PIN: 764-120-128
+[2025-05-13 02:42:34,595] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:42:34] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-13 02:42:34,610] INFO in user_login_boundary: login called
+[2025-05-13 02:42:34,628] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:42:34] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:42:34,730] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:42:34] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:42:41,512] INFO in user_login_boundary: login called
+[2025-05-13 02:42:41,517] INFO in user_login_controller: authenticate called
+[2025-05-13 02:42:41,551] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:42:41] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 02:42:41,557] INFO in user_login_boundary: login called
+[2025-05-13 02:42:41,559] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:42:41] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:42:41,578] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:42:41] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:45:35,177] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\user_login_boundary.py', reloading
+[2025-05-13 02:45:35,218] INFO in _internal:  * Restarting with stat
+[2025-05-13 02:45:35,757] INFO in app: Logger started successfully....
+[2025-05-13 02:45:35,786] WARNING in _internal:  * Debugger is active!
+[2025-05-13 02:45:35,791] INFO in _internal:  * Debugger PIN: 764-120-128
+[2025-05-13 02:45:35,830] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\user_login_boundary.py', reloading
+[2025-05-13 02:45:35,871] INFO in _internal:  * Restarting with stat
+[2025-05-13 02:45:36,334] INFO in app: Logger started successfully....
+[2025-05-13 02:45:36,358] WARNING in _internal:  * Debugger is active!
+[2025-05-13 02:45:36,361] INFO in _internal:  * Debugger PIN: 764-120-128
+[2025-05-13 02:45:43,418] INFO in user_login_boundary: login called
+[2025-05-13 02:45:43,423] INFO in user_login_controller: authenticate called
+[2025-05-13 02:45:43,459] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:45:43] "POST /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:45:43,552] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:45:43] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:46:35,784] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\user_login_boundary.py', reloading
+[2025-05-13 02:46:35,872] INFO in _internal:  * Restarting with stat
+[2025-05-13 02:46:36,408] INFO in app: Logger started successfully....
+[2025-05-13 02:46:36,433] WARNING in _internal:  * Debugger is active!
+[2025-05-13 02:46:36,437] INFO in _internal:  * Debugger PIN: 764-120-128
+[2025-05-13 02:46:45,610] INFO in user_login_boundary: login called
+[2025-05-13 02:46:45,613] INFO in user_login_controller: authenticate called
+[2025-05-13 02:46:45,638] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:46:45] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 02:46:45,648] INFO in user_login_boundary: login called
+[2025-05-13 02:46:45,654] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:46:45] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:46:45,702] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:46:45] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:47:00,945] INFO in user_login_boundary: login called
+[2025-05-13 02:47:00,947] INFO in user_login_controller: authenticate called
+[2025-05-13 02:47:00,983] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:00] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 02:47:00,990] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:47:00,994] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:00] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:47:01,021] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:01] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:47:03,522] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:03] "GET /admin/profiles HTTP/1.1" 200 -
+[2025-05-13 02:47:03,539] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:03] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:47:07,248] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:07] "[32mPOST /suspend_profile/11 HTTP/1.1[0m" 302 -
+[2025-05-13 02:47:07,266] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:07] "GET /admin/profiles HTTP/1.1" 200 -
+[2025-05-13 02:47:07,284] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:07] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:47:08,973] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:47:08,976] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:08] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:47:09,029] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:09] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:47:11,230] INFO in user_login_boundary: login called
+[2025-05-13 02:47:11,231] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:11] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:47:11,268] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:11] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:47:17,066] INFO in user_login_boundary: login called
+[2025-05-13 02:47:17,069] INFO in user_login_controller: authenticate called
+[2025-05-13 02:47:17,104] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:17] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 02:47:17,109] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 02:47:17,109] INFO in category: get_all_categories called
+[2025-05-13 02:47:17,125] INFO in category: count_services called
+[2025-05-13 02:47:17,132] INFO in category: count_services called
+[2025-05-13 02:47:17,141] INFO in category: count_services called
+[2025-05-13 02:47:17,148] INFO in category: count_services called
+[2025-05-13 02:47:17,156] INFO in category: count_services called
+[2025-05-13 02:47:17,163] INFO in category: count_services called
+[2025-05-13 02:47:17,169] INFO in category: count_services called
+[2025-05-13 02:47:17,176] INFO in category: count_services called
+[2025-05-13 02:47:17,183] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:17] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:47:17,206] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:17] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:47:22,941] INFO in user_login_boundary: login called
+[2025-05-13 02:47:22,942] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:22] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:47:22,973] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:47:22] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:48:23,581] INFO in user_login_boundary: login called
+[2025-05-13 02:48:23,583] INFO in user_login_controller: authenticate called
+[2025-05-13 02:48:23,617] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:48:23] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 02:48:23,622] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:48:23,623] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:48:23] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:48:23,650] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:48:23] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:48:26,053] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:48:26] "GET /admin/profiles HTTP/1.1" 200 -
+[2025-05-13 02:48:26,081] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:48:26] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:49:04,027] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:04] "GET /admin/suspended_profiles HTTP/1.1" 200 -
+[2025-05-13 02:49:04,057] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:04] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:49:06,589] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:06] "[32mPOST /suspend_profile/11 HTTP/1.1[0m" 302 -
+[2025-05-13 02:49:06,601] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:06] "GET /admin/profiles HTTP/1.1" 200 -
+[2025-05-13 02:49:06,623] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:06] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:49:09,095] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:09] "GET /admin/suspended_profiles HTTP/1.1" 200 -
+[2025-05-13 02:49:09,116] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:09] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:49:11,319] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:11] "GET /admin/profiles HTTP/1.1" 200 -
+[2025-05-13 02:49:11,345] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:11] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:49:15,000] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:15] "[32mPOST /suspend_profile/11 HTTP/1.1[0m" 302 -
+[2025-05-13 02:49:15,013] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:15] "GET /admin/profiles HTTP/1.1" 200 -
+[2025-05-13 02:49:15,031] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:15] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:49:17,921] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-13 02:49:17,923] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:17] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:49:17,962] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:17] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:49:19,741] INFO in user_login_boundary: login called
+[2025-05-13 02:49:19,742] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:19] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:49:19,779] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:49:19] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:50:31,062] INFO in user_login_boundary: login called
+[2025-05-13 02:50:31,064] INFO in user_login_controller: authenticate called
+[2025-05-13 02:50:31,087] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:50:31] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 02:50:31,093] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 02:50:31,094] INFO in category: get_all_categories called
+[2025-05-13 02:50:31,103] INFO in category: count_services called
+[2025-05-13 02:50:31,110] INFO in category: count_services called
+[2025-05-13 02:50:31,117] INFO in category: count_services called
+[2025-05-13 02:50:31,123] INFO in category: count_services called
+[2025-05-13 02:50:31,132] INFO in category: count_services called
+[2025-05-13 02:50:31,138] INFO in category: count_services called
+[2025-05-13 02:50:31,147] INFO in category: count_services called
+[2025-05-13 02:50:31,152] INFO in category: count_services called
+[2025-05-13 02:50:31,160] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:50:31] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 02:50:31,184] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:50:31] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 02:50:33,805] INFO in user_login_boundary: login called
+[2025-05-13 02:50:33,807] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:50:33] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 02:50:33,846] INFO in _internal: 127.0.0.1 - - [13/May/2025 02:50:33] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
