@@ -1758,6 +1758,7 @@ body.register-page {
   border-radius: 8px;
 }
 
+/* NEW CSS */
 /* Add or modify these styles in your styles.css */
 .profile-description-input {
   /* Existing styles you have for description textarea */
@@ -1813,24 +1814,22 @@ body.register-page {
   background-color: #45a049;
 }
 
-.selected-service {
+.p-m, .selected-service {
   background-color: #e0f7f4;
   border-color: #00796b;
 }
 
-.services-list {
+.p-m, .services-list {
   margin: 20px 0;
   padding: 15px;
-  background-color: #f5f5f5;
   border-radius: 8px;
 }
 
-.service-card {
+.p-m, .service-card {
   margin: 10px 0;
   padding: 15px;
-  background-color: white;
   border-radius: 8px;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 4px #00796b;
 }
 
 .form-check {
@@ -1844,9 +1843,10 @@ body.register-page {
   text-align: center;
 }
 
+/* ADMIN */
 /* forms.css */
 /* Form Container Styles */
-.form-container {
+.admin-form-container {
   width: 100%;
   max-width: 600px;
   margin: 40px auto;
@@ -1856,7 +1856,7 @@ body.register-page {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
-.form-container h2 {
+.admin-form-container h2 {
   color: #00796b;
   font-size: 26px;
   margin-bottom: 25px;
@@ -1915,7 +1915,7 @@ body.register-page {
 }
 
 /* Link Styles */
-.form-container a {
+.admin-form-container a {
   color: #00796b;
   text-decoration: none;
   font-size: 14px;
@@ -1924,7 +1924,7 @@ body.register-page {
   margin-top: 15px;
 }
 
-.form-container a:hover {
+.admin-form-container a:hover {
   text-decoration: underline;
 }
 

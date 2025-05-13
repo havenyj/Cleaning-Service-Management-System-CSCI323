@@ -5552,3 +5552,242 @@
 [2025-05-13 17:11:35,961] INFO in service: get_services_by_cleaner_id called
 [2025-05-13 17:11:35,998] INFO in _internal: 127.0.0.1 - - [13/May/2025 17:11:35] "GET /cleaner/dashboard HTTP/1.1" 200 -
 [2025-05-13 17:11:36,070] INFO in _internal: 127.0.0.1 - - [13/May/2025 17:11:36] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:11:16,571] INFO in app: Logger started successfully....
+[2025-05-13 21:11:16,598] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-13 21:11:16,598] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-13 21:11:16,599] INFO in _internal:  * Restarting with stat
+[2025-05-13 21:11:16,706] INFO in app: Logger started successfully....
+[2025-05-13 21:11:16,721] WARNING in _internal:  * Debugger is active!
+[2025-05-13 21:11:16,725] INFO in _internal:  * Debugger PIN: 795-941-954
+[2025-05-13 21:11:18,477] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:11:18] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-13 21:11:18,484] INFO in user_login_boundary: login called
+[2025-05-13 21:11:18,491] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:11:18] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 21:11:18,507] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:11:18] "GET /static/styles.css HTTP/1.1" 200 -
+[2025-05-13 21:13:14,646] INFO in user_login_boundary: login called
+[2025-05-13 21:13:14,647] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:13:14] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 21:13:14,668] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:13:14] "GET /static/styles.css HTTP/1.1" 200 -
+[2025-05-13 21:13:15,258] INFO in user_login_boundary: login called
+[2025-05-13 21:13:15,259] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:13:15] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 21:13:15,276] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:13:15] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:13:18,512] INFO in user_login_boundary: login called
+[2025-05-13 21:13:18,514] INFO in user_login_controller: authenticate called
+[2025-05-13 21:13:18,524] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:13:18] "POST /auth/login HTTP/1.1" 200 -
+[2025-05-13 21:13:18,540] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:13:18] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:13:24,783] INFO in user_login_boundary: login called
+[2025-05-13 21:13:24,784] INFO in user_login_controller: authenticate called
+[2025-05-13 21:13:24,794] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:13:24] "POST /auth/login HTTP/1.1" 200 -
+[2025-05-13 21:13:24,813] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:13:24] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:13:55,457] INFO in user_login_boundary: login called
+[2025-05-13 21:13:55,458] INFO in user_login_controller: authenticate called
+[2025-05-13 21:13:55,475] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:13:55] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 21:13:55,481] INFO in homeowner_dashboard: dashboard called
+[2025-05-13 21:13:55,497] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:13:55] "GET /homeowner/homeowner/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:13:55,517] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:13:55] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:13:58,011] INFO in view_cleaner_profile_boundary: view_cleaner_profile_func called
+[2025-05-13 21:13:58,012] INFO in view_cleaner_profile_controller: calling
+[2025-05-13 21:13:58,021] INFO in service: get_services_by_cleaner_id called
+[2025-05-13 21:13:58,037] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:13:58] "GET /profile/2 HTTP/1.1" 200 -
+[2025-05-13 21:13:58,052] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:13:58] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:14:01,114] INFO in service: increment_view_count called
+[2025-05-13 21:14:01,137] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:14:01] "POST /increment_view_count/1 HTTP/1.1" 200 -
+[2025-05-13 21:14:01,151] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:14:01] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:14:03,523] INFO in homeowner_dashboard: dashboard called
+[2025-05-13 21:14:03,534] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:14:03] "GET /homeowner/homeowner/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:14:03,548] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:14:03] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:14:09,389] INFO in view_cleaner_profile_boundary: view_cleaner_profile_func called
+[2025-05-13 21:14:09,390] INFO in view_cleaner_profile_controller: calling
+[2025-05-13 21:14:09,402] INFO in service: get_services_by_cleaner_id called
+[2025-05-13 21:14:09,412] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:14:09] "GET /profile/2 HTTP/1.1" 200 -
+[2025-05-13 21:14:09,427] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:14:09] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:16:01,416] INFO in view_cleaner_profile_boundary: view_cleaner_profile_func called
+[2025-05-13 21:16:01,418] INFO in view_cleaner_profile_controller: calling
+[2025-05-13 21:16:01,428] INFO in service: get_services_by_cleaner_id called
+[2025-05-13 21:16:01,439] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:16:01] "GET /profile/2 HTTP/1.1" 200 -
+[2025-05-13 21:16:01,459] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:16:01] "GET /static/styles.css HTTP/1.1" 200 -
+[2025-05-13 21:16:01,978] INFO in view_cleaner_profile_boundary: view_cleaner_profile_func called
+[2025-05-13 21:16:01,978] INFO in view_cleaner_profile_controller: calling
+[2025-05-13 21:16:01,989] INFO in service: get_services_by_cleaner_id called
+[2025-05-13 21:16:02,000] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:16:02] "GET /profile/2 HTTP/1.1" 200 -
+[2025-05-13 21:16:02,014] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:16:02] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:16:32,420] INFO in view_cleaner_profile_boundary: view_cleaner_profile_func called
+[2025-05-13 21:16:32,420] INFO in view_cleaner_profile_controller: calling
+[2025-05-13 21:16:32,427] INFO in service: get_services_by_cleaner_id called
+[2025-05-13 21:16:32,435] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:16:32] "GET /profile/2 HTTP/1.1" 200 -
+[2025-05-13 21:16:32,445] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:16:32] "GET /static/styles.css HTTP/1.1" 200 -
+[2025-05-13 21:16:32,923] INFO in view_cleaner_profile_boundary: view_cleaner_profile_func called
+[2025-05-13 21:16:32,924] INFO in view_cleaner_profile_controller: calling
+[2025-05-13 21:16:32,933] INFO in service: get_services_by_cleaner_id called
+[2025-05-13 21:16:32,941] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:16:32] "GET /profile/2 HTTP/1.1" 200 -
+[2025-05-13 21:16:32,947] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:16:32] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:17:01,055] INFO in user_login_boundary: login called
+[2025-05-13 21:17:01,057] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:17:01] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 21:17:01,074] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:17:01] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:17:07,844] INFO in user_login_boundary: login called
+[2025-05-13 21:17:07,845] INFO in user_login_controller: authenticate called
+[2025-05-13 21:17:07,864] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:17:07] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 21:17:07,872] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 21:17:07,874] INFO in category: get_all_categories called
+[2025-05-13 21:17:07,891] INFO in category: count_services called
+[2025-05-13 21:17:07,900] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:17:07] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:17:07,924] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:17:07] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:06,369] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 21:18:06,370] INFO in category: get_all_categories called
+[2025-05-13 21:18:06,381] INFO in category: count_services called
+[2025-05-13 21:18:06,392] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:06] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:18:06,412] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:06] "GET /static/styles.css HTTP/1.1" 200 -
+[2025-05-13 21:18:07,049] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 21:18:07,050] INFO in category: get_all_categories called
+[2025-05-13 21:18:07,061] INFO in category: count_services called
+[2025-05-13 21:18:07,072] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:07] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:18:07,090] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:07] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:08,722] INFO in category: >> get_by_id called for category_id 1
+[2025-05-13 21:18:08,733] INFO in category: Getting services for category 1
+[2025-05-13 21:18:08,748] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:08] "GET /platform_manager/category/1 HTTP/1.1" 200 -
+[2025-05-13 21:18:08,761] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:08] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:10,637] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 21:18:10,638] INFO in category: get_all_categories called
+[2025-05-13 21:18:10,648] INFO in category: count_services called
+[2025-05-13 21:18:10,656] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:10] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:18:10,671] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:10] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:11,453] INFO in category: Getting services for category 1
+[2025-05-13 21:18:11,464] INFO in service: get_all_services called
+[2025-05-13 21:18:11,472] INFO in category: >> get_by_id called for category_id 1
+[2025-05-13 21:18:11,491] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:11] "GET /platform_manager/update-category/1 HTTP/1.1" 200 -
+[2025-05-13 21:18:11,508] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:11] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:14,506] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 21:18:14,507] INFO in category: get_all_categories called
+[2025-05-13 21:18:14,517] INFO in category: count_services called
+[2025-05-13 21:18:14,526] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:14] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:18:14,541] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:14] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:15,636] INFO in user_login_boundary: login called
+[2025-05-13 21:18:15,637] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:15] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 21:18:15,653] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:15] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:20,758] INFO in user_login_boundary: login called
+[2025-05-13 21:18:20,759] INFO in user_login_controller: authenticate called
+[2025-05-13 21:18:20,780] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:20] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 21:18:20,786] INFO in homeowner_dashboard: dashboard called
+[2025-05-13 21:18:20,794] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:20] "GET /homeowner/homeowner/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:18:20,813] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:20] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:23,171] INFO in view_cleaner_profile_boundary: view_cleaner_profile_func called
+[2025-05-13 21:18:23,173] INFO in view_cleaner_profile_controller: calling
+[2025-05-13 21:18:23,183] INFO in service: get_services_by_cleaner_id called
+[2025-05-13 21:18:23,191] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:23] "GET /profile/2 HTTP/1.1" 200 -
+[2025-05-13 21:18:23,208] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:23] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:34,362] INFO in view_cleaner_profile_boundary: view_cleaner_profile_func called
+[2025-05-13 21:18:34,363] INFO in view_cleaner_profile_controller: calling
+[2025-05-13 21:18:34,379] INFO in service: get_services_by_cleaner_id called
+[2025-05-13 21:18:34,388] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:34] "GET /profile/2 HTTP/1.1" 200 -
+[2025-05-13 21:18:34,402] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:34] "GET /static/styles.css HTTP/1.1" 200 -
+[2025-05-13 21:18:34,891] INFO in view_cleaner_profile_boundary: view_cleaner_profile_func called
+[2025-05-13 21:18:34,892] INFO in view_cleaner_profile_controller: calling
+[2025-05-13 21:18:34,901] INFO in service: get_services_by_cleaner_id called
+[2025-05-13 21:18:34,909] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:34] "GET /profile/2 HTTP/1.1" 200 -
+[2025-05-13 21:18:34,925] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:34] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:38,721] INFO in user_login_boundary: login called
+[2025-05-13 21:18:38,723] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:38] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 21:18:38,741] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:38] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:42,409] INFO in user_login_boundary: login called
+[2025-05-13 21:18:42,410] INFO in user_login_controller: authenticate called
+[2025-05-13 21:18:42,419] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:42] "POST /auth/login HTTP/1.1" 200 -
+[2025-05-13 21:18:42,436] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:42] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:47,273] INFO in user_login_boundary: login called
+[2025-05-13 21:18:47,274] INFO in user_login_controller: authenticate called
+[2025-05-13 21:18:47,287] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:47] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 21:18:47,291] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 21:18:47,291] INFO in category: get_all_categories called
+[2025-05-13 21:18:47,300] INFO in category: count_services called
+[2025-05-13 21:18:47,308] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:47] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:18:47,329] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:47] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:49,965] INFO in category: >> get_by_id called for category_id 1
+[2025-05-13 21:18:49,976] INFO in category: Getting services for category 1
+[2025-05-13 21:18:49,987] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:49] "GET /platform_manager/category/1 HTTP/1.1" 200 -
+[2025-05-13 21:18:50,006] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:50] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:52,139] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 21:18:52,140] INFO in category: get_all_categories called
+[2025-05-13 21:18:52,150] INFO in category: count_services called
+[2025-05-13 21:18:52,159] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:52] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:18:52,175] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:52] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:53,139] INFO in category: Getting services for category 1
+[2025-05-13 21:18:53,150] INFO in service: get_all_services called
+[2025-05-13 21:18:53,158] INFO in category: >> get_by_id called for category_id 1
+[2025-05-13 21:18:53,169] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:53] "GET /platform_manager/update-category/1 HTTP/1.1" 200 -
+[2025-05-13 21:18:53,184] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:53] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:18:56,654] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 21:18:56,655] INFO in category: get_all_categories called
+[2025-05-13 21:18:56,666] INFO in category: count_services called
+[2025-05-13 21:18:56,675] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:56] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:18:56,692] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:18:56] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:19:29,906] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 21:19:29,907] INFO in category: get_all_categories called
+[2025-05-13 21:19:29,915] INFO in category: count_services called
+[2025-05-13 21:19:29,923] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:19:29] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:19:29,933] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:19:29] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:19:32,049] INFO in category: >> get_by_id called for category_id 1
+[2025-05-13 21:19:32,056] INFO in category: Getting services for category 1
+[2025-05-13 21:19:32,064] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:19:32] "GET /platform_manager/category/1 HTTP/1.1" 200 -
+[2025-05-13 21:19:32,077] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:19:32] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:19:34,605] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 21:19:34,606] INFO in category: get_all_categories called
+[2025-05-13 21:19:34,615] INFO in category: count_services called
+[2025-05-13 21:19:34,622] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:19:34] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:19:34,635] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:19:34] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:19:36,971] INFO in user_login_boundary: login called
+[2025-05-13 21:19:36,972] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:19:36] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 21:19:36,990] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:19:36] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:19:42,870] INFO in user_login_boundary: login called
+[2025-05-13 21:19:42,870] INFO in user_login_controller: authenticate called
+[2025-05-13 21:19:42,887] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:19:42] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 21:19:42,892] INFO in view_service_boundary: dashboard called
+[2025-05-13 21:19:42,892] INFO in view_service_controller: get_services_by_cleaner called
+[2025-05-13 21:19:42,892] INFO in service: get_services_by_cleaner_id called
+[2025-05-13 21:19:42,906] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:19:42] "GET /cleaner/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:19:42,926] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:19:42] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:20:50,992] INFO in view_service_boundary: dashboard called
+[2025-05-13 21:20:50,994] INFO in view_service_controller: get_services_by_cleaner called
+[2025-05-13 21:20:50,994] INFO in service: get_services_by_cleaner_id called
+[2025-05-13 21:20:51,006] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:20:51] "GET /cleaner/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:20:51,023] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:20:51] "GET /static/styles.css HTTP/1.1" 200 -
+[2025-05-13 21:20:51,738] INFO in view_service_boundary: dashboard called
+[2025-05-13 21:20:51,739] INFO in view_service_controller: get_services_by_cleaner called
+[2025-05-13 21:20:51,739] INFO in service: get_services_by_cleaner_id called
+[2025-05-13 21:20:51,750] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:20:51] "GET /cleaner/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:20:51,765] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:20:51] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:20:59,521] INFO in user_login_boundary: login called
+[2025-05-13 21:20:59,523] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:20:59] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 21:20:59,540] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:20:59] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:21:06,837] INFO in user_login_boundary: login called
+[2025-05-13 21:21:06,838] INFO in user_login_controller: authenticate called
+[2025-05-13 21:21:06,856] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:21:06] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-13 21:21:06,861] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 21:21:06,862] INFO in category: get_all_categories called
+[2025-05-13 21:21:06,871] INFO in category: count_services called
+[2025-05-13 21:21:06,879] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:21:06] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:21:06,900] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:21:06] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:21:09,113] INFO in category: >> get_by_id called for category_id 1
+[2025-05-13 21:21:09,123] INFO in category: Getting services for category 1
+[2025-05-13 21:21:09,134] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:21:09] "GET /platform_manager/category/1 HTTP/1.1" 200 -
+[2025-05-13 21:21:09,152] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:21:09] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:21:11,139] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 21:21:11,140] INFO in category: get_all_categories called
+[2025-05-13 21:21:11,152] INFO in category: count_services called
+[2025-05-13 21:21:11,163] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:21:11] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:21:11,179] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:21:11] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:21:12,277] INFO in category: Getting services for category 1
+[2025-05-13 21:21:12,287] INFO in service: get_all_services called
+[2025-05-13 21:21:12,293] INFO in category: >> get_by_id called for category_id 1
+[2025-05-13 21:21:12,300] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:21:12] "GET /platform_manager/update-category/1 HTTP/1.1" 200 -
+[2025-05-13 21:21:12,312] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:21:12] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:21:14,221] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 21:21:14,221] INFO in category: get_all_categories called
+[2025-05-13 21:21:14,231] INFO in category: count_services called
+[2025-05-13 21:21:14,240] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:21:14] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:21:14,257] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:21:14] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-13 21:21:38,187] INFO in platform_manager_boundary: dashboard called
+[2025-05-13 21:21:38,188] INFO in category: get_all_categories called
+[2025-05-13 21:21:38,199] INFO in category: count_services called
+[2025-05-13 21:21:38,208] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:21:38] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-13 21:21:38,224] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:21:38] "GET /static/styles.css HTTP/1.1" 200 -
+[2025-05-13 21:22:12,877] INFO in user_login_boundary: login called
+[2025-05-13 21:22:12,880] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:22:12] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-13 21:22:12,901] INFO in _internal: 127.0.0.1 - - [13/May/2025 21:22:12] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -

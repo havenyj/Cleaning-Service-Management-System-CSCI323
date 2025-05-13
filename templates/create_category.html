@@ -91,7 +91,7 @@ commented by gautam
             <a href="{{ url_for('platform_manager_dashboard.dashboard') }}">Back to Dashboard</a>
         </div>
     </div>
-    <div class="cleaner-dashboard">
+    <div class="platforn-manager-dashboard">
         {% with messages = get_flashed_messages(with_categories=true) %}
             {% if messages %}
                 <div class="flash-container">
@@ -109,6 +109,7 @@ commented by gautam
             </label>
 
             <!-- Available Services Section -->
+             <div class ="p-m">
             <h3>Available Services</h3>
             {% if services %}
             <div class="services-list">
@@ -151,6 +152,7 @@ commented by gautam
                 <button type="submit" class="add-service-btn">Create Category</button>
             </div>
         </form>
+    </div>
     </div>
 </body>
 </html>
