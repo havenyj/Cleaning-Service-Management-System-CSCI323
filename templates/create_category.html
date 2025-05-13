@@ -133,8 +133,7 @@ commented by gautam
             {% if selected_services %}
             <h3>Selected Services</h3>
             <div class="services-list">
-                {% for service_id in selected_services %}
-                    {% set service = Service.get_by_id(service_id) %}
+                {% for service in selected_services %}
                     {% if service %}
                     <div class="service-card selected-service">
                         <div class="service-info">
