@@ -45,6 +45,16 @@
                 <div class="service-info">
                     <strong>{{ service.title }}</strong>
                     <span class="service-category">Category: {{ service.category }}</span>
+                    <div class="service-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">{{service.view_count }}</span>
+                                <span class="stat-label">Views</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">{{ service.shortlist_count }}</span>
+                                <span class="stat-label">Shortlists</span>
+                            </div>
+                        </div>
                 </div>
                 <div class="button-group">
                     <a href="{{ url_for('view_service_details.view_service_details', service_id=service.id) }}" class="view-details-btn">View Details</a>

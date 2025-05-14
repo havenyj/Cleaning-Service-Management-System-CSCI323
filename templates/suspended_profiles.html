@@ -1,57 +1,3 @@
-<!-- <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Suspended Profiles</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
-</head>
-<body>
-    <div class="navbar">
-        <h1>Suspended Profiles</h1>
-        <div>
-            <a href="{{ url_for('user_admin_dashboard.dashboard') }}">Back to Dashboard</a>
-            <a href="{{ url_for('view_profiles.view_profiles') }}">View All Profiles</a>
-        </div>
-    </div>
-
-    <div class="flash-container">
-        {% with messages = get_flashed_messages(with_categories=true) %}
-            {% if messages %}
-                {% for category, message in messages %}
-                    <div class="flash-message {{ category }}">{{ message }}</div>
-                {% endfor %}
-            {% endif %}
-        {% endwith %}
-    </div>
-
-    <div class="profiles-container">
-        {% if profiles %}
-            <div class="profile-cards">
-                {% for profile in profiles %}
-                    <div class="profile-card">
-                        <div class="profile-header">
-                            <h3>{{ profile.role|title }} Profile</h3>
-                            <span class="profile-id">ID: {{ profile.id }}</span>
-                        </div>
-                        <div class="profile-details">
-                            <p><strong>Account:</strong> {{ profile.username }} ({{ profile.email }})</p>
-                            <p><strong>Description:</strong> {{ profile.description or 'No description' }}</p>
-                            <p><strong>Status:</strong> {{ profile.status }}</p>
-                        </div>
-                        <div class="profile-actions">
-                            <form method="POST" action="{{ url_for('suspend_profile.toggle_status', profile_id=profile.id) }}">
-                                <button type="submit" class="unsuspend-btn">Unsuspend</button>
-                            </form>
-                        </div>
-                    </div>
-                {% endfor %}
-            </div>
-        {% else %}
-            <p class="no-profiles">No suspended profiles found.</p>
-        {% endif %}
-    </div>
-</body>
-</html> -->
 
 <!DOCTYPE html>
 <html lang="en">
@@ -100,7 +46,7 @@
                         </div>
                         <div class="profile-actions">
                             {% if profile.account_status != 'suspended' %}
-                                <form method="POST" action="{{ url_for('suspend_profile.toggle_status', profile_id=profile.id) }}">
+                                <form method="POST" action="{{ url_for('suspend_profile_bp.toggle_status', profile_id=profile.id) }}">
                                     <button type="submit" class="unsuspend-btn">Unsuspend</button>
                                 </form>
                             {% endif %}

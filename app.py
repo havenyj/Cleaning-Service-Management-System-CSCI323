@@ -11,6 +11,8 @@ from boundary.user_admin.search_profile_boundary import search_profile_bp
 from boundary.user_admin.search_account_boundary import search_account_bp
 from boundary.user_admin.update_profile_boundary import admin_update_profile_bp
 from boundary.user_admin.update_account_boundary import admin_update_account_bp
+from boundary.user_admin.view_suspended_accounts import  view_suspended_bp
+from boundary.user_admin.view_suspended_profiles import view_suspended_profiles_bp
 
 from boundary.user_register_boundary import user_register_bp;
 from boundary.user_login_boundary import user_login_bp
@@ -88,6 +90,8 @@ app.register_blueprint(search_profile_bp)
 app.register_blueprint(search_account_bp)
 app.register_blueprint(admin_update_profile_bp)
 app.register_blueprint(admin_update_account_bp)
+app.register_blueprint(view_suspended_bp)
+app.register_blueprint(view_suspended_profiles_bp)
 
 # CLEANER 
 app.register_blueprint(cleaner_dashboard_bp)
