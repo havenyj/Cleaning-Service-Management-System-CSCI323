@@ -18,3 +18,6 @@ def dashboard():
     
     # Render the user admin dashboard
     return render_template('cleaner_dashboard.html')
+
+
+#TEST TEST
