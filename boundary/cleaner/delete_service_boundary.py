@@ -22,4 +22,4 @@ def delete(service_id):
     
     return redirect(url_for('cleaner_dashboard.dashboard'))
 
-    return redirect(url_for('cleaner_dashboard.dashboard'))
+

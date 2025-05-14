@@ -23,10 +23,11 @@ from boundary.cleaner.view_service_boundary import cleaner_dashboard_bp
 from boundary.cleaner.search_service_boundary import search_service_bp
 from boundary.cleaner.delete_service_boundary import delete_service_bp
 from boundary.cleaner.update_service_boundary import update_service_bp
-from boundary.cleaner.view_count_boundary import view_count_bp
+# from boundary.cleaner.view_count_boundary import view_count_bp
 from boundary.cleaner.shortlist_count_boundary import shortlist_count_bp
 from boundary.cleaner.cleaner_view_history_boundary import cleaner_history_bp
 from boundary.cleaner.cleaner_search_history_boundary import search_history_bp
+from boundary.cleaner.view_count_boundary import cleaner_view_count_boundary
 
 from boundary.homeowner.homeowner_dashboard import homeowner_dashboard_bp
 from boundary.homeowner.view_cleaner_profile_boundary import view_cleaner_profile
@@ -39,6 +40,7 @@ from boundary.homeowner.view_shortlisted_services_boundary import view_shortlist
 from boundary.homeowner.shortlist_service_boundary import shortlist_service_bp
 from boundary.homeowner.homeowner_view_history_boundary import homeowner_view_history_bp
 from boundary.homeowner.homeowner_search_history_boundary import homeowner_search_history_bp
+from boundary.homeowner.homeowner_view_cleaner import homeowner_view_service_details
 
 
 from boundary.platform_manager.platform_manager_boundary import platform_manager_bp
@@ -91,10 +93,13 @@ app.register_blueprint(create_service_bp)
 app.register_blueprint(search_service_bp)
 app.register_blueprint(delete_service_bp)
 app.register_blueprint(update_service_bp)
-app.register_blueprint(view_count_bp)
+# app.register_blueprint(view_count_bp)
+
 app.register_blueprint(shortlist_count_bp)
 app.register_blueprint(cleaner_history_bp)
 app.register_blueprint(search_history_bp)
+
+app.register_blueprint(cleaner_view_count_boundary)
 
 # PLATFORM MANAGER
 app.register_blueprint(platform_manager_bp)
@@ -115,6 +120,9 @@ app.register_blueprint(view_shortlisted_services_bp)
 app.register_blueprint(shortlist_service_bp)
 app.register_blueprint(homeowner_view_history_bp)
 app.register_blueprint(homeowner_search_history_bp)
+
+app.register_blueprint(homeowner_view_service_details)
+
 
 
 

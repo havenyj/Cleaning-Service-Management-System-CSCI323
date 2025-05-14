@@ -2135,3 +2135,66 @@ body.register-page {
   color: #b30000;
   border: 1px solid #ffb3b3;
 }
+
+
+.ua {
+    max-width: 700px;
+     width: 100%;    
+    margin: 0 auto; /* centers horizontally */
+    padding: 2rem;
+    background-color: #f0f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* centers vertically */
+}
+
+.ua .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.ua label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #155e63;
+    font-weight: 600;
+}
+
+.ua input[type="number"],
+.ua select,
+.ua textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #cce6e6;
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.ua input[type="number"]:focus,
+.ua select:focus,
+.ua textarea:focus {
+    outline: none;
+    border-color: #47b5b5;
+}
+
+.ua .action-btn {
+    display: inline-block;
+    background-color: #47b5b5;
+    color: #ffffff;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.ua .action-btn:hover {
+    background-color: #369e9e;
+}

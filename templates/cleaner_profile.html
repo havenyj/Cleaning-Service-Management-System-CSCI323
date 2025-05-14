@@ -14,8 +14,7 @@
             <a href="{{ url_for('user_login.login') }}">Logout</a> 
         </div>
     </div>
-    
-    
+      
     <div class="flash-container">
         {% with messages = get_flashed_messages(with_categories=true) %}
             {% if messages %}
@@ -39,7 +38,7 @@
                         <h3>{{ service.title }}</h3>
                         <!-- View and Shortlist buttons -->
                         <div class="service-actions">
-                            <form action="{{ url_for('view_count_bp.increment_view_count', service_id=service.id) }}" method="post">
+                            <form action="{{ url_for('homeowner_view_service_details_bp.increment_view_count', service_id=service.id) }}" method="post">
 
                                 <button type="submit" class="view-btn">View Details</button>
                             </form>

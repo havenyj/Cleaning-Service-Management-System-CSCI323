@@ -508,4 +508,16 @@ class Service:
             cursor.close()
             conn.close()
 
+    @staticmethod
+    def get_view_count(service_id):
+        conn = get_connection()
+        cursor = conn.cursor()
+        try:
+            cursor.execute("SELECT view_count FROM services WHERE id = %s", (service_id,))
+            result = cursor.fetchone()
+            return result[0] if result else 0
+        finally:
+            cursor.close()
+            conn.close()
+
 
