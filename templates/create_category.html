@@ -1,4 +1,4 @@
-
+<!-- 
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -74,4 +74,50 @@
     </div>
 </body>
 
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create New Category</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Create New Category</h1>
+        <div>
+            <a href="{{ url_for('platform_manager_dashboard.dashboard') }}">Back to Dashboard</a>
+        </div>
+    </div>
+    <div class="cc-form-container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                <div class="cc-flash-container">
+                {% for category, message in messages %}
+                    <div class="cc-flash-message {{ category }}">{{ message }}</div>
+                {% endfor %}
+                </div>
+            {% endif %}
+        {% endwith %}
+    
+        <form method="POST">
+            <div class="cc-form-group">
+                <label>Category Name: 
+                    <input type="text" name="name" value="{{ name }}" required>
+                </label>
+            </div>
+
+            <div class="cc-form-group">
+                <label>Description (optional):
+                    <textarea name="description">{{ description }}</textarea>
+                </label>
+            </div>
+
+            <div class="create-category-btn-container">
+                <button type="submit" class="cc-update-btn">Create Category</button>
+            </div>
+        </form>
+    </div>
+</body>
 </html>

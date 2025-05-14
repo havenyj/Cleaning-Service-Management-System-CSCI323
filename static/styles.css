@@ -2421,3 +2421,16 @@ body.register-page {
     font-size: 16px;
     color: #00796b;
 }
+
+
+/* Add to styles.css */
+.cc-form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b2dfdb;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: #f5fffe;
+    min-height: 100px;
+    resize: vertical;
+}
