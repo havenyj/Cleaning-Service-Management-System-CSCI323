@@ -81,7 +81,7 @@ def create_services_table():
     conn = get_connection()
     cursor = conn.cursor()
     try:
-        # First create table if not exists
+        # Create services table
         create_table_query = """
             CREATE TABLE IF NOT EXISTS services (
                 id INT AUTO_INCREMENT PRIMARY KEY,
@@ -90,15 +90,17 @@ def create_services_table():
                 cleaner_id INT,
                 view_count INT DEFAULT 0,
                 shortlist_count INT DEFAULT 0,
+                status VARCHAR(20) DEFAULT 'active',
                 FOREIGN KEY (cleaner_id) REFERENCES accounts(id)
             )
         """
         cursor.execute(create_table_query)
         
-        # Check if status column exists
-        cursor.execute("SHOW COLUMNS FROM services LIKE 'status'")
-        if not cursor.fetchone():
-            cursor.execute("ALTER TABLE services ADD COLUMN status VARCHAR(20) DEFAULT 'active'")
+        # Check and remove legacy category_id column if exists
+        cursor.execute("SHOW COLUMNS FROM services LIKE 'category_id'")
+        if cursor.fetchone():
+            cursor.execute("ALTER TABLE services DROP COLUMN category_id")
+            print("Dropped legacy category_id column from services table")
         
         conn.commit()
         print("Table 'services' created/updated successfully.")

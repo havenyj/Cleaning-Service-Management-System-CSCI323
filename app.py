@@ -28,6 +28,7 @@ from boundary.cleaner.shortlist_count_boundary import shortlist_count_bp
 from boundary.cleaner.cleaner_view_history_boundary import cleaner_history_bp
 from boundary.cleaner.cleaner_search_history_boundary import search_history_bp
 from boundary.cleaner.view_count_boundary import cleaner_view_count_boundary
+from boundary.cleaner.view_service_details_boundary import view_service_details_bp
 
 from boundary.homeowner.homeowner_dashboard import homeowner_dashboard_bp
 from boundary.homeowner.view_cleaner_profile_boundary import view_cleaner_profile
@@ -73,6 +74,7 @@ app.config['SESSION_PERMANENT'] = True
 app.register_blueprint(user_login_bp, url_prefix='/auth')
 app.register_blueprint(user_register_bp, url_prefix='/auth')
 app.register_blueprint(update_profile_bp)
+app.register_blueprint(user_logout_bp)
 
 #USER ADMIN
 app.register_blueprint(user_admin_dashboard_bp)
@@ -94,6 +96,7 @@ app.register_blueprint(search_service_bp)
 app.register_blueprint(delete_service_bp)
 app.register_blueprint(update_service_bp)
 # app.register_blueprint(view_count_bp)
+app.register_blueprint(view_service_details_bp)
 
 app.register_blueprint(shortlist_count_bp)
 app.register_blueprint(cleaner_history_bp)

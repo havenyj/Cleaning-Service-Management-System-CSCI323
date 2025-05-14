@@ -1,0 +1,26 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User admin</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Service Details</h1>
+        <div>
+        <a href="{{ url_for('homeowner_dashboard.dashboard') }}">Back to Dashboard</a>
+        <a href="{{ url_for('homeowner_view_cleaner.view_cleaner_profile_func', cleaner_id=service.cleaner_id) }}">Back to Cleaner Profile</a>
+        </div>
+    </div>
+
+    <div class="service-details">
+        <h1>{{ service.title }}</h1>
+        <p>Price: ${{ "%.2f"|format(service.price) }}</p>
+        <p>Cleaner ID: {{ service.cleaner_id }}</p>
+    </div>
+    
+</body>
+</html>

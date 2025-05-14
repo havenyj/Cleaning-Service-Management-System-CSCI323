@@ -36,39 +36,28 @@
     </form>
     
     <!-- View services -->
+    <!-- Updated services list section -->
     <div class="cleaner-dashboard">
         {% if services %}
         <div class="services-list">
             {% for service in services %}
-                <div class="service-card">
-                    <div class="service-info">
-                        <strong>{{ service.title }}</strong>
-                        <span class="service-price">${{ "%.2f"|format(service.price) }}</span>
-                        
-                        <div class="service-stats">
-                            <div class="stat-item">
-                                <span class="stat-value">{{service.view_count }}</span>
-                                <span class="stat-label">Views</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-value">{{ service.shortlist_count }}</span>
-                                <span class="stat-label">Shortlists</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="button-group">
-                        <a href="{{ url_for('update_service.update', service_id=service.id) }}">
-                            <button class="update-btn">Update</button>
-                        </a>
-                        <form method="POST" action="{{ url_for('delete_service.delete', service_id=service.id) }}">
-                            <button type="submit" class="delete-btn">Delete</button>
-                        </form>
-                    </div>
+            <div class="service-card">
+                <div class="service-info">
+                    <strong>{{ service.title }}</strong>
+                    <span class="service-category">Category: {{ service.category }}</span>
                 </div>
+                <div class="button-group">
+                    <a href="{{ url_for('view_service_details.view_service_details', service_id=service.id) }}" class="view-details-btn">View Details</a>
+                    <a href="{{ url_for('update_service.update', service_id=service.id) }}" class="update-btn">Update</a>
+                    <form action="{{ url_for('delete_service.delete', service_id=service.id) }}" method="POST" style="display: inline;">
+                        <button type="submit" class="delete-btn">Delete</button>
+                    </form>
+                </div>
+            </div>
             {% endfor %}
         </div>
         {% else %}
-            <p class="no-services">No services found.</p>
+            <p class="no-services-new">No services found.</p>
         {% endif %}
     </div>
 

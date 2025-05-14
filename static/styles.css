@@ -2198,3 +2198,226 @@ body.register-page {
 .ua .action-btn:hover {
     background-color: #369e9e;
 }
+
+/* Updated Service Card Styles */
+.services-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.service-card {
+    background: #f5fffe;
+    border: 1px solid #b2dfdb;
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 121, 107, 0.1);
+}
+
+.service-info {
+    flex: 1;
+}
+
+.service-info strong {
+    font-size: 1.2rem;
+    color: #004d40;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.service-category {
+    font-size: 0.9rem;
+    color: #00796b;
+    font-style: italic;
+}
+
+.button-group {
+    display: flex;
+    gap: 0.8rem;
+    min-width: 150px;
+}
+
+.view-details-btn {
+    padding: 8px 16px;
+    background-color: #00796b;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.view-details-btn:hover {
+    background-color: #004d40;
+}
+
+.update-btn {
+    padding: 8px 16px;
+    /* background-color: #388e3c; */
+    background-color: #00796b;
+
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.update-btn:hover {
+    background-color: #004d40;
+
+    /* background-color: #2e7d32; */
+}
+
+.delete-btn {
+    padding: 8px 16px;
+    background-color: #00796b;
+
+    /* background-color: #d32f2f; */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.delete-btn:hover {
+    background-color: #b71c1c;
+}
+
+/* Create Service Form Styles */
+.create-service-form {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: #f5fffe;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 121, 107, 0.1);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #004d40;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #b2dfdb;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.create-service-btn {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #00796b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.create-service-btn:hover {
+    background-color: #004d40;
+}
+
+/* Add these styles to styles.css */
+
+.save-button {
+    background: #00796b;
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1.1rem;
+    transition: background-color 0.3s;
+}
+
+.save-button:hover {
+    background-color: #004d40;
+   
+}
+
+.update-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.form-group input, 
+.form-group select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #b2dfdb;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.service-details-container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.service-info-card {
+    background-color: #e0f7f4;
+    border: 1px solid #b2dfdb;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.service-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.service-header h2 {
+    color: #004d40;
+    margin: 0;
+}
+
+.service-id {
+    font-size: 14px;
+    color: #00796b;
+}
+
+.service-category, .service-price {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.service-stats {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.stat-item {
+    font-size: 16px;
+    color: #00796b;
+}

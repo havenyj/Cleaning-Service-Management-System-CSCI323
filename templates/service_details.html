@@ -1,4 +1,4 @@
-
+<!-- 
 
 <!DOCTYPE html>
 <html lang="en">
@@ -8,7 +8,6 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
 </head>
 <body>
-    <!-- Navbar -->
     <div class="navbar">
         <h1>Service Details</h1>
         <div>
@@ -23,5 +22,47 @@
         <p>Cleaner ID: {{ service.cleaner_id }}</p>
     </div>
     
+</body>
+</html> -->
+
+
+<!-- templates/service_details.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Service Details</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Service Details</h1>
+        <div>
+            <a href="{{ url_for('cleaner_dashboard.dashboard') }}">Back to Dashboard</a>
+            <a href="{{ url_for('user_logout.logout') }}">Logout</a>  <!-- Fixed logout endpoint -->
+        </div>
+    </div>
+    <div class="service-details-container">
+        <div class="service-info-card">
+            <div class="service-header">
+                <h2>{{ service.title }}</h2>
+                <span class="service-id">Service ID: {{ service.id }}</span>
+            </div>
+            <div class="service-category">
+                <strong>Category:</strong> {{ service.category }}
+            </div>
+            <div class="service-price">
+                <strong>Price:</strong> ${{ "%.2f"|format(service.price) }}
+            </div>
+            <div class="service-stats">
+                <div class="stat-item">
+                    <strong>Views:</strong> {{ service.view_count }}
+                </div>
+                <div class="stat-item">
+                    <strong>Shortlists:</strong> {{ service.shortlist_count }}
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
 </html>
