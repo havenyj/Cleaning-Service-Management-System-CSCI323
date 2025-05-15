@@ -138,6 +138,7 @@
 
 from flask import Blueprint, render_template, request, flash, redirect, url_for, session
 from controller.platform_manager.update_category_controller import UpdateCategoryController
+from support_functions.support_functions import get_category
 import logging
 
 logger = logging.getLogger(__name__)
@@ -164,7 +165,7 @@ def update_category(category_id):
         
         return redirect(url_for('update_category.update_category', category_id=category_id))
 
-    category = controller.get_category(category_id)
+    category = get_category(category_id)
     return render_template('update_category.html', 
                          category=category)
 

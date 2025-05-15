@@ -14,24 +14,25 @@ from boundary.user_admin.update_account_boundary import admin_update_account_bp
 from boundary.user_admin.view_suspended_accounts import  view_suspended_bp
 from boundary.user_admin.view_suspended_profiles import view_suspended_profiles_bp
 
-from boundary.user_register_boundary import user_register_bp;
 from boundary.user_login_boundary import user_login_bp
 from boundary.user_logout_boundary import user_logout_bp
-from boundary.user_update_profile_boundary import update_profile_bp
 from boundary.user_admin.user_admin_dashboard_boundary import user_admin_dashboard_bp
+
+# CLEANER
 from boundary.cleaner.cleaner_dashboard import cleaner_dashboard_bp;
 from boundary.cleaner.create_service_boundary import create_service_bp
 from boundary.cleaner.view_service_boundary import cleaner_dashboard_bp
 from boundary.cleaner.search_service_boundary import search_service_bp
 from boundary.cleaner.delete_service_boundary import delete_service_bp
 from boundary.cleaner.update_service_boundary import update_service_bp
-# from boundary.cleaner.view_count_boundary import view_count_bp
+
 from boundary.cleaner.shortlist_count_boundary import shortlist_count_bp
 from boundary.cleaner.cleaner_view_history_boundary import cleaner_history_bp
 from boundary.cleaner.cleaner_search_history_boundary import search_history_bp
 from boundary.cleaner.view_count_boundary import cleaner_view_count_boundary
 from boundary.cleaner.view_service_details_boundary import view_service_details_bp
 
+#HOMEOWNER
 from boundary.homeowner.homeowner_dashboard import homeowner_dashboard_bp
 from boundary.homeowner.view_cleaner_profile_boundary import view_cleaner_profile
 from boundary.homeowner.search_cleaner_boundary import search_cleaner_bp
@@ -45,13 +46,14 @@ from boundary.homeowner.homeowner_view_history_boundary import homeowner_view_hi
 from boundary.homeowner.homeowner_search_history_boundary import homeowner_search_history_bp
 from boundary.homeowner.homeowner_view_cleaner import homeowner_view_service_details
 
-
+#PLATFORM MANAGER
 from boundary.platform_manager.platform_manager_boundary import platform_manager_bp
 from boundary.platform_manager.search_category_boundary import search_category_bp
 from boundary.platform_manager.create_category_boundary import create_category_bp
 from boundary.platform_manager.update_category_boundary import update_category_bp
 from boundary.platform_manager.suspend_category_boundary import suspend_category_bp
 from boundary.platform_manager.view_category_boundary import view_category_bp
+from boundary.platform_manager.support_view_suspended_category import support_view_suspended_category_bp
 
 
 from datetime import timedelta
@@ -73,9 +75,8 @@ app = Flask(__name__)
 app.secret_key = 'your_very_strong_secret_key_here'  
 app.config['SESSION_PERMANENT'] = True
 
+#LOGIN LOGOUT
 app.register_blueprint(user_login_bp, url_prefix='/auth')
-app.register_blueprint(user_register_bp, url_prefix='/auth')
-app.register_blueprint(update_profile_bp)
 app.register_blueprint(user_logout_bp)
 
 #USER ADMIN
@@ -99,13 +100,10 @@ app.register_blueprint(create_service_bp)
 app.register_blueprint(search_service_bp)
 app.register_blueprint(delete_service_bp)
 app.register_blueprint(update_service_bp)
-# app.register_blueprint(view_count_bp)
 app.register_blueprint(view_service_details_bp)
-
 app.register_blueprint(shortlist_count_bp)
 app.register_blueprint(cleaner_history_bp)
 app.register_blueprint(search_history_bp)
-
 app.register_blueprint(cleaner_view_count_boundary)
 
 # PLATFORM MANAGER
@@ -114,7 +112,8 @@ app.register_blueprint(search_category_bp)
 app.register_blueprint(create_category_bp)
 app.register_blueprint(update_category_bp)
 app.register_blueprint(suspend_category_bp)
-app.register_blueprint(view_category_bp)  
+app.register_blueprint(view_category_bp)
+app.register_blueprint(support_view_suspended_category_bp)
 
 # HOMEOWNER
 app.register_blueprint(homeowner_dashboard_bp, url_prefix='/homeowner')
@@ -127,7 +126,6 @@ app.register_blueprint(view_shortlisted_services_bp)
 app.register_blueprint(shortlist_service_bp)
 app.register_blueprint(homeowner_view_history_bp)
 app.register_blueprint(homeowner_search_history_bp)
-
 app.register_blueprint(homeowner_view_service_details)
 
 

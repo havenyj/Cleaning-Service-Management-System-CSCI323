@@ -28,48 +28,6 @@ class UserProfile:
             cursor.close()
             conn.close()
 
-    # @staticmethod
-    # def toggle_status(profile_id):
-    #     conn = get_connection()
-    #     cursor = conn.cursor()
-    #     try:
-    #         # Ensure status column exists in profiles
-    #         cursor.execute("SHOW COLUMNS FROM profiles LIKE 'status'")
-    #         if not cursor.fetchone():
-    #             cursor.execute("ALTER TABLE profiles ADD COLUMN status VARCHAR(20) DEFAULT 'active'")
-    #             conn.commit()
-
-    #         # Get current status and profile details
-    #         cursor.execute("SELECT status, account_id, role FROM profiles WHERE id = %s", (profile_id,))
-    #         result = cursor.fetchone()
-    #         if not result:
-    #             return False
-    #         current_status, account_id, role = result
-            
-    #         new_status = 'suspended' if current_status == 'active' else 'active'
-    #         cursor.execute("UPDATE profiles SET status = %s WHERE id = %s", (new_status, profile_id))
-            
-    #         # If cleaner profile, update services status
-    #         if role == 'cleaner':
-    #             # Ensure services table has status column
-    #             cursor.execute("SHOW COLUMNS FROM services LIKE 'status'")
-    #             if not cursor.fetchone():
-    #                 cursor.execute("ALTER TABLE services ADD COLUMN status VARCHAR(20) DEFAULT 'active'")
-    #                 conn.commit()
-                    
-    #             cursor.execute("UPDATE services SET status = %s WHERE cleaner_id = %s", 
-    #                         (new_status, account_id))
-            
-    #         conn.commit()
-    #         return True
-    #     except Exception as e:
-    #         logger.error(f"Error toggling profile status: {e}")
-    #         conn.rollback()
-    #         return False
-    #     finally:
-    #         cursor.close()
-    #         conn.close()
-
     @staticmethod
     def toggle_status(profile_id):
         conn = get_connection()
@@ -92,71 +50,6 @@ class UserProfile:
         finally:
             cursor.close()
             conn.close()
-
-    # @staticmethod
-    # def get_all_profiles(status=None):
-    #     conn = get_connection()
-    #     cursor = conn.cursor(dictionary=True)
-    #     try:
-    #         query = """
-    #             SELECT p.*, a.username, a.email 
-    #             FROM profiles p
-    #             JOIN accounts a ON p.account_id = a.id
-    #         """
-    #         if status:
-    #             query += " WHERE p.status = %s"
-    #             cursor.execute(query, (status,))
-    #         else:
-    #             cursor.execute(query)
-    #         return cursor.fetchall()
-    #     finally:
-    #         cursor.close()
-    #         conn.close()
-
-    # @staticmethod
-    # def get_all_profiles(status=None):
-    #     conn = get_connection()
-    #     cursor = conn.cursor(dictionary=True)
-    #     try:
-    #         query = """
-    #             SELECT p.*, a.username, a.email 
-    #             FROM profiles p
-    #             JOIN accounts a ON p.account_id = a.id
-    #         """
-    #         if status:
-    #             query += " WHERE p.status = %s"
-    #             cursor.execute(query, (status,))
-    #         else:
-    #             cursor.execute(query)
-    #         return cursor.fetchall()
-    #     finally:
-    #         cursor.close()
-    #         conn.close()
-
-    # @staticmethod
-    # def get_all_profiles(status=None):
-    #     conn = get_connection()
-    #     cursor = conn.cursor(dictionary=True)
-    #     try:
-    #         query = """
-    #             SELECT 
-    #                 p.*, 
-    #                 a.username, 
-    #                 a.email,
-    #                 a.status AS account_status
-    #             FROM profiles p
-    #             JOIN accounts a ON p.account_id = a.id
-    #         """
-    #         if status:
-    #             query += " WHERE p.status = %s"
-    #             cursor.execute(query, (status,))
-    #         else:
-    #             cursor.execute(query)
-                
-    #         return cursor.fetchall()
-    #     finally:
-    #         cursor.close()
-    #         conn.close()
 
     @staticmethod
     def get_all_profiles(status=None):

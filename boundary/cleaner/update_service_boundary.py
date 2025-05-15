@@ -1,7 +1,6 @@
 
 from flask import Blueprint, request, render_template, flash, redirect, url_for
 from controller.cleaner.update_service_controller import UpdateServiceController
-from entity.service import Service
 import logging
 
 logger = logging.getLogger(__name__)

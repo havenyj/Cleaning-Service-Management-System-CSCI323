@@ -31,27 +31,6 @@ class Service:
             cursor.close()
             conn.close()
 
-    # @staticmethod
-    # def get_services_by_cleaner_id(cleaner_id):
-    #     logging.info("get_services_by_cleaner_id called")
-
-    #     conn = get_connection()
-    #     cursor = conn.cursor()
-    #     query = """SELECT id, title, price, view_count, shortlist_count FROM services WHERE cleaner_id = %s AND status = 'active'"""
-    #     cursor.execute(query, (cleaner_id,))
-    #     rows = cursor.fetchall()
-    #     cursor.close()
-    #     conn.close()
-        
-    #     services = []
-    #     for row in rows:
-    #         service = Service(id=row[0], title=row[1], price=row[2], cleaner_id=cleaner_id)
-    #         service.view_count = row[3]
-    #         service.shortlist_count = row[4]
-    #         services.append(service)
-        
-    #     return services
-
     @staticmethod
     def get_services_by_cleaner_id(cleaner_id):
         logging.info("get_services_by_cleaner_id called")
@@ -77,30 +56,6 @@ class Service:
         
         return services
     
-    # @classmethod
-    # def get_service_with_category(cls, service_id):
-    #     conn = get_connection()
-    #     cursor = conn.cursor(dictionary=True)
-    #     try:
-    #         query = """
-    #             SELECT s.id, s.title, s.price, s.cleaner_id, s.view_count, s.shortlist_count, c.name as category_name 
-    #             FROM services s
-    #             LEFT JOIN category_service_mapping cm ON s.id = cm.service_id
-    #             LEFT JOIN categories c ON cm.category_id = c.id
-    #             WHERE s.id = %s
-    #         """
-    #         cursor.execute(query, (service_id,))
-    #         service = cursor.fetchone()
-    #         if service:
-    #             service['category'] = service.get('category_name', 'Uncategorized')
-    #         return service
-    #     except Exception as e:
-    #         logger.error(f"Error fetching service with category: {str(e)}")
-    #         return None
-    #     finally:
-    #         cursor.close()
-    #         conn.close()
-
     @classmethod
     def get_service_with_category(cls, service_id):
         conn = get_connection()
@@ -268,24 +223,6 @@ class Service:
             cursor.close()
             conn.close()
     
-    # @staticmethod
-    # def disassociate_from_category(service_id, category_id):
-    #     logging.info("disassociate_from_category called")
-
-    #     conn = get_connection()
-    #     cursor = conn.cursor()
-    #     query = "DELETE FROM categories WHERE service_id = %s AND category_id = %s"
-    #     try:
-    #         cursor.execute(query, (service_id, category_id))
-    #         conn.commit()
-    #         return True
-    #     except mysql.connector.Error as err:
-    #         print(f"Error disassociating service from category: {err}")
-    #         return False
-    #     finally:
-    #         cursor.close()
-    #         conn.close()
-
     @staticmethod
     def disassociate_from_category(service_id):
         logging.info(f"Disassociating all categories from service {service_id}")
@@ -349,9 +286,6 @@ class Service:
             cursor.close()
             conn.close()
 
-
-   
-
     @staticmethod
     def get_view_count_for_cleaner(service_id, cleaner_id):
         logging.info("get_view_count_for_cleaner called")
@@ -400,8 +334,6 @@ class Service:
             cursor.close()
             conn.close()
 
-    
-
     @staticmethod
     def add_to_shortlist(homeowner_id, service_id):
         logging.info("add_to_shortlist called")
@@ -425,7 +357,6 @@ class Service:
         finally:
             cursor.close()
             conn.close()
-
 
     @classmethod
     def get_all_history(cls, cleaner_id):
@@ -456,8 +387,6 @@ class Service:
             cursor.close()
             conn.close()
     
- 
-
     @staticmethod
     def search_history(cleaner_id, service_title, start_date, end_date):
         """

@@ -106,35 +106,11 @@ class Category:
             cursor.close()
             conn.close()
 
-    # Methods moved from PlatformManager
-    # @staticmethod
-    # def create(name, description=None):
-    #     logging.info("Creating new category")
-    #     new_category = Category(name=name, description=description)
-    #     return new_category.save_to_db()
-
     @staticmethod
     def create(name, description=None):
         logging.info("Creating new category")
         new_category = Category(name=name, description=description)
         return new_category.save_to_db()
-
-    # @staticmethod
-    # def update_name(category_id, new_name):
-    #     logging.info(f"Updating category {category_id} name to {new_name}")
-    #     conn = get_connection()
-    #     cursor = conn.cursor()
-    #     try:
-    #         query = "UPDATE categories SET name = %s WHERE id = %s"
-    #         cursor.execute(query, (new_name, category_id))
-    #         conn.commit()
-    #         return cursor.rowcount > 0
-    #     except Exception as e:
-    #         print(f"Error updating category name: {e}")
-    #         return False
-    #     finally:
-    #         cursor.close()
-    #         conn.close()
 
     @staticmethod
     def update(category_id, new_name, new_description):

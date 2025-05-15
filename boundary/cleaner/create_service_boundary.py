@@ -104,7 +104,7 @@
 from flask import Blueprint, render_template, request, redirect, url_for, flash, session
 from controller.cleaner.create_service_controller import CreateServiceController
 import logging
-
+from support_functions.support_functions import associate_with_category, get_all_categories
 logger = logging.getLogger(__name__)
 
 create_service_bp = Blueprint('create_service', __name__, template_folder='templates')
@@ -117,7 +117,7 @@ def add_service():
         return redirect(url_for('user_login.login'))
 
     controller = CreateServiceController()
-    categories = controller.get_all_categories()
+    categories = get_all_categories()
 
     if request.method == 'POST':
         title = request.form.get('title')

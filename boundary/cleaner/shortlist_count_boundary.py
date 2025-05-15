@@ -1,5 +1,4 @@
 from flask import Blueprint, redirect, url_for, session, flash, request, render_template
-from entity.service import Service
 import logging
 
 logger = logging.getLogger(__name__)
