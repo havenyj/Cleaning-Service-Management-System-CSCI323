@@ -163,9 +163,11 @@
 #     for cleaner_id in cleaner_ids:
 #         for _ in range(4):
 #             title, price = services[service_index]
+#             # Generate random view count between 10-25
+#             view_count = random.randint(10, 25)
 #             execute_query(
-#                 "INSERT INTO services (title, price, cleaner_id) VALUES (%s, %s, %s)",
-#                 (title, price, cleaner_id)
+#                 "INSERT INTO services (title, price, cleaner_id, view_count) VALUES (%s, %s, %s, %s)",
+#                 (title, price, cleaner_id, view_count)
 #             )
 #             service_index += 1
 
@@ -242,6 +244,19 @@
     
 #     print(f"Created {created} shortlisted service entries")
 
+# def update_shortlist_counts():
+#     # Update shortlist counts based on actual shortlisted_services entries
+#     cursor.execute("""
+#         UPDATE services s
+#         SET shortlist_count = (
+#             SELECT COUNT(*) 
+#             FROM shortlisted_services ss 
+#             WHERE ss.service_id = s.id
+#         )
+#     """)
+#     conn.commit()
+#     print(f"Updated shortlist counts for {cursor.rowcount} services")
+
 # def create_service_history():
 #     service_ids = get_random_ids("services", 100)
 #     homeowner_ids = get_random_ids("profiles WHERE role = 'homeowner'", 65)
@@ -251,6 +266,13 @@
 #         cursor.execute("SELECT cleaner_id FROM services WHERE id = %s", (service_id,))
 #         cleaner_id = cursor.fetchone()[0]
         
+#         # Generate random date in 2025
+#         start_date = datetime(2025, 1, 1)
+#         end_date = datetime(2025, 12, 31)
+#         booking_date = start_date + timedelta(
+#             seconds=random.randint(0, int((end_date - start_date).total_seconds()))
+#         )
+        
 #         execute_query(
 #             "INSERT INTO service_history (service_id, cleaner_id, homeowner_id, booking_date, status) "
 #             "VALUES (%s, %s, %s, %s, %s)",
@@ -258,7 +280,7 @@
 #                 service_id,
 #                 cleaner_id,
 #                 random.choice(homeowner_ids),
-#                 fake.date_time_between(start_date="-2y", end_date="now"),
+#                 booking_date,
 #                 random.choice(["completed", "pending", "cancelled"])
 #             )
 #         )
@@ -283,13 +305,15 @@
 #     print("Creating shortlisted entries...")
 #     create_shortlists()
     
+#     print("Updating service shortlist counts...")
+#     update_shortlist_counts()
+    
 #     print("Creating service history...")
 #     create_service_history()
     
 #     print("\nTest data generation complete!")
 #     cursor.close()
 #     conn.close()
-
 
 import random
 from datetime import datetime, timedelta
@@ -323,6 +347,34 @@ def execute_query(query, params=None):
 def get_random_ids(table, count):
     cursor.execute(f"SELECT id FROM {table}")
     return [row[0] for row in cursor.fetchall()][:count]
+
+def truncate_tables():
+    """Truncate all tables that will be populated with test data"""
+    tables = [
+        'service_history',
+        'shortlisted_services',
+        'shortlisted_cleaners',
+        'category_service_mapping',
+        'services',
+        'categories',
+        'profiles',
+        'accounts'
+    ]
+    
+    # Disable foreign key checks temporarily
+    cursor.execute("SET FOREIGN_KEY_CHECKS = 0")
+    
+    for table in tables:
+        try:
+            cursor.execute(f"TRUNCATE TABLE {table}")
+            print(f"Truncated table: {table}")
+        except mysql.connector.Error as err:
+            print(f"Error truncating {table}: {err}")
+            conn.rollback()
+    
+    # Re-enable foreign key checks
+    cursor.execute("SET FOREIGN_KEY_CHECKS = 1")
+    conn.commit()
 
 # ========================
 # Account Generation
@@ -454,8 +506,8 @@ def create_services():
     for cleaner_id in cleaner_ids:
         for _ in range(4):
             title, price = services[service_index]
-            # Generate random view count between 10-50 (more modest range)
-            view_count = random.randint(10, 50)
+            # Generate random view count between 10-25
+            view_count = random.randint(10, 25)
             execute_query(
                 "INSERT INTO services (title, price, cleaner_id, view_count) VALUES (%s, %s, %s, %s)",
                 (title, price, cleaner_id, view_count)
@@ -557,6 +609,13 @@ def create_service_history():
         cursor.execute("SELECT cleaner_id FROM services WHERE id = %s", (service_id,))
         cleaner_id = cursor.fetchone()[0]
         
+        # Generate random date in 2025
+        start_date = datetime(2025, 1, 1)
+        end_date = datetime(2025, 12, 31)
+        booking_date = start_date + timedelta(
+            seconds=random.randint(0, int((end_date - start_date).total_seconds()))
+        )
+        
         execute_query(
             "INSERT INTO service_history (service_id, cleaner_id, homeowner_id, booking_date, status) "
             "VALUES (%s, %s, %s, %s, %s)",
@@ -564,7 +623,7 @@ def create_service_history():
                 service_id,
                 cleaner_id,
                 random.choice(homeowner_ids),
-                fake.date_time_between(start_date="-2y", end_date="now"),
+                booking_date,
                 random.choice(["completed", "pending", "cancelled"])
             )
         )
@@ -574,25 +633,28 @@ def create_service_history():
 # ========================
 
 if __name__ == "__main__":
-    print("Creating accounts and profiles...")
+    print("Truncating existing test data...")
+    truncate_tables()
+    
+    print("\nCreating accounts and profiles...")
     create_accounts()
     
-    print("Creating categories...")
+    print("\nCreating categories...")
     create_categories()
     
-    print("Creating services...")
+    print("\nCreating services...")
     create_services()
     
-    print("Creating category-service mappings...")
+    print("\nCreating category-service mappings...")
     create_mappings()
     
-    print("Creating shortlisted entries...")
+    print("\nCreating shortlisted entries...")
     create_shortlists()
     
-    print("Updating service shortlist counts...")
+    print("\nUpdating service shortlist counts...")
     update_shortlist_counts()
     
-    print("Creating service history...")
+    print("\nCreating service history...")
     create_service_history()
     
     print("\nTest data generation complete!")
