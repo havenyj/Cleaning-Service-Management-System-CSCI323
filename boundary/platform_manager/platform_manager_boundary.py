@@ -1,7 +1,8 @@
 
-
 from flask import Blueprint, render_template, session, redirect, url_for, flash
 from entity.category import Category
+from controller.platform_manager.retrieve_category_controller import RetrieveCategoryController
+# from controller.platform_manager.retrieve_category_controller import RetrieveCategoryController
 # from entity.category_service_mapping import CategoryMapping
 import logging
 
@@ -18,8 +19,9 @@ def dashboard():
         flash("You need to log in as a platform manager first", "error")
         return redirect(url_for('user_login.login'))
     
-    # Only show active categories
-    categories = Category.get_all_categories(status='active')
+    
+    controller = RetrieveCategoryController()
+    categories = controller.get_active_categories()
     #changed by gautam
     #categories = CategoryMapping.get_all_catserv_mapping()
     return render_template('platform_manager_dashboard.html', 

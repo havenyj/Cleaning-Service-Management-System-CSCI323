@@ -151,13 +151,25 @@ class Category:
             conn.close()
 
     @staticmethod
-    def search(query):
-        logging.info(f"Searching categories with query: {query}")
+    def search(query):  
+        logging.info(f"Category.search() called with query: {query}")
+        
+        # Try ID search first
+        try:
+            category_id = int(query)
+            category = Category.get_by_id(category_id)  # ✅ Reusing your existing method
+            return [category] if category else []
+        except ValueError:
+            pass  # Not a number, continue with name/description search
+
+        # Name/description search
         conn = get_connection()
         cursor = conn.cursor(dictionary=True)
         try:
             query_string = "SELECT * FROM categories WHERE name LIKE %s OR description LIKE %s"
-            cursor.execute(query_string, (f"%{query}%", f"%{query}%"))
+            like_query = f"%{query}%"
+            cursor.execute(query_string, (like_query, like_query))
+            results = cursor.fetchall()
             return [
                 Category(
                     id=row['id'],
@@ -165,10 +177,10 @@ class Category:
                     description=row['description'],
                     status=row.get('status', 'active')
                 )
-                for row in cursor.fetchall()
+                for row in results
             ]
         except Exception as e:
-            print(f"Error searching categories: {e}")
+            logging.error(f"Error during category search: {e}")
             return []
         finally:
             cursor.close()

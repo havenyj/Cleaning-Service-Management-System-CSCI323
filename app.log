@@ -5653,3 +5653,435 @@
 [2025-05-15 12:06:16,845] INFO in app: Logger started successfully....
 [2025-05-15 12:06:16,866] WARNING in _internal:  * Debugger is active!
 [2025-05-15 12:06:16,871] INFO in _internal:  * Debugger PIN: 795-941-954
+[2025-05-16 16:15:55,689] INFO in app: Logger started successfully....
+[2025-05-16 16:15:55,733] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-16 16:15:55,734] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-16 16:15:55,738] INFO in _internal:  * Restarting with stat
+[2025-05-16 16:15:56,187] INFO in app: Logger started successfully....
+[2025-05-16 16:15:56,211] WARNING in _internal:  * Debugger is active!
+[2025-05-16 16:15:56,216] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-16 16:24:31,878] INFO in app: Logger started successfully....
+[2025-05-16 16:24:31,916] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-16 16:24:31,916] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-16 16:24:31,919] INFO in _internal:  * Restarting with stat
+[2025-05-16 16:24:32,391] INFO in app: Logger started successfully....
+[2025-05-16 16:24:32,414] WARNING in _internal:  * Debugger is active!
+[2025-05-16 16:24:32,418] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-16 16:33:02,017] INFO in app: Logger started successfully....
+[2025-05-16 16:33:02,054] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-16 16:33:02,055] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-16 16:33:02,058] INFO in _internal:  * Restarting with stat
+[2025-05-16 16:33:02,511] INFO in app: Logger started successfully....
+[2025-05-16 16:33:02,533] WARNING in _internal:  * Debugger is active!
+[2025-05-16 16:33:02,538] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-16 16:33:26,358] INFO in app: Logger started successfully....
+[2025-05-16 16:33:26,393] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-16 16:33:26,394] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-16 16:33:26,396] INFO in _internal:  * Restarting with stat
+[2025-05-16 16:33:26,818] INFO in app: Logger started successfully....
+[2025-05-16 16:33:26,843] WARNING in _internal:  * Debugger is active!
+[2025-05-16 16:33:26,847] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-16 16:33:49,889] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:33:49] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-16 16:33:49,901] INFO in user_login_boundary: login called
+[2025-05-16 16:33:49,922] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:33:49] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-16 16:33:50,042] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:33:50] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-16 16:33:50,064] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:33:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2025-05-16 16:39:13,010] INFO in user_login_boundary: login called
+[2025-05-16 16:39:13,016] INFO in user_login_controller: authenticate called
+[2025-05-16 16:39:13,043] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:39:13] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-16 16:39:13,051] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-16 16:39:13,064] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:39:13] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-16 16:39:13,101] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:39:13] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-16 16:39:15,662] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:39:15] "GET /admin/accounts HTTP/1.1" 200 -
+[2025-05-16 16:39:15,683] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:39:15] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-16 16:39:29,833] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-16 16:39:29,834] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:39:29] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-16 16:39:29,853] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:39:29] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-16 16:39:31,234] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:39:31] "GET /admin/profiles HTTP/1.1" 200 -
+[2025-05-16 16:39:31,258] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:39:31] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-16 16:39:55,115] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-16 16:39:55,116] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:39:55] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-16 16:39:55,137] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:39:55] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-16 16:41:02,087] INFO in user_login_boundary: login called
+[2025-05-16 16:41:02,088] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:41:02] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-16 16:41:02,113] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:41:02] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-16 16:41:41,072] INFO in user_login_boundary: login called
+[2025-05-16 16:41:41,075] INFO in user_login_controller: authenticate called
+[2025-05-16 16:41:41,093] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:41:41] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-16 16:41:41,100] INFO in user_login_boundary: login called
+[2025-05-16 16:41:41,101] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:41:41] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-16 16:41:41,118] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:41:41] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-16 16:41:57,349] INFO in user_login_boundary: login called
+[2025-05-16 16:41:57,351] INFO in user_login_controller: authenticate called
+[2025-05-16 16:41:57,374] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:41:57] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-16 16:41:57,381] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-16 16:41:57,384] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:41:57] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-16 16:41:57,432] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:41:57] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-16 16:41:59,663] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:41:59] "GET /admin/accounts HTTP/1.1" 200 -
+[2025-05-16 16:41:59,696] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:41:59] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-16 16:42:06,765] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-16 16:42:06,767] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:42:06] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-16 16:42:06,788] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:42:06] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-16 16:42:07,834] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:42:07] "GET /admin/profiles HTTP/1.1" 200 -
+[2025-05-16 16:42:07,861] INFO in _internal: 127.0.0.1 - - [16/May/2025 16:42:07] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-16 22:52:39,268] INFO in app: Logger started successfully....
+[2025-05-16 22:52:39,335] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-16 22:52:39,337] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-16 22:52:39,340] INFO in _internal:  * Restarting with stat
+[2025-05-16 22:52:39,783] INFO in app: Logger started successfully....
+[2025-05-16 22:52:39,810] WARNING in _internal:  * Debugger is active!
+[2025-05-16 22:52:39,814] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-16 22:52:48,198] INFO in _internal: 127.0.0.1 - - [16/May/2025 22:52:48] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-16 22:52:48,209] INFO in user_login_boundary: login called
+[2025-05-16 22:52:48,256] INFO in _internal: 127.0.0.1 - - [16/May/2025 22:52:48] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-16 22:52:48,345] INFO in _internal: 127.0.0.1 - - [16/May/2025 22:52:48] "GET /static/styles.css HTTP/1.1" 200 -
+[2025-05-16 22:52:48,365] INFO in _internal: 127.0.0.1 - - [16/May/2025 22:52:48] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2025-05-16 22:53:58,033] INFO in app: Logger started successfully....
+[2025-05-16 22:53:58,064] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-16 22:53:58,064] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-16 22:53:58,066] INFO in _internal:  * Restarting with stat
+[2025-05-16 22:53:58,539] INFO in app: Logger started successfully....
+[2025-05-16 22:53:58,562] WARNING in _internal:  * Debugger is active!
+[2025-05-16 22:53:58,566] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-16 23:02:30,827] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-16 23:02:30,866] INFO in _internal:  * Restarting with stat
+[2025-05-16 23:02:31,342] INFO in app: Logger started successfully....
+[2025-05-16 23:02:31,367] WARNING in _internal:  * Debugger is active!
+[2025-05-16 23:02:31,370] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-16 23:02:33,686] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-16 23:02:33,723] INFO in _internal:  * Restarting with stat
+[2025-05-16 23:02:34,181] INFO in app: Logger started successfully....
+[2025-05-16 23:02:34,206] WARNING in _internal:  * Debugger is active!
+[2025-05-16 23:02:34,209] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-16 23:10:57,370] INFO in app: Logger started successfully....
+[2025-05-16 23:10:57,406] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-16 23:10:57,407] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-16 23:10:57,408] INFO in _internal:  * Restarting with stat
+[2025-05-16 23:10:57,898] INFO in app: Logger started successfully....
+[2025-05-16 23:10:57,923] WARNING in _internal:  * Debugger is active!
+[2025-05-16 23:10:57,926] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-16 23:41:42,732] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-16 23:41:42,786] INFO in _internal:  * Restarting with stat
+[2025-05-16 23:41:43,370] INFO in app: Logger started successfully....
+[2025-05-16 23:41:43,398] WARNING in _internal:  * Debugger is active!
+[2025-05-16 23:41:43,403] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-16 23:49:41,575] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-16 23:49:41,621] INFO in _internal:  * Restarting with stat
+[2025-05-16 23:49:42,113] INFO in app: Logger started successfully....
+[2025-05-16 23:49:42,137] WARNING in _internal:  * Debugger is active!
+[2025-05-16 23:49:42,141] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-16 23:49:50,034] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-16 23:49:50,098] INFO in _internal:  * Restarting with stat
+[2025-05-16 23:49:50,686] INFO in app: Logger started successfully....
+[2025-05-16 23:49:50,711] WARNING in _internal:  * Debugger is active!
+[2025-05-16 23:49:50,716] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-16 23:50:00,808] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-16 23:50:00,847] INFO in _internal:  * Restarting with stat
+[2025-05-16 23:50:01,294] INFO in app: Logger started successfully....
+[2025-05-16 23:50:01,321] WARNING in _internal:  * Debugger is active!
+[2025-05-16 23:50:01,324] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-16 23:50:05,865] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-16 23:50:05,908] INFO in _internal:  * Restarting with stat
+[2025-05-16 23:50:06,335] INFO in app: Logger started successfully....
+[2025-05-16 23:50:06,361] WARNING in _internal:  * Debugger is active!
+[2025-05-16 23:50:06,366] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-16 23:50:29,042] INFO in app: Logger started successfully....
+[2025-05-16 23:50:29,073] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-16 23:50:29,073] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-16 23:50:29,074] INFO in _internal:  * Restarting with stat
+[2025-05-16 23:50:29,520] INFO in app: Logger started successfully....
+[2025-05-16 23:50:29,548] WARNING in _internal:  * Debugger is active!
+[2025-05-16 23:50:29,552] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-16 23:56:01,281] INFO in app: Logger started successfully....
+[2025-05-16 23:56:01,313] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-16 23:56:01,314] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-16 23:56:01,315] INFO in _internal:  * Restarting with stat
+[2025-05-16 23:56:01,792] INFO in app: Logger started successfully....
+[2025-05-16 23:56:01,817] WARNING in _internal:  * Debugger is active!
+[2025-05-16 23:56:01,822] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 01:54:42,696] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:54:42] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-17 01:54:42,704] INFO in user_login_boundary: login called
+[2025-05-17 01:54:42,725] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:54:42] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-17 01:54:42,801] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:54:42] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 01:55:33,070] INFO in user_login_boundary: login called
+[2025-05-17 01:55:33,078] INFO in user_login_controller: authenticate called
+[2025-05-17 01:55:33,117] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:55:33] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-17 01:55:33,125] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-17 01:55:33,160] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:55:33] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-17 01:55:33,206] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:55:33] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 01:55:37,035] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:55:37] "GET /admin/profiles HTTP/1.1" 200 -
+[2025-05-17 01:55:37,056] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:55:37] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 01:55:40,224] INFO in search_profile_boundary: search_profiles called
+[2025-05-17 01:55:40,249] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:55:40] "GET /admin/search-profiles?query=cleaner HTTP/1.1" 200 -
+[2025-05-17 01:55:40,285] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:55:40] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 01:55:53,280] INFO in search_profile_boundary: search_profiles called
+[2025-05-17 01:55:53,301] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:55:53] "GET /admin/search-profiles?query=platform HTTP/1.1" 200 -
+[2025-05-17 01:55:53,346] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:55:53] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 01:55:56,568] INFO in search_profile_boundary: search_profiles called
+[2025-05-17 01:55:56,589] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:55:56] "GET /admin/search-profiles?query=p HTTP/1.1" 200 -
+[2025-05-17 01:55:56,622] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:55:56] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 01:56:09,283] INFO in search_profile_boundary: search_profiles called
+[2025-05-17 01:56:09,306] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:56:09] "GET /admin/search-profiles?query=p HTTP/1.1" 200 -
+[2025-05-17 01:56:09,338] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:56:09] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 01:56:21,657] INFO in search_profile_boundary: search_profiles called
+[2025-05-17 01:56:21,669] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:56:21] "GET /admin/search-profiles?query=platform_manager HTTP/1.1" 200 -
+[2025-05-17 01:56:21,695] INFO in _internal: 127.0.0.1 - - [17/May/2025 01:56:21] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 04:19:14,267] INFO in _internal: 127.0.0.1 - - [17/May/2025 04:19:14] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-17 04:19:14,276] INFO in user_login_boundary: login called
+[2025-05-17 04:19:14,280] INFO in _internal: 127.0.0.1 - - [17/May/2025 04:19:14] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-17 04:19:14,331] INFO in _internal: 127.0.0.1 - - [17/May/2025 04:19:14] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 04:19:17,901] INFO in _internal: 127.0.0.1 - - [17/May/2025 04:19:17] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-17 04:19:17,909] INFO in user_login_boundary: login called
+[2025-05-17 04:19:17,911] INFO in _internal: 127.0.0.1 - - [17/May/2025 04:19:17] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-17 04:19:17,967] INFO in _internal: 127.0.0.1 - - [17/May/2025 04:19:17] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 04:19:46,023] INFO in user_login_boundary: login called
+[2025-05-17 04:19:46,026] INFO in user_login_controller: authenticate called
+[2025-05-17 04:19:46,044] INFO in _internal: 127.0.0.1 - - [17/May/2025 04:19:46] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-17 04:19:46,048] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-17 04:19:46,049] INFO in _internal: 127.0.0.1 - - [17/May/2025 04:19:46] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-17 04:19:46,072] INFO in _internal: 127.0.0.1 - - [17/May/2025 04:19:46] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 04:19:55,613] INFO in _internal: 127.0.0.1 - - [17/May/2025 04:19:55] "GET /admin/accounts HTTP/1.1" 200 -
+[2025-05-17 04:19:55,646] INFO in _internal: 127.0.0.1 - - [17/May/2025 04:19:55] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 04:20:49,274] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-17 04:20:49,275] INFO in _internal: 127.0.0.1 - - [17/May/2025 04:20:49] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-17 04:20:49,293] INFO in _internal: 127.0.0.1 - - [17/May/2025 04:20:49] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 04:20:50,672] INFO in _internal: 127.0.0.1 - - [17/May/2025 04:20:50] "GET /admin/profiles HTTP/1.1" 200 -
+[2025-05-17 04:20:50,696] INFO in _internal: 127.0.0.1 - - [17/May/2025 04:20:50] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 04:22:00,909] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 04:22:00,981] INFO in _internal:  * Restarting with stat
+[2025-05-17 04:22:01,692] INFO in app: Logger started successfully....
+[2025-05-17 04:22:01,727] WARNING in _internal:  * Debugger is active!
+[2025-05-17 04:22:01,731] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 04:22:05,163] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 04:22:05,199] INFO in _internal:  * Restarting with stat
+[2025-05-17 04:22:05,656] INFO in app: Logger started successfully....
+[2025-05-17 04:22:05,680] WARNING in _internal:  * Debugger is active!
+[2025-05-17 04:22:05,685] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 04:23:10,448] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 04:23:10,491] INFO in _internal:  * Restarting with stat
+[2025-05-17 04:23:11,017] INFO in app: Logger started successfully....
+[2025-05-17 04:23:11,046] WARNING in _internal:  * Debugger is active!
+[2025-05-17 04:23:11,050] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 04:23:13,396] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 04:23:13,439] INFO in _internal:  * Restarting with stat
+[2025-05-17 04:23:13,987] INFO in app: Logger started successfully....
+[2025-05-17 04:23:14,018] WARNING in _internal:  * Debugger is active!
+[2025-05-17 04:23:14,022] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 04:28:23,381] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 04:28:23,423] INFO in _internal:  * Restarting with stat
+[2025-05-17 04:28:23,948] INFO in app: Logger started successfully....
+[2025-05-17 04:28:23,974] WARNING in _internal:  * Debugger is active!
+[2025-05-17 04:28:23,978] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 04:28:25,242] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 04:28:25,278] INFO in _internal:  * Restarting with stat
+[2025-05-17 04:28:25,770] INFO in app: Logger started successfully....
+[2025-05-17 04:28:25,794] WARNING in _internal:  * Debugger is active!
+[2025-05-17 04:28:25,798] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 04:28:51,977] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 04:28:52,015] INFO in _internal:  * Restarting with stat
+[2025-05-17 04:28:52,520] INFO in app: Logger started successfully....
+[2025-05-17 04:28:52,544] WARNING in _internal:  * Debugger is active!
+[2025-05-17 04:28:52,548] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 04:29:22,620] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 04:29:22,700] INFO in _internal:  * Restarting with stat
+[2025-05-17 04:29:23,238] INFO in app: Logger started successfully....
+[2025-05-17 04:29:23,264] WARNING in _internal:  * Debugger is active!
+[2025-05-17 04:29:23,271] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 04:29:26,733] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 04:29:26,769] INFO in _internal:  * Restarting with stat
+[2025-05-17 04:29:27,209] INFO in app: Logger started successfully....
+[2025-05-17 04:29:27,233] WARNING in _internal:  * Debugger is active!
+[2025-05-17 04:29:27,237] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 04:30:34,259] INFO in app: Logger started successfully....
+[2025-05-17 04:30:34,297] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-17 04:30:34,297] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-17 04:30:34,299] INFO in _internal:  * Restarting with stat
+[2025-05-17 04:30:34,748] INFO in app: Logger started successfully....
+[2025-05-17 04:30:34,775] WARNING in _internal:  * Debugger is active!
+[2025-05-17 04:30:34,779] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 11:39:55,602] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 11:39:55,709] INFO in _internal:  * Restarting with stat
+[2025-05-17 11:39:56,486] INFO in app: Logger started successfully....
+[2025-05-17 11:39:56,529] WARNING in _internal:  * Debugger is active!
+[2025-05-17 11:39:56,535] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 11:40:04,545] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 11:40:04,613] INFO in _internal:  * Restarting with stat
+[2025-05-17 11:40:05,242] INFO in app: Logger started successfully....
+[2025-05-17 11:40:05,269] WARNING in _internal:  * Debugger is active!
+[2025-05-17 11:40:05,275] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 11:40:12,180] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 11:40:12,244] INFO in _internal:  * Restarting with stat
+[2025-05-17 11:40:12,956] INFO in app: Logger started successfully....
+[2025-05-17 11:40:13,015] WARNING in _internal:  * Debugger is active!
+[2025-05-17 11:40:13,026] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 11:47:18,340] INFO in app: Logger started successfully....
+[2025-05-17 11:47:18,374] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-17 11:47:18,375] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-17 11:47:18,377] INFO in _internal:  * Restarting with stat
+[2025-05-17 11:47:18,844] INFO in app: Logger started successfully....
+[2025-05-17 11:47:18,871] WARNING in _internal:  * Debugger is active!
+[2025-05-17 11:47:18,875] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 11:49:29,612] INFO in _internal: 127.0.0.1 - - [17/May/2025 11:49:29] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-17 11:49:29,624] INFO in user_login_boundary: login called
+[2025-05-17 11:49:29,684] INFO in _internal: 127.0.0.1 - - [17/May/2025 11:49:29] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-17 11:49:29,823] INFO in _internal: 127.0.0.1 - - [17/May/2025 11:49:29] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 11:50:39,937] INFO in user_login_boundary: login called
+[2025-05-17 11:50:39,944] INFO in user_login_controller: authenticate called
+[2025-05-17 11:50:39,970] INFO in _internal: 127.0.0.1 - - [17/May/2025 11:50:39] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-17 11:50:39,979] INFO in platform_manager_boundary: dashboard called
+[2025-05-17 11:50:39,981] INFO in category: get_all_categories called
+[2025-05-17 11:50:40,053] INFO in category: count_services called
+[2025-05-17 11:50:40,081] INFO in category: count_services called
+[2025-05-17 11:50:40,102] INFO in category: count_services called
+[2025-05-17 11:50:40,122] INFO in category: count_services called
+[2025-05-17 11:50:40,144] INFO in category: count_services called
+[2025-05-17 11:50:40,165] INFO in category: count_services called
+[2025-05-17 11:50:40,188] INFO in category: count_services called
+[2025-05-17 11:50:40,211] INFO in category: count_services called
+[2025-05-17 11:50:40,233] INFO in category: count_services called
+[2025-05-17 11:50:40,256] INFO in category: count_services called
+[2025-05-17 11:50:40,277] INFO in category: count_services called
+[2025-05-17 11:50:40,296] INFO in category: count_services called
+[2025-05-17 11:50:40,314] INFO in category: count_services called
+[2025-05-17 11:50:40,333] INFO in category: count_services called
+[2025-05-17 11:50:40,355] INFO in category: count_services called
+[2025-05-17 11:50:40,377] INFO in category: count_services called
+[2025-05-17 11:50:40,391] INFO in category: count_services called
+[2025-05-17 11:50:40,401] INFO in category: count_services called
+[2025-05-17 11:50:40,409] INFO in category: count_services called
+[2025-05-17 11:50:40,416] INFO in category: count_services called
+[2025-05-17 11:50:40,421] INFO in _internal: 127.0.0.1 - - [17/May/2025 11:50:40] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-17 11:50:40,463] INFO in _internal: 127.0.0.1 - - [17/May/2025 11:50:40] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 11:51:06,084] INFO in category: Searching categories with query: category
+[2025-05-17 11:51:06,172] INFO in _internal: 127.0.0.1 - - [17/May/2025 11:51:06] "[35m[1mGET /platform_manager/search-category?query=category HTTP/1.1[0m" 500 -
+[2025-05-17 11:51:06,212] INFO in _internal: 127.0.0.1 - - [17/May/2025 11:51:06] "GET /platform_manager/search-category?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+[2025-05-17 11:51:06,222] INFO in _internal: 127.0.0.1 - - [17/May/2025 11:51:06] "GET /platform_manager/search-category?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+[2025-05-17 11:51:06,259] INFO in _internal: 127.0.0.1 - - [17/May/2025 11:51:06] "GET /platform_manager/search-category?__debugger__=yes&cmd=resource&f=console.png&s=Act2rYpBUkmbDfZXvqfs HTTP/1.1" 200 -
+[2025-05-17 11:51:06,269] INFO in _internal: 127.0.0.1 - - [17/May/2025 11:51:06] "GET /platform_manager/search-category?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+[2025-05-17 11:51:16,428] INFO in category: >> get_by_id called for category_id 5
+[2025-05-17 11:51:16,462] INFO in _internal: 127.0.0.1 - - [17/May/2025 11:51:16] "[35m[1mGET /platform_manager/search-category?query=5 HTTP/1.1[0m" 500 -
+[2025-05-17 11:51:16,497] INFO in _internal: 127.0.0.1 - - [17/May/2025 11:51:16] "[36mGET /platform_manager/search-category?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-17 11:51:16,497] INFO in _internal: 127.0.0.1 - - [17/May/2025 11:51:16] "[36mGET /platform_manager/search-category?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-17 11:51:16,512] INFO in _internal: 127.0.0.1 - - [17/May/2025 11:51:16] "[36mGET /platform_manager/search-category?__debugger__=yes&cmd=resource&f=console.png&s=Act2rYpBUkmbDfZXvqfs HTTP/1.1[0m" 304 -
+[2025-05-17 12:00:15,681] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 12:00:15,724] INFO in _internal:  * Restarting with stat
+[2025-05-17 12:00:16,253] INFO in app: Logger started successfully....
+[2025-05-17 12:00:16,282] WARNING in _internal:  * Debugger is active!
+[2025-05-17 12:00:16,287] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 12:00:17,523] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 12:00:17,569] INFO in _internal:  * Restarting with stat
+[2025-05-17 12:00:18,011] INFO in app: Logger started successfully....
+[2025-05-17 12:00:18,035] WARNING in _internal:  * Debugger is active!
+[2025-05-17 12:00:18,039] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 12:01:36,251] INFO in app: Logger started successfully....
+[2025-05-17 12:01:36,284] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-17 12:01:36,285] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-17 12:01:36,287] INFO in _internal:  * Restarting with stat
+[2025-05-17 12:01:36,744] INFO in app: Logger started successfully....
+[2025-05-17 12:01:36,768] WARNING in _internal:  * Debugger is active!
+[2025-05-17 12:01:36,772] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 12:07:54,497] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:07:54] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-17 12:07:54,505] INFO in user_login_boundary: login called
+[2025-05-17 12:07:54,520] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:07:54] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-17 12:07:54,640] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:07:54] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 12:08:25,455] INFO in user_login_boundary: login called
+[2025-05-17 12:08:25,460] INFO in user_login_controller: authenticate called
+[2025-05-17 12:08:25,483] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:08:25] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-17 12:08:25,491] INFO in view_service_boundary: dashboard called
+[2025-05-17 12:08:25,492] INFO in service: get_services_by_cleaner_id called
+[2025-05-17 12:08:25,562] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:08:25] "GET /cleaner/dashboard HTTP/1.1" 200 -
+[2025-05-17 12:08:25,594] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:08:25] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 12:08:51,613] INFO in user_login_boundary: login called
+[2025-05-17 12:08:51,614] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:08:51] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-17 12:08:51,652] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:08:51] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 12:09:09,208] INFO in user_login_boundary: login called
+[2025-05-17 12:09:09,210] INFO in user_login_controller: authenticate called
+[2025-05-17 12:09:09,234] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:09:09] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-17 12:09:09,242] INFO in homeowner_dashboard: dashboard called
+[2025-05-17 12:09:09,322] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:09:09] "GET /homeowner/homeowner/dashboard HTTP/1.1" 200 -
+[2025-05-17 12:09:09,347] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:09:09] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 12:09:50,467] INFO in view_cleaner_profile_boundary: view_cleaner_profile_func called
+[2025-05-17 12:09:50,468] INFO in view_cleaner_profile_controller: calling
+[2025-05-17 12:09:50,481] INFO in service: get_services_by_cleaner_id called
+[2025-05-17 12:09:50,507] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:09:50] "GET /profile/2 HTTP/1.1" 200 -
+[2025-05-17 12:09:50,534] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:09:50] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 12:10:06,501] INFO in service: increment_view_count called
+[2025-05-17 12:10:06,550] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:10:06] "POST /increment_view_count/1 HTTP/1.1" 200 -
+[2025-05-17 12:10:06,566] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:10:06] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 12:10:10,855] INFO in homeowner_dashboard: dashboard called
+[2025-05-17 12:10:10,873] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:10:10] "GET /homeowner/homeowner/dashboard HTTP/1.1" 200 -
+[2025-05-17 12:10:10,897] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:10:10] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 12:10:24,195] INFO in view_cleaner_profile_boundary: view_cleaner_profile_func called
+[2025-05-17 12:10:24,195] INFO in view_cleaner_profile_controller: calling
+[2025-05-17 12:10:24,205] INFO in service: get_services_by_cleaner_id called
+[2025-05-17 12:10:24,213] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:10:24] "GET /profile/2 HTTP/1.1" 200 -
+[2025-05-17 12:10:24,259] INFO in _internal: 127.0.0.1 - - [17/May/2025 12:10:24] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-17 12:29:17,599] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 12:29:17,664] INFO in _internal:  * Restarting with stat
+[2025-05-17 12:29:18,175] INFO in app: Logger started successfully....
+[2025-05-17 12:29:18,208] WARNING in _internal:  * Debugger is active!
+[2025-05-17 12:29:18,216] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 12:29:19,456] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 12:29:19,494] INFO in _internal:  * Restarting with stat
+[2025-05-17 12:29:19,969] INFO in app: Logger started successfully....
+[2025-05-17 12:29:19,992] WARNING in _internal:  * Debugger is active!
+[2025-05-17 12:29:19,995] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 12:29:22,305] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 12:29:22,342] INFO in _internal:  * Restarting with stat
+[2025-05-17 12:29:22,780] INFO in app: Logger started successfully....
+[2025-05-17 12:29:22,812] WARNING in _internal:  * Debugger is active!
+[2025-05-17 12:29:22,816] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 12:29:38,260] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 12:29:38,293] INFO in _internal:  * Restarting with stat
+[2025-05-17 12:29:38,759] INFO in app: Logger started successfully....
+[2025-05-17 12:29:38,785] WARNING in _internal:  * Debugger is active!
+[2025-05-17 12:29:38,789] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 12:29:45,451] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 12:29:45,487] INFO in _internal:  * Restarting with stat
+[2025-05-17 12:29:45,927] INFO in app: Logger started successfully....
+[2025-05-17 12:29:45,951] WARNING in _internal:  * Debugger is active!
+[2025-05-17 12:29:45,955] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 12:29:50,427] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 12:29:50,463] INFO in _internal:  * Restarting with stat
+[2025-05-17 12:29:50,902] INFO in app: Logger started successfully....
+[2025-05-17 12:29:50,928] WARNING in _internal:  * Debugger is active!
+[2025-05-17 12:29:50,932] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 12:29:54,312] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 12:29:54,351] INFO in _internal:  * Restarting with stat
+[2025-05-17 12:29:54,786] INFO in app: Logger started successfully....
+[2025-05-17 12:29:54,811] WARNING in _internal:  * Debugger is active!
+[2025-05-17 12:29:54,814] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 12:29:57,158] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 12:29:57,199] INFO in _internal:  * Restarting with stat
+[2025-05-17 12:29:57,637] INFO in app: Logger started successfully....
+[2025-05-17 12:29:57,661] WARNING in _internal:  * Debugger is active!
+[2025-05-17 12:29:57,665] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 12:29:59,944] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\generate_test_data.py', reloading
+[2025-05-17 12:29:59,978] INFO in _internal:  * Restarting with stat
+[2025-05-17 12:30:00,449] INFO in app: Logger started successfully....
+[2025-05-17 12:30:00,477] WARNING in _internal:  * Debugger is active!
+[2025-05-17 12:30:00,482] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 12:34:17,163] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\category.py', reloading
+[2025-05-17 12:34:17,206] INFO in _internal:  * Restarting with stat
+[2025-05-17 12:49:16,412] INFO in app: Logger started successfully....
+[2025-05-17 12:49:16,447] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-17 12:49:16,448] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-17 12:49:16,450] INFO in _internal:  * Restarting with stat
+[2025-05-17 12:49:16,867] INFO in app: Logger started successfully....
+[2025-05-17 12:49:16,891] WARNING in _internal:  * Debugger is active!
+[2025-05-17 12:49:16,897] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-17 21:24:43,171] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\user_admin\\search_account_controller.py', reloading
+[2025-05-17 21:24:43,468] INFO in _internal:  * Restarting with stat

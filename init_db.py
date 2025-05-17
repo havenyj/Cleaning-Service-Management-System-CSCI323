@@ -4,28 +4,6 @@ import os
 
 os.makedirs("logs", exist_ok=True)  
 
-# def create_accounts_table():
-#     conn = get_connection()
-#     cursor = conn.cursor()
-#     try:
-#         create_table_query = """
-#         CREATE TABLE IF NOT EXISTS accounts (
-#             id INT AUTO_INCREMENT PRIMARY KEY,
-#             email VARCHAR(255),
-#             first_name VARCHAR(255),
-#             last_name VARCHAR(255),
-#             username VARCHAR(255) NOT NULL,
-#             password VARCHAR(255) NOT NULL
-#         )
-#         """
-#         cursor.execute(create_table_query)
-#         conn.commit()
-#         print("Table 'accounts' created or already exists.")
-#     except mysql.connector.Error as err:
-#         print(f"Error creating accounts table: {err}")
-#     finally:
-#         cursor.close()
-#         conn.close()
 
 def create_accounts_table():
     conn = get_connection()
