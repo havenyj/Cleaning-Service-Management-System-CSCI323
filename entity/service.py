@@ -542,3 +542,26 @@ class Service:
             conn.close()
 
 
+    @staticmethod
+    def get_service_history_by_date(date_str):
+        conn = get_connection()
+        cursor = conn.cursor(dictionary=True)
+        try:
+            query = """
+                SELECT sh.*, s.title as service_title, 
+                    a_cleaner.first_name as cleaner_first_name,
+                    a_cleaner.last_name as cleaner_last_name,
+                    a_homeowner.first_name as homeowner_first_name,
+                    a_homeowner.last_name as homeowner_last_name
+                FROM service_history sh
+                JOIN services s ON sh.service_id = s.id
+                JOIN accounts a_cleaner ON sh.cleaner_id = a_cleaner.id
+                JOIN accounts a_homeowner ON sh.homeowner_id = a_homeowner.id
+                WHERE DATE(sh.booking_date) = %s
+                ORDER BY sh.booking_date DESC
+            """
+            cursor.execute(query, (date_str,))
+            return cursor.fetchall()
+        finally:
+            cursor.close()
+            conn.close()

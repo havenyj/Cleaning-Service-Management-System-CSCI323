@@ -54,6 +54,7 @@ from boundary.platform_manager.update_category_boundary import update_category_b
 from boundary.platform_manager.suspend_category_boundary import suspend_category_bp
 from boundary.platform_manager.view_category_boundary import view_category_bp
 from boundary.platform_manager.support_view_suspended_category import support_view_suspended_category_bp
+from boundary.platform_manager.daily_report_boundary import report_bp
 
 
 from datetime import timedelta
@@ -114,6 +115,7 @@ app.register_blueprint(update_category_bp)
 app.register_blueprint(suspend_category_bp)
 app.register_blueprint(view_category_bp)
 app.register_blueprint(support_view_suspended_category_bp)
+app.register_blueprint(report_bp)
 
 # HOMEOWNER
 app.register_blueprint(homeowner_dashboard_bp, url_prefix='/homeowner')

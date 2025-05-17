@@ -1,0 +1,80 @@
+<!-- templates/generate_report.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Generate Report</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Generate Daily Report</h1>
+        <div>  
+            <a href="{{ url_for('platform_manager_dashboard.dashboard') }}">Back to Dashboard</a>
+        </div>
+    </div>
+
+    <div class="flash-container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash-message {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+    </div>
+
+    <div class="report-container">
+        <form method="POST" class="report-form">
+            <div class="form-group">
+                <label for="report_type">Report Type:</label>
+                <select name="report_type" id="report_type" disabled>
+                    <option value="daily" selected>Daily</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="selected_date">Select Date:</label>
+                <input type="date" name="selected_date" id="selected_date" 
+                       value="{{ selected_date }}" required>
+            </div>
+
+            <button type="submit" class="generate-btn">Generate Report</button>
+        </form>
+
+        {% if report_data %}
+        <div class="report-results">
+            <h3>Daily Report for {{ selected_date }}</h3>
+            <table class="report-table">
+                <thead>
+                    <tr>
+                        <th>Service</th>
+                        <th>Cleaner</th>
+                        <th>Homeowner</th>
+                        <th>Booking Time</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for record in report_data %}
+                    <tr>
+                        <td>{{ record.service_title }}</td>
+                        <td>{{ record.cleaner_first_name }} {{ record.cleaner_last_name }}</td>
+                        <td>{{ record.homeowner_first_name }} {{ record.homeowner_last_name }}</td>
+                        <td>{{ record.booking_date.strftime('%Y-%m-%d %H:%M') }}</td>
+                        <td class="status-{{ record.status|lower }}">
+                            {{ record.status }}
+                        </td>
+                    </tr>
+                    {% else %}
+                    <tr>
+                        <td colspan="5">No records found for this date</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>

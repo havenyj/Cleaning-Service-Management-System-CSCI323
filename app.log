@@ -6132,3 +6132,718 @@
 [2025-05-18 02:59:58,399] INFO in app: Logger started successfully....
 [2025-05-18 02:59:58,439] WARNING in _internal:  * Debugger is active!
 [2025-05-18 02:59:58,448] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 03:02:58,429] INFO in app: Logger started successfully....
+[2025-05-18 03:02:58,473] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 03:02:58,473] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 03:02:58,475] INFO in _internal:  * Restarting with stat
+[2025-05-18 03:02:59,043] INFO in app: Logger started successfully....
+[2025-05-18 03:02:59,070] WARNING in _internal:  * Debugger is active!
+[2025-05-18 03:02:59,074] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 03:03:13,569] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:03:13] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-18 03:03:13,574] INFO in user_login_boundary: login called
+[2025-05-18 03:03:13,592] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:03:13] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-18 03:03:13,703] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:03:13] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:03:30,072] INFO in user_login_boundary: login called
+[2025-05-18 03:03:30,079] INFO in user_login_controller: authenticate called
+[2025-05-18 03:03:30,107] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:03:30] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-18 03:03:30,114] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 03:03:30,120] INFO in category: get_all_categories called
+[2025-05-18 03:03:30,192] INFO in category: count_services called
+[2025-05-18 03:03:30,204] INFO in category: count_services called
+[2025-05-18 03:03:30,221] INFO in category: count_services called
+[2025-05-18 03:03:30,242] INFO in category: count_services called
+[2025-05-18 03:03:30,262] INFO in category: count_services called
+[2025-05-18 03:03:30,276] INFO in category: count_services called
+[2025-05-18 03:03:30,290] INFO in category: count_services called
+[2025-05-18 03:03:30,306] INFO in category: count_services called
+[2025-05-18 03:03:30,317] INFO in category: count_services called
+[2025-05-18 03:03:30,329] INFO in category: count_services called
+[2025-05-18 03:03:30,352] INFO in category: count_services called
+[2025-05-18 03:03:30,363] INFO in category: count_services called
+[2025-05-18 03:03:30,389] INFO in category: count_services called
+[2025-05-18 03:03:30,403] INFO in category: count_services called
+[2025-05-18 03:03:30,417] INFO in category: count_services called
+[2025-05-18 03:03:30,428] INFO in category: count_services called
+[2025-05-18 03:03:30,440] INFO in category: count_services called
+[2025-05-18 03:03:30,451] INFO in category: count_services called
+[2025-05-18 03:03:30,461] INFO in category: count_services called
+[2025-05-18 03:03:30,479] INFO in category: count_services called
+[2025-05-18 03:03:30,494] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:03:30] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 03:03:30,543] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:03:30] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:03:40,419] INFO in category: >> get_by_id called for category_id 3
+[2025-05-18 03:03:40,430] INFO in category: Getting services for category 3
+[2025-05-18 03:03:40,605] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:03:40] "[35m[1mGET /platform_manager/category/3 HTTP/1.1[0m" 500 -
+[2025-05-18 03:03:40,666] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:03:40] "GET /platform_manager/category/3?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+[2025-05-18 03:03:40,680] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:03:40] "GET /platform_manager/category/3?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+[2025-05-18 03:03:40,722] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:03:40] "GET /platform_manager/category/3?__debugger__=yes&cmd=resource&f=console.png&s=axzllrdqWzE7qbi0CiVx HTTP/1.1" 200 -
+[2025-05-18 03:03:40,739] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:03:40] "GET /platform_manager/category/3?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+[2025-05-18 03:04:00,431] INFO in category: >> get_by_id called for category_id 1
+[2025-05-18 03:04:00,489] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:00] "GET /platform_manager/update-category/1 HTTP/1.1" 200 -
+[2025-05-18 03:04:00,522] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:00] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:04:09,757] INFO in category: Toggling status for category 1
+[2025-05-18 03:04:09,772] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:09] "[32mPOST /suspend_category/1 HTTP/1.1[0m" 302 -
+[2025-05-18 03:04:09,779] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 03:04:09,779] INFO in category: get_all_categories called
+[2025-05-18 03:04:09,795] INFO in category: count_services called
+[2025-05-18 03:04:09,803] INFO in category: count_services called
+[2025-05-18 03:04:09,813] INFO in category: count_services called
+[2025-05-18 03:04:09,820] INFO in category: count_services called
+[2025-05-18 03:04:09,829] INFO in category: count_services called
+[2025-05-18 03:04:09,836] INFO in category: count_services called
+[2025-05-18 03:04:09,846] INFO in category: count_services called
+[2025-05-18 03:04:09,854] INFO in category: count_services called
+[2025-05-18 03:04:09,868] INFO in category: count_services called
+[2025-05-18 03:04:09,880] INFO in category: count_services called
+[2025-05-18 03:04:09,890] INFO in category: count_services called
+[2025-05-18 03:04:09,901] INFO in category: count_services called
+[2025-05-18 03:04:09,915] INFO in category: count_services called
+[2025-05-18 03:04:09,920] INFO in category: count_services called
+[2025-05-18 03:04:09,932] INFO in category: count_services called
+[2025-05-18 03:04:09,939] INFO in category: count_services called
+[2025-05-18 03:04:09,947] INFO in category: count_services called
+[2025-05-18 03:04:09,953] INFO in category: count_services called
+[2025-05-18 03:04:09,964] INFO in category: count_services called
+[2025-05-18 03:04:09,982] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:09] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 03:04:10,003] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:10] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:04:12,237] INFO in category: get_all_categories called
+[2025-05-18 03:04:12,255] INFO in category: count_services called
+[2025-05-18 03:04:12,283] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:12] "GET /platform_manager/suspended HTTP/1.1" 200 -
+[2025-05-18 03:04:12,305] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:12] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:04:14,670] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 03:04:14,670] INFO in category: get_all_categories called
+[2025-05-18 03:04:14,683] INFO in category: count_services called
+[2025-05-18 03:04:14,697] INFO in category: count_services called
+[2025-05-18 03:04:14,706] INFO in category: count_services called
+[2025-05-18 03:04:14,717] INFO in category: count_services called
+[2025-05-18 03:04:14,730] INFO in category: count_services called
+[2025-05-18 03:04:14,739] INFO in category: count_services called
+[2025-05-18 03:04:14,754] INFO in category: count_services called
+[2025-05-18 03:04:14,772] INFO in category: count_services called
+[2025-05-18 03:04:14,797] INFO in category: count_services called
+[2025-05-18 03:04:14,815] INFO in category: count_services called
+[2025-05-18 03:04:14,832] INFO in category: count_services called
+[2025-05-18 03:04:14,847] INFO in category: count_services called
+[2025-05-18 03:04:14,858] INFO in category: count_services called
+[2025-05-18 03:04:14,871] INFO in category: count_services called
+[2025-05-18 03:04:14,882] INFO in category: count_services called
+[2025-05-18 03:04:14,893] INFO in category: count_services called
+[2025-05-18 03:04:14,903] INFO in category: count_services called
+[2025-05-18 03:04:14,915] INFO in category: count_services called
+[2025-05-18 03:04:14,928] INFO in category: count_services called
+[2025-05-18 03:04:14,938] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:14] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 03:04:14,979] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:14] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:04:18,020] INFO in category: get_all_categories called
+[2025-05-18 03:04:18,031] INFO in category: count_services called
+[2025-05-18 03:04:18,044] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:18] "GET /platform_manager/suspended HTTP/1.1" 200 -
+[2025-05-18 03:04:18,062] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:18] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:04:20,268] INFO in category: Toggling status for category 1
+[2025-05-18 03:04:20,297] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:20] "[32mPOST /suspend_category/1 HTTP/1.1[0m" 302 -
+[2025-05-18 03:04:20,303] INFO in category: get_all_categories called
+[2025-05-18 03:04:20,318] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:20] "GET /platform_manager/suspended HTTP/1.1" 200 -
+[2025-05-18 03:04:20,340] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:20] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:04:21,756] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 03:04:21,756] INFO in category: get_all_categories called
+[2025-05-18 03:04:21,771] INFO in category: count_services called
+[2025-05-18 03:04:21,783] INFO in category: count_services called
+[2025-05-18 03:04:21,795] INFO in category: count_services called
+[2025-05-18 03:04:21,813] INFO in category: count_services called
+[2025-05-18 03:04:21,831] INFO in category: count_services called
+[2025-05-18 03:04:21,850] INFO in category: count_services called
+[2025-05-18 03:04:21,871] INFO in category: count_services called
+[2025-05-18 03:04:21,893] INFO in category: count_services called
+[2025-05-18 03:04:21,936] INFO in category: count_services called
+[2025-05-18 03:04:21,955] INFO in category: count_services called
+[2025-05-18 03:04:21,966] INFO in category: count_services called
+[2025-05-18 03:04:21,978] INFO in category: count_services called
+[2025-05-18 03:04:21,985] INFO in category: count_services called
+[2025-05-18 03:04:21,992] INFO in category: count_services called
+[2025-05-18 03:04:22,000] INFO in category: count_services called
+[2025-05-18 03:04:22,010] INFO in category: count_services called
+[2025-05-18 03:04:22,016] INFO in category: count_services called
+[2025-05-18 03:04:22,021] INFO in category: count_services called
+[2025-05-18 03:04:22,030] INFO in category: count_services called
+[2025-05-18 03:04:22,037] INFO in category: count_services called
+[2025-05-18 03:04:22,049] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:22] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 03:04:22,069] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:22] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:04:27,098] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:27] "GET /platform_manager/create-category HTTP/1.1" 200 -
+[2025-05-18 03:04:27,120] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:27] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:04:29,470] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 03:04:29,472] INFO in category: get_all_categories called
+[2025-05-18 03:04:29,489] INFO in category: count_services called
+[2025-05-18 03:04:29,507] INFO in category: count_services called
+[2025-05-18 03:04:29,535] INFO in category: count_services called
+[2025-05-18 03:04:29,555] INFO in category: count_services called
+[2025-05-18 03:04:29,578] INFO in category: count_services called
+[2025-05-18 03:04:29,602] INFO in category: count_services called
+[2025-05-18 03:04:29,625] INFO in category: count_services called
+[2025-05-18 03:04:29,647] INFO in category: count_services called
+[2025-05-18 03:04:29,670] INFO in category: count_services called
+[2025-05-18 03:04:29,691] INFO in category: count_services called
+[2025-05-18 03:04:29,714] INFO in category: count_services called
+[2025-05-18 03:04:29,733] INFO in category: count_services called
+[2025-05-18 03:04:29,757] INFO in category: count_services called
+[2025-05-18 03:04:29,779] INFO in category: count_services called
+[2025-05-18 03:04:29,789] INFO in category: count_services called
+[2025-05-18 03:04:29,802] INFO in category: count_services called
+[2025-05-18 03:04:29,818] INFO in category: count_services called
+[2025-05-18 03:04:29,837] INFO in category: count_services called
+[2025-05-18 03:04:29,853] INFO in category: count_services called
+[2025-05-18 03:04:29,875] INFO in category: count_services called
+[2025-05-18 03:04:29,902] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:29] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 03:04:29,936] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:04:29] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:20:06,624] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\user_admin\\search_profile_controller.py', reloading
+[2025-05-18 03:20:06,741] INFO in _internal:  * Restarting with stat
+[2025-05-18 03:20:07,466] INFO in app: Logger started successfully....
+[2025-05-18 03:20:07,497] WARNING in _internal:  * Debugger is active!
+[2025-05-18 03:20:07,501] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 03:22:45,234] INFO in category: >> get_by_id called for category_id 2
+[2025-05-18 03:22:45,243] INFO in category: Getting services for category 2
+[2025-05-18 03:22:45,270] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:22:45] "[35m[1mGET /platform_manager/category/2 HTTP/1.1[0m" 500 -
+[2025-05-18 03:22:45,339] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:22:45] "GET /platform_manager/category/2?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+[2025-05-18 03:22:45,341] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:22:45] "GET /platform_manager/category/2?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+[2025-05-18 03:22:45,367] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:22:45] "GET /platform_manager/category/2?__debugger__=yes&cmd=resource&f=console.png&s=KeUtu1xYzATIpEYv5UbJ HTTP/1.1" 200 -
+[2025-05-18 03:22:45,378] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:22:45] "GET /platform_manager/category/2?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+[2025-05-18 03:25:53,190] INFO in app: Logger started successfully....
+[2025-05-18 03:25:53,228] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 03:25:53,230] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 03:25:53,233] INFO in _internal:  * Restarting with stat
+[2025-05-18 03:25:53,722] INFO in app: Logger started successfully....
+[2025-05-18 03:25:53,750] WARNING in _internal:  * Debugger is active!
+[2025-05-18 03:25:53,759] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 03:26:05,158] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:26:05] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-18 03:26:05,171] INFO in user_login_boundary: login called
+[2025-05-18 03:26:05,186] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:26:05] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-18 03:26:05,286] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:26:05] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:27:21,999] INFO in user_login_boundary: login called
+[2025-05-18 03:27:22,004] INFO in user_login_controller: authenticate called
+[2025-05-18 03:27:22,021] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:27:22] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-18 03:27:22,027] INFO in user_admin_dashboard_boundary: dashboard called
+[2025-05-18 03:27:22,037] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:27:22] "GET /admin/dashboard HTTP/1.1" 200 -
+[2025-05-18 03:27:22,075] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:27:22] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:27:27,279] INFO in user_login_boundary: login called
+[2025-05-18 03:27:27,281] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:27:27] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-18 03:27:27,314] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:27:27] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:28:05,552] INFO in user_login_boundary: login called
+[2025-05-18 03:28:05,554] INFO in user_login_controller: authenticate called
+[2025-05-18 03:28:05,566] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:28:05] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-18 03:28:05,570] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 03:28:05,571] INFO in category: get_all_categories called
+[2025-05-18 03:28:05,596] INFO in category: count_services called
+[2025-05-18 03:28:05,613] INFO in category: count_services called
+[2025-05-18 03:28:05,628] INFO in category: count_services called
+[2025-05-18 03:28:05,643] INFO in category: count_services called
+[2025-05-18 03:28:05,662] INFO in category: count_services called
+[2025-05-18 03:28:05,686] INFO in category: count_services called
+[2025-05-18 03:28:05,708] INFO in category: count_services called
+[2025-05-18 03:28:05,734] INFO in category: count_services called
+[2025-05-18 03:28:05,753] INFO in category: count_services called
+[2025-05-18 03:28:05,768] INFO in category: count_services called
+[2025-05-18 03:28:05,777] INFO in category: count_services called
+[2025-05-18 03:28:05,784] INFO in category: count_services called
+[2025-05-18 03:28:05,792] INFO in category: count_services called
+[2025-05-18 03:28:05,801] INFO in category: count_services called
+[2025-05-18 03:28:05,810] INFO in category: count_services called
+[2025-05-18 03:28:05,818] INFO in category: count_services called
+[2025-05-18 03:28:05,829] INFO in category: count_services called
+[2025-05-18 03:28:05,835] INFO in category: count_services called
+[2025-05-18 03:28:05,842] INFO in category: count_services called
+[2025-05-18 03:28:05,850] INFO in category: count_services called
+[2025-05-18 03:28:05,862] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:28:05] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 03:28:05,883] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:28:05] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:28:07,321] INFO in category: >> get_by_id called for category_id 1
+[2025-05-18 03:28:07,332] INFO in category: Getting services for category 1
+[2025-05-18 03:28:07,352] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:28:07] "GET /platform_manager/category/1 HTTP/1.1" 200 -
+[2025-05-18 03:28:07,370] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:28:07] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:28:19,858] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 03:28:19,859] INFO in category: get_all_categories called
+[2025-05-18 03:28:19,876] INFO in category: count_services called
+[2025-05-18 03:28:19,900] INFO in category: count_services called
+[2025-05-18 03:28:19,914] INFO in category: count_services called
+[2025-05-18 03:28:19,926] INFO in category: count_services called
+[2025-05-18 03:28:19,937] INFO in category: count_services called
+[2025-05-18 03:28:19,948] INFO in category: count_services called
+[2025-05-18 03:28:19,958] INFO in category: count_services called
+[2025-05-18 03:28:19,969] INFO in category: count_services called
+[2025-05-18 03:28:19,980] INFO in category: count_services called
+[2025-05-18 03:28:19,988] INFO in category: count_services called
+[2025-05-18 03:28:20,001] INFO in category: count_services called
+[2025-05-18 03:28:20,012] INFO in category: count_services called
+[2025-05-18 03:28:20,020] INFO in category: count_services called
+[2025-05-18 03:28:20,032] INFO in category: count_services called
+[2025-05-18 03:28:20,046] INFO in category: count_services called
+[2025-05-18 03:28:20,064] INFO in category: count_services called
+[2025-05-18 03:28:20,080] INFO in category: count_services called
+[2025-05-18 03:28:20,101] INFO in category: count_services called
+[2025-05-18 03:28:20,129] INFO in category: count_services called
+[2025-05-18 03:28:20,146] INFO in category: count_services called
+[2025-05-18 03:28:20,165] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:28:20] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 03:28:20,206] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:28:20] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:34:29,471] INFO in app: Logger started successfully....
+[2025-05-18 03:34:29,504] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 03:34:29,504] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 03:34:29,506] INFO in _internal:  * Restarting with stat
+[2025-05-18 03:34:30,130] INFO in app: Logger started successfully....
+[2025-05-18 03:34:30,160] WARNING in _internal:  * Debugger is active!
+[2025-05-18 03:34:30,165] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 03:34:40,364] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:34:40] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-18 03:34:40,373] INFO in user_login_boundary: login called
+[2025-05-18 03:34:40,389] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:34:40] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-18 03:34:40,533] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:34:40] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 03:34:54,469] INFO in user_login_boundary: login called
+[2025-05-18 03:34:54,470] INFO in user_login_controller: authenticate called
+[2025-05-18 03:34:54,486] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:34:54] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-18 03:34:54,490] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 03:34:54,490] INFO in category: get_all_categories called
+[2025-05-18 03:34:54,536] INFO in category: count_services called
+[2025-05-18 03:34:54,551] INFO in category: count_services called
+[2025-05-18 03:34:54,569] INFO in category: count_services called
+[2025-05-18 03:34:54,587] INFO in category: count_services called
+[2025-05-18 03:34:54,608] INFO in category: count_services called
+[2025-05-18 03:34:54,629] INFO in category: count_services called
+[2025-05-18 03:34:54,649] INFO in category: count_services called
+[2025-05-18 03:34:54,667] INFO in category: count_services called
+[2025-05-18 03:34:54,689] INFO in category: count_services called
+[2025-05-18 03:34:54,713] INFO in category: count_services called
+[2025-05-18 03:34:54,734] INFO in category: count_services called
+[2025-05-18 03:34:54,754] INFO in category: count_services called
+[2025-05-18 03:34:54,780] INFO in category: count_services called
+[2025-05-18 03:34:54,797] INFO in category: count_services called
+[2025-05-18 03:34:54,817] INFO in category: count_services called
+[2025-05-18 03:34:54,837] INFO in category: count_services called
+[2025-05-18 03:34:54,853] INFO in category: count_services called
+[2025-05-18 03:34:54,867] INFO in category: count_services called
+[2025-05-18 03:34:54,884] INFO in category: count_services called
+[2025-05-18 03:34:54,904] INFO in category: count_services called
+[2025-05-18 03:34:54,925] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:34:54] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 03:34:54,980] INFO in _internal: 127.0.0.1 - - [18/May/2025 03:34:54] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 04:41:34,456] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\generate_report_daily_boundary.py', reloading
+[2025-05-18 04:41:34,542] INFO in _internal:  * Restarting with stat
+[2025-05-18 04:41:35,195] INFO in app: Logger started successfully....
+[2025-05-18 04:41:35,226] WARNING in _internal:  * Debugger is active!
+[2025-05-18 04:41:35,235] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 04:41:36,519] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\generate_report_daily_boundary.py', reloading
+[2025-05-18 04:41:36,564] INFO in _internal:  * Restarting with stat
+[2025-05-18 04:41:37,125] INFO in app: Logger started successfully....
+[2025-05-18 04:41:37,166] WARNING in _internal:  * Debugger is active!
+[2025-05-18 04:41:37,172] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 04:42:56,330] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\generate_report_daily_controller.py', reloading
+[2025-05-18 04:42:56,378] INFO in _internal:  * Restarting with stat
+[2025-05-18 04:42:56,958] INFO in app: Logger started successfully....
+[2025-05-18 04:42:56,992] WARNING in _internal:  * Debugger is active!
+[2025-05-18 04:42:56,999] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 04:44:48,096] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\service.py', reloading
+[2025-05-18 04:44:48,165] INFO in _internal:  * Restarting with stat
+[2025-05-18 04:44:48,828] INFO in app: Logger started successfully....
+[2025-05-18 04:44:48,865] WARNING in _internal:  * Debugger is active!
+[2025-05-18 04:44:48,870] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 04:44:58,942] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\service.py', reloading
+[2025-05-18 04:44:58,991] INFO in _internal:  * Restarting with stat
+[2025-05-18 04:44:59,632] INFO in app: Logger started successfully....
+[2025-05-18 04:44:59,665] WARNING in _internal:  * Debugger is active!
+[2025-05-18 04:44:59,669] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 04:45:50,154] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\generate_report_daily_boundary.py', reloading
+[2025-05-18 04:45:50,199] INFO in _internal:  * Restarting with stat
+[2025-05-18 04:45:50,700] INFO in app: Logger started successfully....
+[2025-05-18 04:45:50,734] WARNING in _internal:  * Debugger is active!
+[2025-05-18 04:45:50,739] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 04:48:39,208] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\app.py', reloading
+[2025-05-18 04:48:39,307] INFO in _internal:  * Restarting with stat
+[2025-05-18 04:50:28,723] INFO in app: Logger started successfully....
+[2025-05-18 04:50:28,760] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 04:50:28,761] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 04:50:28,764] INFO in _internal:  * Restarting with stat
+[2025-05-18 04:50:29,336] INFO in app: Logger started successfully....
+[2025-05-18 04:50:29,365] WARNING in _internal:  * Debugger is active!
+[2025-05-18 04:50:29,371] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 04:50:42,703] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:50:42] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-18 04:50:42,709] INFO in user_login_boundary: login called
+[2025-05-18 04:50:42,720] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:50:42] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-18 04:50:42,871] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:50:42] "GET /static/styles.css HTTP/1.1" 200 -
+[2025-05-18 04:50:50,910] INFO in user_login_boundary: login called
+[2025-05-18 04:50:50,917] INFO in user_login_controller: authenticate called
+[2025-05-18 04:50:50,940] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:50:50] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-18 04:50:50,946] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 04:50:50,949] INFO in category: get_all_categories called
+[2025-05-18 04:50:50,998] INFO in category: count_services called
+[2025-05-18 04:50:51,014] INFO in category: count_services called
+[2025-05-18 04:50:51,023] INFO in category: count_services called
+[2025-05-18 04:50:51,036] INFO in category: count_services called
+[2025-05-18 04:50:51,046] INFO in category: count_services called
+[2025-05-18 04:50:51,056] INFO in category: count_services called
+[2025-05-18 04:50:51,068] INFO in category: count_services called
+[2025-05-18 04:50:51,082] INFO in category: count_services called
+[2025-05-18 04:50:51,092] INFO in category: count_services called
+[2025-05-18 04:50:51,105] INFO in category: count_services called
+[2025-05-18 04:50:51,123] INFO in category: count_services called
+[2025-05-18 04:50:51,142] INFO in category: count_services called
+[2025-05-18 04:50:51,154] INFO in category: count_services called
+[2025-05-18 04:50:51,168] INFO in category: count_services called
+[2025-05-18 04:50:51,180] INFO in category: count_services called
+[2025-05-18 04:50:51,190] INFO in category: count_services called
+[2025-05-18 04:50:51,204] INFO in category: count_services called
+[2025-05-18 04:50:51,214] INFO in category: count_services called
+[2025-05-18 04:50:51,230] INFO in category: count_services called
+[2025-05-18 04:50:51,249] INFO in category: count_services called
+[2025-05-18 04:50:51,269] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:50:51] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 04:50:51,310] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:50:51] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 04:51:01,863] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:51:01] "GET /platform_manager/generate-reports HTTP/1.1" 200 -
+[2025-05-18 04:51:01,903] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:51:01] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 04:51:41,761] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:51:41] "POST /platform_manager/generate-reports HTTP/1.1" 200 -
+[2025-05-18 04:51:41,781] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:51:41] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 04:52:03,964] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:52:03] "POST /platform_manager/generate-reports HTTP/1.1" 200 -
+[2025-05-18 04:52:03,991] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:52:03] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 04:52:05,455] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:52:05] "POST /platform_manager/generate-reports HTTP/1.1" 200 -
+[2025-05-18 04:52:05,468] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:52:05] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 04:52:25,928] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:52:25] "POST /platform_manager/generate-reports HTTP/1.1" 200 -
+[2025-05-18 04:52:25,956] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:52:25] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 04:53:11,469] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:53:11] "POST /platform_manager/generate-reports HTTP/1.1" 200 -
+[2025-05-18 04:53:11,494] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:53:11] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 04:53:43,042] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 04:53:43,043] INFO in category: get_all_categories called
+[2025-05-18 04:53:43,064] INFO in category: count_services called
+[2025-05-18 04:53:43,080] INFO in category: count_services called
+[2025-05-18 04:53:43,095] INFO in category: count_services called
+[2025-05-18 04:53:43,107] INFO in category: count_services called
+[2025-05-18 04:53:43,130] INFO in category: count_services called
+[2025-05-18 04:53:43,143] INFO in category: count_services called
+[2025-05-18 04:53:43,158] INFO in category: count_services called
+[2025-05-18 04:53:43,166] INFO in category: count_services called
+[2025-05-18 04:53:43,180] INFO in category: count_services called
+[2025-05-18 04:53:43,193] INFO in category: count_services called
+[2025-05-18 04:53:43,214] INFO in category: count_services called
+[2025-05-18 04:53:43,219] INFO in category: count_services called
+[2025-05-18 04:53:43,234] INFO in category: count_services called
+[2025-05-18 04:53:43,245] INFO in category: count_services called
+[2025-05-18 04:53:43,260] INFO in category: count_services called
+[2025-05-18 04:53:43,277] INFO in category: count_services called
+[2025-05-18 04:53:43,297] INFO in category: count_services called
+[2025-05-18 04:53:43,316] INFO in category: count_services called
+[2025-05-18 04:53:43,331] INFO in category: count_services called
+[2025-05-18 04:53:43,342] INFO in category: count_services called
+[2025-05-18 04:53:43,350] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:53:43] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 04:53:43,377] INFO in _internal: 127.0.0.1 - - [18/May/2025 04:53:43] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 05:06:46,658] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:06:46] "GET /platform_manager/generate-reports HTTP/1.1" 200 -
+[2025-05-18 05:06:46,674] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:06:46] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 05:07:07,904] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:07:07] "GET /platform_manager/generate-reports HTTP/1.1" 200 -
+[2025-05-18 05:07:07,917] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:07:07] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 05:08:12,341] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:08:12] "POST /platform_manager/generate-reports HTTP/1.1" 200 -
+[2025-05-18 05:08:12,357] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:08:12] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 05:20:38,373] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\service.py', reloading
+[2025-05-18 05:20:38,421] INFO in _internal:  * Restarting with stat
+[2025-05-18 05:20:39,088] INFO in app: Logger started successfully....
+[2025-05-18 05:20:39,123] WARNING in _internal:  * Debugger is active!
+[2025-05-18 05:20:39,129] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 05:20:41,548] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\service.py', reloading
+[2025-05-18 05:20:41,605] INFO in _internal:  * Restarting with stat
+[2025-05-18 05:20:42,121] INFO in app: Logger started successfully....
+[2025-05-18 05:20:42,150] WARNING in _internal:  * Debugger is active!
+[2025-05-18 05:20:42,155] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 05:20:51,091] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\service.py', reloading
+[2025-05-18 05:20:51,139] INFO in _internal:  * Restarting with stat
+[2025-05-18 05:20:51,702] INFO in app: Logger started successfully....
+[2025-05-18 05:20:51,732] WARNING in _internal:  * Debugger is active!
+[2025-05-18 05:20:51,737] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 05:21:06,424] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\generate_report_daily_controller.py', reloading
+[2025-05-18 05:21:06,466] INFO in _internal:  * Restarting with stat
+[2025-05-18 05:21:06,969] INFO in app: Logger started successfully....
+[2025-05-18 05:21:06,991] WARNING in _internal:  * Debugger is active!
+[2025-05-18 05:21:06,997] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 05:21:27,354] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\generate_report_daily_boundary.py', reloading
+[2025-05-18 05:21:27,399] INFO in _internal:  * Restarting with stat
+[2025-05-18 05:21:27,917] INFO in app: Logger started successfully....
+[2025-05-18 05:21:27,943] WARNING in _internal:  * Debugger is active!
+[2025-05-18 05:21:27,948] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 05:21:29,204] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\generate_report_daily_boundary.py', reloading
+[2025-05-18 05:21:29,246] INFO in _internal:  * Restarting with stat
+[2025-05-18 05:21:29,713] INFO in app: Logger started successfully....
+[2025-05-18 05:21:29,738] WARNING in _internal:  * Debugger is active!
+[2025-05-18 05:21:29,744] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 05:24:00,825] INFO in app: Logger started successfully....
+[2025-05-18 05:24:00,863] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 05:24:00,863] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 05:24:00,864] INFO in _internal:  * Restarting with stat
+[2025-05-18 05:24:01,341] INFO in app: Logger started successfully....
+[2025-05-18 05:24:01,367] WARNING in _internal:  * Debugger is active!
+[2025-05-18 05:24:01,370] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 05:24:08,726] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:24:08] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-18 05:24:08,733] INFO in user_login_boundary: login called
+[2025-05-18 05:24:08,767] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:24:08] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-18 05:24:08,831] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:24:08] "GET /static/styles.css HTTP/1.1" 200 -
+[2025-05-18 05:24:08,869] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:24:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2025-05-18 05:24:12,035] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:24:12] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-18 05:24:12,047] INFO in user_login_boundary: login called
+[2025-05-18 05:24:12,050] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:24:12] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-18 05:24:12,109] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:24:12] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 05:24:19,344] INFO in user_login_boundary: login called
+[2025-05-18 05:24:19,346] INFO in user_login_controller: authenticate called
+[2025-05-18 05:24:19,356] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:24:19] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-18 05:24:19,360] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 05:24:19,361] INFO in category: get_all_categories called
+[2025-05-18 05:24:19,419] INFO in category: count_services called
+[2025-05-18 05:24:19,434] INFO in category: count_services called
+[2025-05-18 05:24:19,451] INFO in category: count_services called
+[2025-05-18 05:24:19,468] INFO in category: count_services called
+[2025-05-18 05:24:19,483] INFO in category: count_services called
+[2025-05-18 05:24:19,506] INFO in category: count_services called
+[2025-05-18 05:24:19,523] INFO in category: count_services called
+[2025-05-18 05:24:19,538] INFO in category: count_services called
+[2025-05-18 05:24:19,559] INFO in category: count_services called
+[2025-05-18 05:24:19,579] INFO in category: count_services called
+[2025-05-18 05:24:19,600] INFO in category: count_services called
+[2025-05-18 05:24:19,620] INFO in category: count_services called
+[2025-05-18 05:24:19,636] INFO in category: count_services called
+[2025-05-18 05:24:19,655] INFO in category: count_services called
+[2025-05-18 05:24:19,670] INFO in category: count_services called
+[2025-05-18 05:24:19,689] INFO in category: count_services called
+[2025-05-18 05:24:19,705] INFO in category: count_services called
+[2025-05-18 05:24:19,722] INFO in category: count_services called
+[2025-05-18 05:24:19,739] INFO in category: count_services called
+[2025-05-18 05:24:19,756] INFO in category: count_services called
+[2025-05-18 05:24:19,778] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:24:19] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 05:24:19,813] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:24:19] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 05:24:24,668] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:24:24] "GET /platform_manager/generate-reports HTTP/1.1" 200 -
+[2025-05-18 05:24:24,689] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:24:24] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 05:25:02,578] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\app.py', reloading
+[2025-05-18 05:25:02,625] INFO in _internal:  * Restarting with stat
+[2025-05-18 05:25:03,151] INFO in app: Logger started successfully....
+[2025-05-18 05:25:03,176] WARNING in _internal:  * Debugger is active!
+[2025-05-18 05:25:03,180] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 05:25:40,434] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\service.py', reloading
+[2025-05-18 05:25:40,484] INFO in _internal:  * Restarting with stat
+[2025-05-18 05:25:40,980] INFO in app: Logger started successfully....
+[2025-05-18 05:25:41,007] WARNING in _internal:  * Debugger is active!
+[2025-05-18 05:25:41,014] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 05:25:42,242] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\service.py', reloading
+[2025-05-18 05:25:42,281] INFO in _internal:  * Restarting with stat
+[2025-05-18 05:25:42,782] INFO in app: Logger started successfully....
+[2025-05-18 05:25:42,804] WARNING in _internal:  * Debugger is active!
+[2025-05-18 05:25:42,809] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 05:27:11,792] INFO in app: Logger started successfully....
+[2025-05-18 05:27:11,823] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 05:27:11,823] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 05:27:11,824] INFO in _internal:  * Restarting with stat
+[2025-05-18 05:27:12,259] INFO in app: Logger started successfully....
+[2025-05-18 05:27:12,283] WARNING in _internal:  * Debugger is active!
+[2025-05-18 05:27:12,288] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 05:27:22,940] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:27:22] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-18 05:27:22,946] INFO in user_login_boundary: login called
+[2025-05-18 05:27:22,956] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:27:22] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-18 05:27:23,035] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:27:23] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 05:27:32,575] INFO in user_login_boundary: login called
+[2025-05-18 05:27:32,577] INFO in user_login_controller: authenticate called
+[2025-05-18 05:27:32,590] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:27:32] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-18 05:27:32,595] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 05:27:32,596] INFO in category: get_all_categories called
+[2025-05-18 05:27:32,618] INFO in category: count_services called
+[2025-05-18 05:27:32,627] INFO in category: count_services called
+[2025-05-18 05:27:32,637] INFO in category: count_services called
+[2025-05-18 05:27:32,647] INFO in category: count_services called
+[2025-05-18 05:27:32,657] INFO in category: count_services called
+[2025-05-18 05:27:32,666] INFO in category: count_services called
+[2025-05-18 05:27:32,675] INFO in category: count_services called
+[2025-05-18 05:27:32,684] INFO in category: count_services called
+[2025-05-18 05:27:32,694] INFO in category: count_services called
+[2025-05-18 05:27:32,706] INFO in category: count_services called
+[2025-05-18 05:27:32,715] INFO in category: count_services called
+[2025-05-18 05:27:32,723] INFO in category: count_services called
+[2025-05-18 05:27:32,733] INFO in category: count_services called
+[2025-05-18 05:27:32,743] INFO in category: count_services called
+[2025-05-18 05:27:32,752] INFO in category: count_services called
+[2025-05-18 05:27:32,761] INFO in category: count_services called
+[2025-05-18 05:27:32,771] INFO in category: count_services called
+[2025-05-18 05:27:32,782] INFO in category: count_services called
+[2025-05-18 05:27:32,792] INFO in category: count_services called
+[2025-05-18 05:27:32,801] INFO in category: count_services called
+[2025-05-18 05:27:32,810] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:27:32] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 05:27:32,843] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:27:32] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 05:27:34,662] INFO in category: >> get_by_id called for category_id 1
+[2025-05-18 05:27:34,670] INFO in category: Getting services for category 1
+[2025-05-18 05:27:34,698] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:27:34] "GET /platform_manager/category/1 HTTP/1.1" 200 -
+[2025-05-18 05:27:34,716] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:27:34] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 05:29:23,722] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:29:23] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-18 05:29:23,726] INFO in user_login_boundary: login called
+[2025-05-18 05:29:23,728] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:29:23] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-18 05:29:23,765] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:29:23] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 05:29:30,931] INFO in user_login_boundary: login called
+[2025-05-18 05:29:30,932] INFO in user_login_controller: authenticate called
+[2025-05-18 05:29:30,943] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:29:30] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-18 05:29:30,947] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 05:29:30,948] INFO in category: get_all_categories called
+[2025-05-18 05:29:30,959] INFO in category: count_services called
+[2025-05-18 05:29:30,971] INFO in category: count_services called
+[2025-05-18 05:29:30,987] INFO in category: count_services called
+[2025-05-18 05:29:31,000] INFO in category: count_services called
+[2025-05-18 05:29:31,012] INFO in category: count_services called
+[2025-05-18 05:29:31,025] INFO in category: count_services called
+[2025-05-18 05:29:31,038] INFO in category: count_services called
+[2025-05-18 05:29:31,050] INFO in category: count_services called
+[2025-05-18 05:29:31,061] INFO in category: count_services called
+[2025-05-18 05:29:31,073] INFO in category: count_services called
+[2025-05-18 05:29:31,085] INFO in category: count_services called
+[2025-05-18 05:29:31,099] INFO in category: count_services called
+[2025-05-18 05:29:31,112] INFO in category: count_services called
+[2025-05-18 05:29:31,125] INFO in category: count_services called
+[2025-05-18 05:29:31,137] INFO in category: count_services called
+[2025-05-18 05:29:31,153] INFO in category: count_services called
+[2025-05-18 05:29:31,168] INFO in category: count_services called
+[2025-05-18 05:29:31,183] INFO in category: count_services called
+[2025-05-18 05:29:31,200] INFO in category: count_services called
+[2025-05-18 05:29:31,210] INFO in category: count_services called
+[2025-05-18 05:29:31,223] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:29:31] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 05:29:31,250] INFO in _internal: 127.0.0.1 - - [18/May/2025 05:29:31] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 06:37:50,641] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\daily_report_boundary.py', reloading
+[2025-05-18 06:37:50,682] INFO in _internal:  * Restarting with stat
+[2025-05-18 06:37:51,214] INFO in app: Logger started successfully....
+[2025-05-18 06:37:51,240] WARNING in _internal:  * Debugger is active!
+[2025-05-18 06:37:51,246] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 06:37:58,988] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\daily_report_boundary.py', reloading
+[2025-05-18 06:37:59,030] INFO in _internal:  * Restarting with stat
+[2025-05-18 06:37:59,489] INFO in app: Logger started successfully....
+[2025-05-18 06:37:59,512] WARNING in _internal:  * Debugger is active!
+[2025-05-18 06:37:59,516] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 06:38:23,615] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\daily_report_controller.py', reloading
+[2025-05-18 06:38:23,654] INFO in _internal:  * Restarting with stat
+[2025-05-18 06:38:24,159] INFO in app: Logger started successfully....
+[2025-05-18 06:38:24,186] WARNING in _internal:  * Debugger is active!
+[2025-05-18 06:38:24,191] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 06:38:25,411] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\daily_report_controller.py', reloading
+[2025-05-18 06:38:25,451] INFO in _internal:  * Restarting with stat
+[2025-05-18 06:38:25,918] INFO in app: Logger started successfully....
+[2025-05-18 06:38:25,944] WARNING in _internal:  * Debugger is active!
+[2025-05-18 06:38:25,948] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 06:38:43,471] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\daily_report_controller.py', reloading
+[2025-05-18 06:38:43,510] INFO in _internal:  * Restarting with stat
+[2025-05-18 06:38:43,968] INFO in app: Logger started successfully....
+[2025-05-18 06:38:43,990] WARNING in _internal:  * Debugger is active!
+[2025-05-18 06:38:43,994] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 06:39:15,396] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\service.py', reloading
+[2025-05-18 06:39:15,443] INFO in _internal:  * Restarting with stat
+[2025-05-18 06:39:15,960] INFO in app: Logger started successfully....
+[2025-05-18 06:39:15,991] WARNING in _internal:  * Debugger is active!
+[2025-05-18 06:39:15,994] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 06:39:23,793] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\service.py', reloading
+[2025-05-18 06:39:23,841] INFO in _internal:  * Restarting with stat
+[2025-05-18 06:39:24,325] INFO in app: Logger started successfully....
+[2025-05-18 06:39:24,350] WARNING in _internal:  * Debugger is active!
+[2025-05-18 06:39:24,355] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 06:39:25,600] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\service.py', reloading
+[2025-05-18 06:39:25,659] INFO in _internal:  * Restarting with stat
+[2025-05-18 06:39:26,190] INFO in app: Logger started successfully....
+[2025-05-18 06:39:26,216] WARNING in _internal:  * Debugger is active!
+[2025-05-18 06:39:26,219] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 06:40:43,358] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\app.py', reloading
+[2025-05-18 06:40:43,424] INFO in _internal:  * Restarting with stat
+[2025-05-18 06:44:04,738] INFO in app: Logger started successfully....
+[2025-05-18 06:44:04,778] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 06:44:04,778] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 06:44:04,782] INFO in _internal:  * Restarting with stat
+[2025-05-18 06:44:05,226] INFO in app: Logger started successfully....
+[2025-05-18 06:44:05,252] WARNING in _internal:  * Debugger is active!
+[2025-05-18 06:44:05,255] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 06:44:14,413] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:44:14] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-18 06:44:14,422] INFO in user_login_boundary: login called
+[2025-05-18 06:44:14,438] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:44:14] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-18 06:44:14,515] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:44:14] "GET /static/styles.css HTTP/1.1" 200 -
+[2025-05-18 06:44:19,458] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:44:19] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-18 06:44:19,470] INFO in user_login_boundary: login called
+[2025-05-18 06:44:19,472] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:44:19] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-18 06:44:19,530] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:44:19] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 06:44:27,478] INFO in user_login_boundary: login called
+[2025-05-18 06:44:27,483] INFO in user_login_controller: authenticate called
+[2025-05-18 06:44:27,500] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:44:27] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-18 06:44:27,504] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 06:44:27,504] INFO in category: get_all_categories called
+[2025-05-18 06:44:27,535] INFO in category: count_services called
+[2025-05-18 06:44:27,549] INFO in category: count_services called
+[2025-05-18 06:44:27,566] INFO in category: count_services called
+[2025-05-18 06:44:27,586] INFO in category: count_services called
+[2025-05-18 06:44:27,603] INFO in category: count_services called
+[2025-05-18 06:44:27,623] INFO in category: count_services called
+[2025-05-18 06:44:27,642] INFO in category: count_services called
+[2025-05-18 06:44:27,658] INFO in category: count_services called
+[2025-05-18 06:44:27,672] INFO in category: count_services called
+[2025-05-18 06:44:27,686] INFO in category: count_services called
+[2025-05-18 06:44:27,703] INFO in category: count_services called
+[2025-05-18 06:44:27,717] INFO in category: count_services called
+[2025-05-18 06:44:27,736] INFO in category: count_services called
+[2025-05-18 06:44:27,754] INFO in category: count_services called
+[2025-05-18 06:44:27,776] INFO in category: count_services called
+[2025-05-18 06:44:27,793] INFO in category: count_services called
+[2025-05-18 06:44:27,810] INFO in category: count_services called
+[2025-05-18 06:44:27,830] INFO in category: count_services called
+[2025-05-18 06:44:27,850] INFO in category: count_services called
+[2025-05-18 06:44:27,868] INFO in category: count_services called
+[2025-05-18 06:44:27,882] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:44:27] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 06:44:27,910] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:44:27] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 06:44:33,092] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:44:33] "GET /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 06:44:33,113] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:44:33] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 06:45:16,823] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:45:16] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 06:45:16,833] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:45:16] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 06:47:45,637] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:47:45] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 06:47:45,655] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:47:45] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 06:48:11,184] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:48:11] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 06:48:11,193] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:48:11] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 06:48:33,439] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 06:48:33,441] INFO in category: get_all_categories called
+[2025-05-18 06:48:33,456] INFO in category: count_services called
+[2025-05-18 06:48:33,466] INFO in category: count_services called
+[2025-05-18 06:48:33,475] INFO in category: count_services called
+[2025-05-18 06:48:33,485] INFO in category: count_services called
+[2025-05-18 06:48:33,494] INFO in category: count_services called
+[2025-05-18 06:48:33,502] INFO in category: count_services called
+[2025-05-18 06:48:33,511] INFO in category: count_services called
+[2025-05-18 06:48:33,520] INFO in category: count_services called
+[2025-05-18 06:48:33,533] INFO in category: count_services called
+[2025-05-18 06:48:33,544] INFO in category: count_services called
+[2025-05-18 06:48:33,555] INFO in category: count_services called
+[2025-05-18 06:48:33,565] INFO in category: count_services called
+[2025-05-18 06:48:33,573] INFO in category: count_services called
+[2025-05-18 06:48:33,580] INFO in category: count_services called
+[2025-05-18 06:48:33,588] INFO in category: count_services called
+[2025-05-18 06:48:33,596] INFO in category: count_services called
+[2025-05-18 06:48:33,603] INFO in category: count_services called
+[2025-05-18 06:48:33,612] INFO in category: count_services called
+[2025-05-18 06:48:33,619] INFO in category: count_services called
+[2025-05-18 06:48:33,627] INFO in category: count_services called
+[2025-05-18 06:48:33,635] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:48:33] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 06:48:33,648] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:48:33] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 06:49:37,741] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 06:49:37,743] INFO in category: get_all_categories called
+[2025-05-18 06:49:37,777] INFO in category: count_services called
+[2025-05-18 06:49:37,787] INFO in category: count_services called
+[2025-05-18 06:49:37,796] INFO in category: count_services called
+[2025-05-18 06:49:37,805] INFO in category: count_services called
+[2025-05-18 06:49:37,815] INFO in category: count_services called
+[2025-05-18 06:49:37,824] INFO in category: count_services called
+[2025-05-18 06:49:37,831] INFO in category: count_services called
+[2025-05-18 06:49:37,839] INFO in category: count_services called
+[2025-05-18 06:49:37,847] INFO in category: count_services called
+[2025-05-18 06:49:37,855] INFO in category: count_services called
+[2025-05-18 06:49:37,863] INFO in category: count_services called
+[2025-05-18 06:49:37,872] INFO in category: count_services called
+[2025-05-18 06:49:37,879] INFO in category: count_services called
+[2025-05-18 06:49:37,887] INFO in category: count_services called
+[2025-05-18 06:49:37,894] INFO in category: count_services called
+[2025-05-18 06:49:37,902] INFO in category: count_services called
+[2025-05-18 06:49:37,909] INFO in category: count_services called
+[2025-05-18 06:49:37,917] INFO in category: count_services called
+[2025-05-18 06:49:37,925] INFO in category: count_services called
+[2025-05-18 06:49:37,931] INFO in category: count_services called
+[2025-05-18 06:49:37,940] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:49:37] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 06:49:37,952] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:49:37] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 06:49:46,268] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:49:46] "GET /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 06:49:46,286] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:49:46] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 06:52:29,629] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:52:29] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 06:52:29,648] INFO in _internal: 127.0.0.1 - - [18/May/2025 06:52:29] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 07:12:12,338] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\daily_report_boundary.py', reloading
+[2025-05-18 07:12:12,377] INFO in _internal:  * Restarting with stat
+[2025-05-18 07:12:12,907] INFO in app: Logger started successfully....
+[2025-05-18 07:12:12,932] WARNING in _internal:  * Debugger is active!
+[2025-05-18 07:12:12,937] INFO in _internal:  * Debugger PIN: 126-164-875
