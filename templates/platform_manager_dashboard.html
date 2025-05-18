@@ -25,11 +25,7 @@
             {% endif %}
         {% endwith %}
     </div>
-    
-    <!-- <div class="welcome-title">
-        <h1>Welcome, {{ session["fname"] }}!</h1>
-        <h2>Service Categories</h2>
-    </div> -->
+
     <div class="report-header">
         <div class="welcome-title">
             <h1>Welcome, {{ session["fname"] }}!</h1>
@@ -52,7 +48,6 @@
                 <div class="category-card">
                     <div class="service-info">
                         <strong>{{ category.name }}</strong>
-                        <span>Services: {{ category.service_count }}</span>  <!-- Ensure this is correct -->
                     </div>
 
                     <div class="button-group">

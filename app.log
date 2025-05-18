@@ -8032,3 +8032,115 @@
 [2025-05-18 15:17:14,628] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:17:14] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
 [2025-05-18 15:17:14,651] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:17:14] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
 [2025-05-18 15:17:14,661] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:17:14] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:31:01,641] INFO in app: Logger started successfully....
+[2025-05-18 15:31:01,667] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 15:31:01,667] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 15:31:01,668] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:31:01,775] INFO in app: Logger started successfully....
+[2025-05-18 15:31:01,791] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:31:01,808] INFO in _internal:  * Debugger PIN: 245-763-500
+[2025-05-18 15:31:03,486] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:31:03] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-18 15:31:03,492] INFO in user_login_boundary: login called
+[2025-05-18 15:31:03,498] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:31:03] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-18 15:31:03,519] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:31:03] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:31:09,069] INFO in user_login_boundary: login called
+[2025-05-18 15:31:09,070] INFO in user_login_controller: authenticate called
+[2025-05-18 15:31:09,076] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:31:09] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-18 15:31:09,078] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 15:31:09,078] INFO in category: get_all_categories called
+[2025-05-18 15:31:09,088] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:31:09] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 15:31:09,107] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:31:09] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:31:11,019] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:31:11] "GET /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:31:11,036] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:31:11] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:31:17,370] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:31:17] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:31:17,386] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:31:17] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:31:24,947] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:31:24] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:31:24,966] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:31:24] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:35:43,677] INFO in _internal:  * Detected change in '/Users/ayushi.m/Desktop/FINAL CODES/cleaning_service_git/app.py', reloading
+[2025-05-18 15:35:43,706] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:35:43,888] INFO in app: Logger started successfully....
+[2025-05-18 15:35:43,908] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:35:43,912] INFO in _internal:  * Debugger PIN: 245-763-500
+[2025-05-18 15:36:19,391] INFO in _internal:  * Detected change in '/Users/ayushi.m/Desktop/FINAL CODES/cleaning_service_git/app.py', reloading
+[2025-05-18 15:36:19,429] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:36:19,545] INFO in app: Logger started successfully....
+[2025-05-18 15:36:19,561] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:36:19,565] INFO in _internal:  * Debugger PIN: 245-763-500
+[2025-05-18 15:36:31,726] INFO in _internal:  * Detected change in '/Users/ayushi.m/Desktop/FINAL CODES/cleaning_service_git/boundary/homeowner/view_cleaner_profile_boundary.py', reloading
+[2025-05-18 15:36:31,762] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:39:53,176] INFO in app: Logger started successfully....
+[2025-05-18 15:39:53,196] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 15:39:53,196] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 15:39:53,196] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:39:53,303] INFO in app: Logger started successfully....
+[2025-05-18 15:39:53,318] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:39:53,322] INFO in _internal:  * Debugger PIN: 245-763-500
+[2025-05-18 15:39:54,629] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:39:54] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-18 15:39:54,639] INFO in user_login_boundary: login called
+[2025-05-18 15:39:54,646] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:39:54] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-18 15:39:54,669] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:39:54] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:40:00,757] INFO in user_login_boundary: login called
+[2025-05-18 15:40:00,760] INFO in user_login_controller: authenticate called
+[2025-05-18 15:40:00,770] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:40:00] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-18 15:40:00,775] INFO in view_cleaner_profile_boundary: dashboard called
+[2025-05-18 15:40:00,792] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:40:00] "GET /homeowner/homeowner/dashboard HTTP/1.1" 200 -
+[2025-05-18 15:40:00,810] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:40:00] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:40:01,918] INFO in cleaner_profile_details: view_cleaner_profile_func called
+[2025-05-18 15:40:01,918] INFO in cleaner_details: calling
+[2025-05-18 15:40:01,925] INFO in service: get_services_by_cleaner_id called
+[2025-05-18 15:40:01,937] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:40:01] "GET /profile/3 HTTP/1.1" 200 -
+[2025-05-18 15:40:01,960] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:40:01] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:40:09,304] INFO in service: increment_view_count called
+[2025-05-18 15:40:09,324] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:40:09] "POST /increment_view_count/6 HTTP/1.1" 200 -
+[2025-05-18 15:40:09,343] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:40:09] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:40:10,477] INFO in view_cleaner_profile_boundary: dashboard called
+[2025-05-18 15:40:10,491] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:40:10] "GET /homeowner/homeowner/dashboard HTTP/1.1" 200 -
+[2025-05-18 15:40:10,512] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:40:10] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:40:12,731] INFO in user_login_boundary: login called
+[2025-05-18 15:40:12,733] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:40:12] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-18 15:40:12,759] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:40:12] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:41:11,422] INFO in user_login_boundary: login called
+[2025-05-18 15:41:11,423] INFO in user_login_controller: authenticate called
+[2025-05-18 15:41:11,434] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:11] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-18 15:41:11,438] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 15:41:11,439] INFO in category: get_all_categories called
+[2025-05-18 15:41:11,454] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:11] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 15:41:11,478] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:11] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:41:12,959] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:12] "GET /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:41:12,982] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:12] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:41:38,520] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:38] "GET /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:41:38,544] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:38] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:41:43,690] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:43] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:41:43,709] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:43] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:41:50,057] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:50] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:41:50,076] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:50] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:41:50,547] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:50] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:41:50,564] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:50] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:41:50,727] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:50] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:41:50,739] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:50] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:41:51,150] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:51] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:41:51,165] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:51] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:41:52,103] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:52] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:41:52,120] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:52] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:41:52,276] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:52] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:41:52,291] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:52] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:41:52,444] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:52] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:41:52,458] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:52] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:41:56,502] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:56] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:41:56,522] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:41:56] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:44:07,303] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 15:44:07,305] INFO in category: get_all_categories called
+[2025-05-18 15:44:07,317] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:44:07] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 15:44:07,337] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:44:07] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:44:08,232] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:44:08] "GET /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:44:08,252] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:44:08] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:44:22,959] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:44:22] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:44:22,977] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:44:22] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:44:23,752] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:44:23] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:44:23,769] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:44:23] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:44:23,929] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:44:23] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:44:23,943] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:44:23] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:44:24,217] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:44:24] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:44:24,234] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:44:24] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -

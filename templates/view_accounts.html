@@ -28,7 +28,7 @@
     </div>
     
     <form class="search-bar" method="GET" action="{{ url_for('search_account.search_accounts') }}">
-        <input type="text" name="query" placeholder="Enter username/ID" value="{{ query or '' }}">
+        <input type="text" name="query" placeholder="Enter username" value="{{ query or '' }}">
         <button type="submit">Search</button>
     </form>
 
