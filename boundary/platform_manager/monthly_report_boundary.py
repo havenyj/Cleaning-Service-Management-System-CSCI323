@@ -16,7 +16,8 @@ def generate_monthly_report():
 
     controller = ReportController()
     report_data = {}
-    
+    report_type = "monthly"
+
     if request.method == 'POST':
         report_type = request.form.get('report_type', 'monthly')
         selected_month = request.form.get('selected_month')
@@ -26,7 +27,9 @@ def generate_monthly_report():
             print(report_data)
 
     return render_template('generate_report.html', 
+                         report_type=report_type,
                          report_data=report_data,
+                         selected_month=selected_month,
                          selected_date=request.form.get('selected_month', ''))
 
 

@@ -30,7 +30,7 @@
     </div>
 
     <form class="search-bar" method="GET" action="{{ url_for('search_profile.search_profiles') }}">
-        <input type="text" name="query" placeholder="Enter profile ID/role" value="{{ query or '' }}">
+        <input type="text" name="query" placeholder="Enter profile" value="{{ query or '' }}">
         <button type="submit">Search</button>
     </form>
 

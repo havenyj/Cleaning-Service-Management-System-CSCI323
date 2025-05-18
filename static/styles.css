@@ -2567,3 +2567,22 @@ body.register-page {
     font-weight: 600;
     color: #00796b; /* slightly brighter teal */
 }
+ .action-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    max-width: 800px;
+    margin: 2rem auto;
+}
+.action-btn.full-width {
+    width: 100%;
+    text-align: center;
+}
+
+.view-data-text {
+text-align: center;
+color: #004d40;
+font-weight: bold;
+font-size: 0.5cm;
+margin: 10px 0;
+}
