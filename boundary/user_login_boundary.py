@@ -32,7 +32,7 @@ def login():
             elif user['role'] == 'platform_manager':
                 return redirect(url_for('platform_manager_dashboard.dashboard'))
         else:
-            flash("Profile not found. Contact support.", "error")
+            flash("Invalid username or password. Please try again.", "error")
             return redirect(url_for('user_login.login'))
 
     return render_template('login.html')

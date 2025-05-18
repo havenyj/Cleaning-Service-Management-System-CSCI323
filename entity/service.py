@@ -88,12 +88,12 @@ class Service:
 
         conn = get_connection()
         cursor = conn.cursor()
-        query_string = "SELECT id, title, price FROM services WHERE cleaner_id = %s AND title LIKE %s"
+        query_string = "SELECT id, title, price, view_count, shortlist_count FROM services WHERE cleaner_id = %s AND title LIKE %s"
         cursor.execute(query_string, (cleaner_id, f"%{query}%"))
         rows = cursor.fetchall()
         cursor.close()
         conn.close()
-        return [Service(id=row[0], title=row[1], price=row[2], cleaner_id=cleaner_id) for row in rows]
+        return [Service(id=row[0], title=row[1], price=row[2], view_count=row[3], shortlist_count=row[4], cleaner_id=cleaner_id) for row in rows]
     
     @staticmethod
     def delete_by_id(service_id):
