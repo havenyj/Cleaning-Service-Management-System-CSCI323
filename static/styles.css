@@ -2545,3 +2545,25 @@ body.register-page {
     border-radius: 4px;
     font-size: 16px;
 }
+
+.report-summary {
+    background-color: #e0f7fa; /* soft pastel teal background */
+    border: 1px solid #4db6ac; /* slightly darker teal border */
+    padding: 15px 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+}
+
+.report-summary p {
+    font-size: 1.1rem;
+    margin: 8px 0;
+    color: #004d40; /* dark teal text */
+}
+
+.report-summary p strong {
+    font-weight: 600;
+    color: #00796b; /* slightly brighter teal */
+}

@@ -15,7 +15,7 @@ def generate_report():
         return redirect(url_for('user_login.login'))
 
     controller = ReportController()
-    report_data = []
+    report_data = {}
     
     if request.method == 'POST':
         report_type = request.form.get('report_type', 'daily')
@@ -27,3 +27,5 @@ def generate_report():
     return render_template('generate_report.html', 
                          report_data=report_data,
                          selected_date=request.form.get('selected_date', ''))
+
+

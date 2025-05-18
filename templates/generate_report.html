@@ -28,9 +28,11 @@
         <form method="POST" class="report-form">
             <div class="form-group">
                 <label for="report_type">Report Type:</label>
-                <select name="report_type" id="report_type" disabled>
-                    <option value="daily" selected>Daily</option>
-                </select>
+               <select name="report_type" id="report_type" required>
+    <option value="daily" {% if report_type = 'daily' or not report_type %}selected{% endif %}>Daily</option>
+    <option value="monthly" {% if report_type = 'monthly' %}selected{% endif %}>Monthly</option>
+    </select>
+
             </div>
 
             <div class="form-group">
@@ -42,7 +44,13 @@
             <button type="submit" class="generate-btn">Generate Report</button>
         </form>
 
-        {% if report_data %}
+        {% if report_data and report_data.service_history %}
+        <div class="report-summary">
+            <p><strong>Total Bookings:</strong> {{ report_data.total_services }}</p>
+            <p><strong>Total Revenue:</strong> ${{ report_data.total_revenue }}</p>
+            <p><strong>Most Popular Service:</strong> {{ report_data.most_popular_service }}</p>
+        </div>
+
         <div class="report-results">
             <h3>Daily Report for {{ selected_date }}</h3>
             <table class="report-table">
@@ -56,7 +64,7 @@
                     </tr>
                 </thead>
                 <tbody>
-                    {% for record in report_data %}
+                    {% for record in report_data.service_history %}
                     <tr>
                         <td>{{ record.service_title }}</td>
                         <td>{{ record.cleaner_first_name }} {{ record.cleaner_last_name }}</td>
@@ -74,6 +82,8 @@
                 </tbody>
             </table>
         </div>
+        {% elif selected_date %}
+        <p>No records found for the selected date.</p>
         {% endif %}
     </div>
 </body>

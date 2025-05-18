@@ -35,3 +35,180 @@ class PlatformManager:
         finally:
             cursor.close()
             conn.close()
+
+    def get_daily_report(self, report_date):
+        report = {}
+
+        # Format date to YYYY-MM-DD
+        date_str = report_date.strftime('%Y-%m-%d')
+
+        try:
+            # Total services completed on the given day
+            self.cursor.execute("""
+                SELECT COUNT(*) AS total_services
+                FROM service_history
+                WHERE DATE(booking_date) = %s
+            """, (date_str,))
+            report['total_services'] = self.cursor.fetchone()['total_services']
+
+            # Total revenue from services on that day
+            self.cursor.execute("""
+                SELECT SUM(s.price) AS total_revenue
+                FROM service_history sh
+                JOIN services s ON sh.service_id = s.id
+                WHERE DATE(sh.booking_date) = %s
+            """, (date_str,))
+            revenue = self.cursor.fetchone()['total_revenue']
+            report['total_revenue'] = round(revenue if revenue else 0, 2)
+
+            # Most popular service (by count) on that day
+            self.cursor.execute("""
+                SELECT s.title, COUNT(*) AS count
+                FROM service_history sh
+                JOIN services s ON sh.service_id = s.id
+                WHERE DATE(sh.booking_date) = %s
+                GROUP BY s.id
+                ORDER BY count DESC
+                LIMIT 1
+            """, (date_str,))
+            popular = self.cursor.fetchone()
+            report['most_popular_service'] = popular['title'] if popular else "N/A"
+
+            return report
+
+        except Exception as e:
+            print("Error generating report:", e)
+            return None
+        
+    @staticmethod
+    def generate_daily_report(date_str):
+        conn = get_connection()
+        cursor = conn.cursor(dictionary=True)
+        try:
+            # 1) Detailed service history (your original)
+            query_history = """
+                SELECT sh.*, s.title as service_title, 
+                    a_cleaner.first_name as cleaner_first_name,
+                    a_cleaner.last_name as cleaner_last_name,
+                    a_homeowner.first_name as homeowner_first_name,
+                    a_homeowner.last_name as homeowner_last_name
+                FROM service_history sh
+                JOIN services s ON sh.service_id = s.id
+                JOIN accounts a_cleaner ON sh.cleaner_id = a_cleaner.id
+                JOIN accounts a_homeowner ON sh.homeowner_id = a_homeowner.id
+                WHERE DATE(sh.booking_date) = %s
+                ORDER BY sh.booking_date DESC
+            """
+            cursor.execute(query_history, (date_str,))
+            service_history = cursor.fetchall()
+
+            # 2) Total services count
+            query_total_services = """
+                SELECT COUNT(*) AS total_services
+                FROM service_history
+                WHERE DATE(booking_date) = %s
+            """
+            cursor.execute(query_total_services, (date_str,))
+            total_services = cursor.fetchone()['total_services']
+
+            # 3) Total revenue
+            query_total_revenue = """
+                SELECT SUM(s.price) AS total_revenue
+                FROM service_history sh
+                JOIN services s ON sh.service_id = s.id
+                WHERE DATE(sh.booking_date) = %s
+            """
+            cursor.execute(query_total_revenue, (date_str,))
+            revenue = cursor.fetchone()['total_revenue']
+            total_revenue = round(revenue if revenue else 0, 2)
+
+            # 4) Most popular service
+            query_popular_service = """
+                SELECT s.title, COUNT(*) AS count
+                FROM service_history sh
+                JOIN services s ON sh.service_id = s.id
+                WHERE DATE(sh.booking_date) = %s
+                GROUP BY s.id
+                ORDER BY count DESC
+                LIMIT 1
+            """
+            cursor.execute(query_popular_service, (date_str,))
+            popular = cursor.fetchone()
+            most_popular_service = popular['title'] if popular else "N/A"
+
+            # Return combined dict
+            return {
+                'service_history': service_history,
+                'total_services': total_services,
+                'total_revenue': total_revenue,
+                'most_popular_service': most_popular_service
+            }
+
+        finally:
+            cursor.close()
+            conn.close()
+
+    @staticmethod
+    def generate_monthly_report(year_month_str):
+        # year_month_str format: 'YYYY-MM' (e.g., '2025-06')
+        conn = get_connection()
+        cursor = conn.cursor(dictionary=True)
+        try:
+            query_history = """
+                SELECT sh.*, s.title as service_title, 
+                    a_cleaner.first_name as cleaner_first_name,
+                    a_cleaner.last_name as cleaner_last_name,
+                    a_homeowner.first_name as homeowner_first_name,
+                    a_homeowner.last_name as homeowner_last_name
+                FROM service_history sh
+                JOIN services s ON sh.service_id = s.id
+                JOIN accounts a_cleaner ON sh.cleaner_id = a_cleaner.id
+                JOIN accounts a_homeowner ON sh.homeowner_id = a_homeowner.id
+                WHERE DATE_FORMAT(sh.booking_date, '%Y-%m') = %s
+                ORDER BY sh.booking_date DESC
+            """
+            cursor.execute(query_history, (year_month_str,))
+            service_history = cursor.fetchall()
+
+            query_total_services = """
+                SELECT COUNT(*) AS total_services
+                FROM service_history
+                WHERE DATE_FORMAT(booking_date, '%Y-%m') = %s
+            """
+            cursor.execute(query_total_services, (year_month_str,))
+            total_services = cursor.fetchone()['total_services']
+
+            query_total_revenue = """
+                SELECT SUM(s.price) AS total_revenue
+                FROM service_history sh
+                JOIN services s ON sh.service_id = s.id
+                WHERE DATE_FORMAT(sh.booking_date, '%Y-%m') = %s
+            """
+            cursor.execute(query_total_revenue, (year_month_str,))
+            revenue = cursor.fetchone()['total_revenue']
+            total_revenue = round(revenue if revenue else 0, 2)
+
+            query_popular_service = """
+                SELECT s.title, COUNT(*) AS count
+                FROM service_history sh
+                JOIN services s ON sh.service_id = s.id
+                WHERE DATE_FORMAT(sh.booking_date, '%Y-%m') = %s
+                GROUP BY s.id
+                ORDER BY count DESC
+                LIMIT 1
+            """
+            cursor.execute(query_popular_service, (year_month_str,))
+            popular = cursor.fetchone()
+            most_popular_service = popular['title'] if popular else "N/A"
+
+            return {
+                'service_history': service_history,
+                'total_services': total_services,
+                'total_revenue': total_revenue,
+                'most_popular_service': most_popular_service
+            }
+        finally:
+            cursor.close()
+            conn.close()
+
+
