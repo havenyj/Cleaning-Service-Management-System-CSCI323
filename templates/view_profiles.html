@@ -9,7 +9,7 @@
     <div class="navbar">
         <h1>User Profiles Management</h1>
         <div>
-            <a href="{{ url_for('suspend_profile.view_suspended') }}">Suspended Profiles</a>
+            <a href="{{ url_for('view_suspended_profiles.view_suspended_profiles') }}">Suspended Profiles</a>
             <a href="{{ url_for('user_admin_dashboard.dashboard') }}">Back to Dashboard</a>
         </div>
     </div>
@@ -30,7 +30,11 @@
     </div>
 
     <form class="search-bar" method="GET" action="{{ url_for('search_profile.search_profiles') }}">
-        <input type="text" name="query" placeholder="Enter profile ID/role" value="{{ query or '' }}">
+<<<<<<< HEAD
+        <input type="text" name="query" placeholder="Enter profile" value="{{ query or '' }}">
+=======
+        <input type="text" name="query" placeholder="Enter profile role" value="{{ query or '' }}">
+>>>>>>> 6e7fd8be74fb130786b266091a6734f8ac12c85d
         <button type="submit">Search</button>
     </form>
 
@@ -62,7 +66,7 @@
                             
                             <!-- Only show suspend/unsuspend if account is active -->
                             {% if profile.account_status != 'suspended' %}
-                                <form method="POST" action="{{ url_for('suspend_profile.toggle_status', profile_id=profile.id) }}">
+                                <form method="POST" action="{{ url_for('suspend_profile_bp.toggle_status', profile_id=profile.id) }}">
                                     <button type="submit" class="{% if profile.status == 'active' %}suspend-btn{% else %}unsuspend-btn{% endif %}">
                                         {% if profile.status == 'active' %}Suspend{% else %}Unsuspend{% endif %}
                                     </button>

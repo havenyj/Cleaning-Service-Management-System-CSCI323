@@ -16,7 +16,6 @@ def search_history():
         'start_date': request.form.get('start_date', ''),
         'end_date': request.form.get('end_date', '')
     }
-
     try:
         # Search for service history based on filters
         history = CleanerSearchHistoryController.search_history(cleaner_id, filters)

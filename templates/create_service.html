@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -24,13 +25,29 @@
         {% endif %}
         {% endwith %}
     
-        <form method="POST" action="{{ url_for('create_service.add_service') }}">
-            <label>Title: <input type="text" name="title" required></label><br>
-            <label>Price: <input type="text" name="price" required></label><br>
-            <button class="add-service-btn" type="submit">Add Service</button>
+        <form method="POST">
+            <div class="form-group">
+                <label for="title">Service Name:</label>
+                <input type="text" id="title" name="title" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="category">Category:</label>
+                <select id="category" name="category" required>
+                    <option value="">Select Category</option>
+                    {% for category in categories %}
+                    <option value="{{ category.id }}">{{ category.name }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="price">Price:</label>
+                <input type="number" id="price" name="price" step="0.01" min="0" required>
+            </div>
+            
+            <button type="submit" class="create-service-btn">Create Service</button>
         </form>
     </div>
-    
-    
 </body>
 </html>

@@ -33,24 +33,6 @@ class Homeowner:
         cursor.close()
         conn.close()
         return cleaners
- 
-    # @staticmethod
-    # def get_shortlisted_cleaners(homeowner_id):
-    #     conn = get_connection()
-    #     cursor = conn.cursor(dictionary=True)
-    #     try:
-    #         query = """
-    #             SELECT a.first_name, a.last_name, a.email
-    #             FROM shortlisted_cleaners sh
-    #             JOIN accounts a ON sh.cleaner_id = a.id
-    #             WHERE sh.homeowner_id = %s
-    #         """
-    #         cursor.execute(query, (homeowner_id,))
-    #         cleaners = cursor.fetchall()
-    #         return cleaners
-    #     finally:
-    #         cursor.close()
-    #         conn.close()
 
     @staticmethod
     def get_shortlisted_cleaners(homeowner_id):
@@ -70,8 +52,6 @@ class Homeowner:
         finally:
             cursor.close()
             conn.close()
-
-
 
     @staticmethod
     def save_cleaner_to_shortlist(homeowner_id, cleaner_id):
@@ -139,25 +119,6 @@ class Homeowner:
         except Exception as e:
             print(f"[Entity Error] Shortlist attempt failed: {e}")
             return False, "An internal error occurred. Please try again later."
-
-    # @staticmethod
-    # def get_shortlisted_services(homeowner_id):
-    #     conn = get_connection()
-    #     cursor = conn.cursor(dictionary=True)
-    #     try:
-    #         query = """
-    #             SELECT s.id, s.title, s.price, a.first_name, a.last_name, a.email
-    #             FROM shortlisted_services sh
-    #             JOIN services s ON sh.service_id = s.id
-    #             JOIN accounts a ON s.cleaner_id = a.id
-    #             WHERE sh.homeowner_id = %s
-    #         """
-    #         cursor.execute(query, (homeowner_id,))
-    #         services = cursor.fetchall()
-    #         return services
-    #     finally:
-    #         cursor.close()
-    #         conn.close()
 
     @staticmethod
     def get_shortlisted_services(homeowner_id):

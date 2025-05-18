@@ -69,55 +69,6 @@ class CategoryMapping:
         return services
     
     
-    # @staticmethod
-    # def get_all_catserv_mapping():
-    #     logging.info("get_all_catserv_mapping called")
-    #     try:
-    #         conn = get_connection()
-    #         cursor = conn.cursor(dictionary=True)
-    #         query = """
-    #         SELECT 
-    #                 map.category_id,
-    #                 cat.name AS category_name,
-    #                 map.service_id,
-    #                 srv.title AS service_name,
-    #                 cat.status 
-    #             FROM 
-    #                 cleaning_service.categories cat
-    #             JOIN 
-    #                 cleaning_service.catogory_service_mapping map 
-    #                 ON  map.category_id = cat.id 
-    #             JOIN 
-    #                 cleaning_service.services srv 
-    #                 ON map.service_id = srv.id
-    #             where cat.status='active'
-                
-    #         """
-    #         # # where cat.status='active'
-    #         # if status:
-    #         #     query += " where cat.status= %s "
-    #         #     cursor.execute(query, (status ))
-    #         # else:
-    #         cursor.execute(query)
-
-
-    #         #cursor.execute(query)
-    #         return [
-    #                 Category(
-    #                     id=row['category_id'],
-    #                     name=row['category_name'],
-    #                     description='',
-    #                     status=row.get('status', 'active')
-    #                 )
-    #                 for row in cursor.fetchall()
-    #             ]
-    #     except Exception as e:
-    #         print(f"Error getting categories: {e}")
-    #         return []
-    #     finally:
-    #         cursor.close()
-    #         conn.close()    
-       
          
  
      

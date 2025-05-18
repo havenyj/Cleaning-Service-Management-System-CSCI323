@@ -14,7 +14,7 @@ class UserAccount:
         self.password = password
 
 
-    def save_to_db(self):
+    def save_to_db(self)->bool:
         conn = get_connection()
         cursor = conn.cursor()
         query = """
@@ -26,29 +26,36 @@ class UserAccount:
         try:
             cursor.execute(query, values)
             conn.commit()
+            return True
+        except Exception as e:
+            return False
         finally:
             cursor.close()
             conn.close()
 
-        
     @classmethod
     def authenticate(cls, username, password):
         conn = get_connection()
         cursor = conn.cursor(dictionary=True)
 
-        query = "SELECT * FROM accounts WHERE username = %s"
+        # Join accounts with profiles and check both username and profile status
+        query = """
+        SELECT accounts.*, profiles.role, profiles.status AS profile_status
+        FROM accounts
+        JOIN profiles ON accounts.id = profiles.account_id
+        WHERE accounts.username = %s
+        """
         cursor.execute(query, (username,))
         user = cursor.fetchone()
-
-        cursor.fetchall() 
 
         cursor.close()
         conn.close()
 
-        if user and user['password'] == password:
+        if user and user['password'] == password and user['profile_status'] == 'active':
             return user
         else:
             return None
+
 
     def update_fields(self, user_id, updated_fields: dict):
         conn = get_connection()
@@ -105,16 +112,6 @@ class UserAccount:
         session.clear()
         return True
     
-    # @staticmethod
-    # def get_account_by_id(account_id):
-    #     conn = get_connection()
-    #     cursor = conn.cursor(dictionary=True)  # So we can access fields by name
-    #     cursor.execute("SELECT first_name, last_name, email FROM accounts WHERE id = %s", (account_id,))
-    #     row = cursor.fetchone()
-    #     cursor.close()
-    #     conn.close()
-    #     return row 
-
     @classmethod
     def get_account_by_id(cls, account_id):
         conn = get_connection()
@@ -136,22 +133,6 @@ class UserAccount:
         conn.close()
         return accounts
     
-    
-    # @staticmethod
-    # def get_all_accounts():
-    #     conn = get_connection()
-    #     cursor = conn.cursor(dictionary=True)
-    #     try:
-    #         cursor.execute("""
-    #             SELECT a.*, p.role, a.status 
-    #             FROM accounts a
-    #             LEFT JOIN profiles p ON a.id = p.account_id
-    #         """)
-    #         return cursor.fetchall()
-    #     finally:
-    #         cursor.close()
-    #         conn.close()
-
     @staticmethod
     def get_all_accounts(status=None):
         conn = get_connection()
@@ -171,141 +152,6 @@ class UserAccount:
         finally:
             cursor.close()
             conn.close()
-
-    # @staticmethod
-    # def toggle_status(account_id):
-    #     conn = get_connection()
-    #     cursor = conn.cursor()
-    #     try:
-    #         cursor.execute("SELECT status FROM accounts WHERE id = %s", (account_id,))
-    #         current_status = cursor.fetchone()[0]
-    #         new_status = 'suspended' if current_status == 'active' else 'active'
-    #         cursor.execute("UPDATE accounts SET status = %s WHERE id = %s", (new_status, account_id))
-    #         conn.commit()
-    #         return True
-    #     except Exception as e:
-    #         print(f"Error toggling status: {e}")
-    #         return False
-    #     finally:
-    #         cursor.close()
-    #         conn.close()
-
-    # @staticmethod
-    # def toggle_status(account_id):
-    #     conn = get_connection()
-    #     cursor = conn.cursor(dictionary=True)
-    #     try:
-    #         # Get current status
-    #         cursor.execute("SELECT status FROM accounts WHERE id = %s", (account_id,))
-    #         current_status = cursor.fetchone()['status']
-    #         new_status = 'suspended' if current_status == 'active' else 'active'
-
-    #         # Update account status
-    #         cursor.execute("UPDATE accounts SET status = %s WHERE id = %s", 
-    #                      (new_status, account_id))
-            
-    #         # If suspending, cascade to profiles and services
-    #         if new_status == 'suspended':
-    #             # Get all profiles for this account
-    #             cursor.execute("SELECT * FROM profiles WHERE account_id = %s", (account_id,))
-    #             profiles = cursor.fetchall()
-                
-    #             for profile in profiles:
-    #                 # Suspend profile
-    #                 cursor.execute("UPDATE profiles SET status = 'suspended' WHERE id = %s", 
-    #                              (profile['id'],))
-                    
-    #                 # If cleaner profile, suspend services
-    #                 if profile['role'] == 'cleaner':
-    #                     cursor.execute("""
-    #                         UPDATE services 
-    #                         SET status = 'suspended' 
-    #                         WHERE cleaner_id = %s
-    #                     """, (account_id,))
-            
-    #         conn.commit()
-    #         return True
-    #     except Exception as e:
-    #         conn.rollback()
-    #         logger.error(f"Error toggling account status: {str(e)}")
-    #         return False
-    #     finally:
-    #         cursor.close()
-    #         conn.close()
-
-    # @staticmethod
-    # def toggle_status(account_id):
-    #     conn = get_connection()
-    #     cursor = conn.cursor(dictionary=True)
-    #     try:
-    #         # Get current account status
-    #         cursor.execute("SELECT status FROM accounts WHERE id = %s", (account_id,))
-    #         current_status = cursor.fetchone()['status']
-    #         new_status = 'suspended' if current_status == 'active' else 'active'
-
-    #         # Update account status
-    #         cursor.execute("UPDATE accounts SET status = %s WHERE id = %s", 
-    #                     (new_status, account_id))
-            
-    #         if new_status == 'suspended':
-    #             # Delete all profiles associated with the account
-    #             cursor.execute("DELETE FROM profiles WHERE account_id = %s", (account_id,))
-                
-    #             # Suspend all services created by this account (cleaner services)
-    #             cursor.execute("""
-    #                 UPDATE services 
-    #                 SET status = 'suspended' 
-    #                 WHERE cleaner_id = %s
-    #             """, (account_id,))
-            
-    #         conn.commit()
-    #         return True
-    #     except Exception as e:
-    #         conn.rollback()
-    #         logger.error(f"Error toggling account status: {str(e)}")
-    #         return False
-    #     finally:
-    #         cursor.close()
-    #         conn.close()
-
-    # @staticmethod
-    # def toggle_status(account_id):
-    #     conn = get_connection()
-    #     cursor = conn.cursor(dictionary=True)
-    #     try:
-    #         # Get current account status
-    #         cursor.execute("SELECT status FROM accounts WHERE id = %s", (account_id,))
-    #         current_status = cursor.fetchone()['status']
-    #         new_status = 'suspended' if current_status == 'active' else 'active'
-
-    #         # Update account status
-    #         cursor.execute("UPDATE accounts SET status = %s WHERE id = %s", 
-    #                     (new_status, account_id))
-            
-    #         # Update all associated profiles' status
-    #         cursor.execute("""
-    #             UPDATE profiles 
-    #             SET status = %s 
-    #             WHERE account_id = %s
-    #         """, (new_status, account_id))
-            
-    #         # Update services status
-    #         service_status = 'suspended' if new_status == 'suspended' else 'active'
-    #         cursor.execute("""
-    #             UPDATE services 
-    #             SET status = %s 
-    #             WHERE cleaner_id = %s
-    #         """, (service_status, account_id))
-            
-    #         conn.commit()
-    #         return True
-    #     except Exception as e:
-    #         conn.rollback()
-    #         logger.error(f"Error toggling account status: {str(e)}")
-    #         return False
-    #     finally:
-    #         cursor.close()
-    #         conn.close()
 
     @staticmethod
     def toggle_status(account_id):

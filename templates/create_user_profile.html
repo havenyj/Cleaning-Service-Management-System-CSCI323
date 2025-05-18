@@ -16,8 +16,6 @@
         </div>
     </div>
 
-    <div class="form-container">
-        <h2>Create New User Profile</h2>
         
         <div class="flash-container">
             {% with messages = get_flashed_messages(with_categories=true) %}
@@ -29,7 +27,7 @@
             {% endwith %}
         </div>
 
-        <form method="POST">
+        <form class="ua" method="POST">
             <div class="form-group">
                 <label for="account_id">Account ID:</label>
                 <input type="number" id="account_id" name="account_id" required>

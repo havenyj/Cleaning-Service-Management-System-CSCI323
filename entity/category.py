@@ -106,7 +106,6 @@ class Category:
             cursor.close()
             conn.close()
 
-    # Methods moved from PlatformManager
     @staticmethod
     def create(name, description=None):
         logging.info("Creating new category")
@@ -114,17 +113,17 @@ class Category:
         return new_category.save_to_db()
 
     @staticmethod
-    def update_name(category_id, new_name):
-        logging.info(f"Updating category {category_id} name to {new_name}")
+    def update(category_id, new_name, new_description):
+        logging.info(f"Updating category {category_id} name and description")
         conn = get_connection()
         cursor = conn.cursor()
         try:
-            query = "UPDATE categories SET name = %s WHERE id = %s"
-            cursor.execute(query, (new_name, category_id))
+            query = "UPDATE categories SET name = %s, description = %s WHERE id = %s"
+            cursor.execute(query, (new_name, new_description, category_id))
             conn.commit()
             return cursor.rowcount > 0
         except Exception as e:
-            print(f"Error updating category name: {e}")
+            print(f"Error updating category: {e}")
             return False
         finally:
             cursor.close()
@@ -152,13 +151,25 @@ class Category:
             conn.close()
 
     @staticmethod
-    def search(query):
-        logging.info(f"Searching categories with query: {query}")
+    def search(query):  
+        logging.info(f"Category.search() called with query: {query}")
+        
+        # Try ID search first
+        try:
+            category_id = int(query)
+            category = Category.get_by_id(category_id)  # ✅ Reusing your existing method
+            return [category] if category else []
+        except ValueError:
+            pass  # Not a number, continue with name/description search
+
+        # Name/description search
         conn = get_connection()
         cursor = conn.cursor(dictionary=True)
         try:
             query_string = "SELECT * FROM categories WHERE name LIKE %s OR description LIKE %s"
-            cursor.execute(query_string, (f"%{query}%", f"%{query}%"))
+            like_query = f"%{query}%"
+            cursor.execute(query_string, (like_query, like_query))
+            results = cursor.fetchall()
             return [
                 Category(
                     id=row['id'],
@@ -166,10 +177,10 @@ class Category:
                     description=row['description'],
                     status=row.get('status', 'active')
                 )
-                for row in cursor.fetchall()
+                for row in results
             ]
         except Exception as e:
-            print(f"Error searching categories: {e}")
+            logging.error(f"Error during category search: {e}")
             return []
         finally:
             cursor.close()

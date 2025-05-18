@@ -1,11 +1,15 @@
-# controller/user_admin/update_account_controller.py
+
 from entity.user_account import UserAccount
 import logging
 
 logger = logging.getLogger(__name__)
 
 class UpdateAccountController:
-    def update_account(self, account_id, data):
+    def handle_update(self, account_id, data=None):
+        if data is None:
+            # GET request: return current account info
+            return UserAccount.get_account_by_id(account_id)
+
         try:
             return UserAccount.update_account(
                 account_id,

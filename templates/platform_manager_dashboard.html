@@ -1,4 +1,4 @@
- 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,7 +12,7 @@
         <h1>Platform Manager Dashboard</h1>
         <div>  
             <a href="{{ url_for('create_category.add_category') }}">Create Category</a>
-            <a href="{{ url_for('suspend_category.view_suspended') }}">Suspended Categories</a>
+            <a href="{{ url_for('support_view_suspended_category.view_suspended') }}">Suspended Categories</a>
             <a href="{{ url_for('user_login.login') }}">Logout</a> 
         </div>
     </div>
@@ -25,10 +25,13 @@
             {% endif %}
         {% endwith %}
     </div>
-    
-    <div class="welcome-title">
-        <h1>Welcome, {{ session["fname"] }}!</h1>
-        <h2>Service Categories</h2>
+
+    <div class="report-header">
+        <div class="welcome-title">
+            <h1>Welcome, {{ session["fname"] }}!</h1>
+            <h2>Service Categories</h2>
+        </div>
+        <a href="{{ url_for('report_bp.generate_report') }}" class="generate-report-btn">Generate Report</a>
     </div>
 
     <!-- Search bar -->
@@ -45,19 +48,8 @@
                 <div class="category-card">
                     <div class="service-info">
                         <strong>{{ category.name }}</strong>
-                        <span>Services: {{ Category.count_services(category.id) }}</span>
                     </div>
-                    <!-- <div class="button-group">
-                        <a href="{{ url_for('view_category.view_category_services', category_id=category.id) }}">
-                            <button class="view-btn">View</button>
-                        </a>
-                        <a href="{{ url_for('update_category.update_category', category_id=category.id) }}">
-                            <button class="update-btn">Update</button>
-                        </a>
-                        <form method="POST" action="{{ url_for('suspend_category.toggle_status', category_id=category.id) }}">
-                            <button type="submit" class="suspend-btn">Suspend</button>
-                        </form>
-                    </div> -->
+
                     <div class="button-group">
                         <a href="{{ url_for('view_category.view_category_services', category_id=category.id) }}">
                             <button class="view-btn">View</button>

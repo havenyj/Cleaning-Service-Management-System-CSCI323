@@ -1,0 +1,295 @@
+<!-- templates/generate_report.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Generate Report</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const reportTypeSelect = document.getElementById("report_type");
+        const dateSelector = document.getElementById("date-selector");
+        const monthSelector = document.getElementById("month-selector");
+        const form = document.querySelector('form.report-form');  
+        const selectedMonth = document.getElementById("selected_month");
+        const weekSelector = document.getElementById("week-selector");
+        const weekSelect = document.getElementById("selected_week");
+
+
+        monthSelector.addEventListener("change", function () {
+            if (reportTypeSelect.value === "weekly") {
+                weekSelector.style.display = "block";
+            } else {
+                weekSelector.style.display = "none";
+            }
+        });
+
+        // Trigger on load (optional, e.g. on form edit)
+        if (reportTypeSelect.value === "weekly") {
+            weekSelector.style.display = "block";
+        } else {
+            weekSelector.style.display = "none";
+        }
+        
+
+
+
+        function toggleSelectors() {
+            const selectedType = reportTypeSelect.value;
+            //alert(selectedType)
+            //alert("BEFORE : "+document.getElementById("report_type").value)
+            if (reportTypeSelect.value === "monthly") {
+                document.getElementById("selected_date").value = "2025-01-01";
+                //alert(1)
+                monthSelector.style.display = "block";
+               // alert(2)
+                weekSelector.style.display = "none";
+                //alert(3)
+                dateSelector.style.display = "none";
+                //alert(4)
+                form.action = "{{ url_for('monthly_report_bp.generate_monthly_report') }}";
+                document.getElementById("report_type").value = "monthly";
+                //alert(document.getElementById("report_type").value)
+
+
+            } else  if (reportTypeSelect.value === "daily")  {
+                monthSelector.style.display = "none";
+                dateSelector.style.display = "block";
+                weekSelector.style.display = "none";
+                form.action = "{{ url_for('report_bp.generate_report') }}";
+                document.getElementById("report_type").value = "daily";
+                //alert("DAILY : "+document.getElementById("report_type").value)
+            } else if (reportTypeSelect.value === "weekly") {
+                //alert(0)
+                document.getElementById("selected_date").value = "2025-01-01";
+                //alert(1)
+                monthSelector.style.display = "block";
+                 //alert(2)
+                weekSelector.style.display = "block";
+                 //alert(3)
+                dateSelector.style.display = "none";
+                 //alert(4)
+                form.action = "{{ url_for('weekly_report_bp.generate_weekly_report') }}";
+                document.getElementById("report_type").value = "weekly";
+ 
+
+ 
+
+                //alert(document.getElementById("report_type").value)
+            }
+        }
+
+         // Set initial state based on Flask-passed value
+        const selectedReportType = reportTypeSelect.dataset.selected;
+        if (selectedReportType) {
+            reportTypeSelect.value = selectedReportType;
+        }
+
+        reportTypeSelect.addEventListener("change", toggleSelectors);
+
+        toggleSelectors(); // run on page load to set correct visibility
+        
+
+      function getWeeksInMonth(year, month) {
+        const weeks = [];
+        const firstDay = new Date(year, month, 1);
+        const lastDay = new Date(year, month + 1, 0);
+        let current = new Date(firstDay);
+
+        // Align current to the Monday of the first week (ISO-style weeks)
+        const day = current.getDay();
+        const diff = current.getDate() - day + (day === 0 ? -6 : 1); // Monday-starting
+        current.setDate(diff);
+
+        while (current <= lastDay) {
+            const start = new Date(current);
+            const end = new Date(start);
+            end.setDate(start.getDate() + 6);
+
+            // Push weeks only if at least one day is in the selected month
+            if (start <= lastDay && end >= firstDay) {
+                weeks.push({
+                    label: `Week of ${start.toISOString().slice(0, 10)} to ${end.toISOString().slice(0, 10)}`,
+                    start: start.toISOString().slice(0, 10),
+                    end: end.toISOString().slice(0, 10)
+                });
+            }
+
+            current.setDate(current.getDate() + 7); // Move to next week
+        }
+
+        return weeks;
+    }
+
+    if (selectedMonth) {
+        selectedMonth.addEventListener("change", function () {
+            const selectedMonthValue = this.value;
+            if (!selectedMonthValue) return;
+
+            const [year, month] = selectedMonthValue.split("-").map(Number);
+            const weeks = getWeeksInMonth(year, month - 1);
+
+            weekSelect.innerHTML = '<option value="">-- Select a week --</option>';
+
+            weeks.forEach(week => {
+                const option = document.createElement("option");
+                option.value = week.start;
+                option.textContent = week.label;
+                option.setAttribute("data-start", week.start);
+                option.setAttribute("data-end", week.end);
+                weekSelect.appendChild(option);
+            });
+
+            weekSelector.style.display = "block";
+        });
+    }
+
+    // Capture selected week start and end dates
+    if (weekSelect) {
+        weekSelect.addEventListener("change", function () {
+            const selectedOption = this.options[this.selectedIndex];
+            const weekStartDate = selectedOption.getAttribute("data-start");
+            const weekEndDate = selectedOption.getAttribute("data-end");
+
+            // Store these in hidden fields or send to backend as needed
+            console.log("Week Start:", weekStartDate);
+            console.log("Week End:", weekEndDate);
+
+            // Optional: Set to hidden input fields for form submission
+            document.getElementById("week_start_date").value = weekStartDate;
+            document.getElementById("week_end_date").value = weekEndDate ;
+            console.log(document.getElementById("week_start_date").value)
+            console.log(document.getElementById("week_end_date").value)
+        });
+    }
+
+
+
+
+    } 
+);
+
+   
+</script>
+<body>
+
+
+    <div class="navbar">
+        <h1>Generate Report</h1>
+        <div>  
+            <a href="{{ url_for('platform_manager_dashboard.dashboard') }}">Back to Dashboard</a>
+        </div>
+    </div>
+
+    <div class="flash-container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash-message {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+    </div>
+    <div class="view-data-text">
+        View data by:
+    </div>
+
+    <div class="report-container">
+    <form method="POST" class="report-form"  id="report-form">
+
+        <input type="hidden" name="week_start_date" id="week_start_date">
+        <input type="hidden" name="week_end_date" id="week_end_date">
+
+        <div class="form-group">
+            <label for="report_type">Report Type:</label>
+            <select name="report_type" id="report_type"  required data-selected="{{ report_type }}">
+                <option value="daily" {% if report_type == 'daily' or not report_type %}selected{% endif %}>Daily</option>
+                <option value="monthly" {% if report_type == 'monthly' %}selected{% endif %}>Monthly</option>
+                <option value="weekly" {% if report_type == 'weekly' %}selected{% endif %}>Weekly</option>
+
+            </select>
+        </div>
+
+        <div class="form-group" id="date-selector">
+            <label for="selected_date">Select Date:</label>
+            <input type="date" name="selected_date" id="selected_date" value="{{ selected_date }}" required>
+        </div>
+
+        <div class="form-group" id="month-selector" style="display: none;">
+            <label for="selected_month">Select Month:</label>
+            <select name="selected_month" id="selected_month">
+                <option value="2025-01-01">January</option>
+                <option value="2025-02-01">February</option>
+                <option value="2025-03-01">March</option>
+                <option value="2025-04-01">April</option>
+                <option value="2025-05-01">May</option>
+                <option value="2025-06-01">June</option>
+                <option value="2025-07-01">July</option>
+                <option value="2025-08-01">August</option>
+                <option value="2025-09-01">September</option>
+                <option value="2025-10-01">October</option>
+                <option value="2025-11-01">November</option>
+                <option value="2025-12-01">December</option>
+            </select>
+        </div>
+
+        <!-- Week Selector (based on selected_month) -->
+        <div class="form-group" id="week-selector" style="display: none;">
+            <label for="selected_week">Select Week:</label>
+            <select name="selected_week" id="selected_week">
+                <option value="">-- Select a week --</option>
+            </select>
+        </div>
+
+        <button type="submit" class="generate-btn">Generate Report</button>
+    </form>
+
+
+
+        {% if report_data and report_data.service_history %}
+        <div class="report-summary">
+            <p><strong>Total Bookings:</strong> {{ report_data.total_services }}</p>
+            <p><strong>Total Revenue:</strong> ${{ report_data.total_revenue }}</p>
+            <p><strong>Most Popular Service:</strong> {{ report_data.most_popular_service }}</p>
+        </div>
+
+        <div class="report-results">
+            <h3>Report for {{ selected_date }}</h3>
+            <table class="report-table">
+                <thead>
+                    <tr>
+                        <th>Service</th>
+                        <th>Cleaner</th>
+                        <th>Homeowner</th>
+                        <th>Booking Time</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for record in report_data.service_history %}
+                    <tr>
+                        <td>{{ record.service_title }}</td>
+                        <td>{{ record.cleaner_first_name }} {{ record.cleaner_last_name }}</td>
+                        <td>{{ record.homeowner_first_name }} {{ record.homeowner_last_name }}</td>
+                        <td>{{ record.booking_date.strftime('%Y-%m-%d %H:%M') }}</td>
+                        <td class="status-{{ record.status|lower }}">
+                            {{ record.status }}
+                        </td>
+                    </tr>
+                    {% else %}
+                    <tr>
+                        <td colspan="5">No records found for this date</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% elif selected_date %}
+        <p>No records found for the selected date.</p>
+        {% endif %}
+    </div>
+</body>
+</html>

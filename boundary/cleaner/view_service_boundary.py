@@ -2,6 +2,7 @@
 
 from flask import Blueprint, render_template, session, redirect, url_for, flash
 from controller.cleaner.view_service_controller import ViewCleanerServicesController
+from support_functions.support_functions import get_services_by_cleaner
 import logging
 
 logger = logging.getLogger(__name__)
@@ -16,7 +17,7 @@ def dashboard():
         return redirect(url_for('user_login.login'))
 
     controller = ViewCleanerServicesController()
-    services = controller.get_services_by_cleaner(session['user_id'])
+    services = get_services_by_cleaner(session['user_id'])
 
     return render_template('cleaner_dashboard.html', services=services)
 

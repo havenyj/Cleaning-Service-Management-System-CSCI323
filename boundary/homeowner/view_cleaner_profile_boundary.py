@@ -1,33 +1,20 @@
-# from flask import Blueprint, render_template, request # type: ignore
-# from controller.homeowner.view_cleaner_profile_controller import ViewCleanerProfileController
 
-# view_cleaner_profile = Blueprint('homeowner_view_cleaner', __name__)
 
-# # Route to view the cleaner profile based on cleaner_id
-# @view_cleaner_profile.route('/profile/<int:cleaner_id>')
-# def view_cleaner_profile_func(cleaner_id):
-#     # Logic for viewing cleaner profile
-#     return f"Viewing profile of cleaner with ID: {cleaner_id}"
-
-from flask import Blueprint, render_template, request, session, redirect, url_for
-from controller.homeowner.view_cleaner_profile_controller import ViewCleanerProfileController
+from flask import Blueprint, render_template, session, redirect, url_for, flash # type: ignore
+from controller.homeowner.view_cleaner_profiles_controller import ViewCleanerProfilesController
 import logging
 
 logger = logging.getLogger(__name__)
 
-view_cleaner_profile = Blueprint('homeowner_view_cleaner', __name__)
+homeowner_dashboard_bp = Blueprint('homeowner_dashboard', __name__, template_folder='templates')
 
-@view_cleaner_profile.route('/profile/<int:cleaner_id>')
-def view_cleaner_profile_func(cleaner_id):
-    logging.info("view_cleaner_profile_func called")
+@homeowner_dashboard_bp.route('/homeowner/dashboard')
+def dashboard():
+    logging.info("dashboard called")
     if 'user_id' not in session or session.get('role') != 'homeowner':
+        flash("You need to log in first", "error")
         return redirect(url_for('user_login.login'))
-
-    controller = ViewCleanerProfileController()
-    cleaner, services = controller.view_cleaner_profile(cleaner_id)
-
-
-    if not cleaner:
-        return "Cleaner not found", 404
-
-    return render_template('cleaner_profile.html', cleaner=cleaner, services=services)
+    
+    controller = ViewCleanerProfilesController()
+    cleaners = controller.get_all_cleaners()
+    return render_template('homeowner_dashboard.html', cleaners=cleaners)

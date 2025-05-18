@@ -1,27 +1,35 @@
 
 
+
+<!-- templates/service_details.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>User admin</title>
+    <title>Service Details</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
 </head>
 <body>
-    <!-- Navbar -->
     <div class="navbar">
         <h1>Service Details</h1>
         <div>
-        <a href="{{ url_for('homeowner_dashboard.dashboard') }}">Back to Dashboard</a>
-        <a href="{{ url_for('homeowner_view_cleaner.view_cleaner_profile_func', cleaner_id=service.cleaner_id) }}">Back to Cleaner Profile</a>
+            <a href="{{ url_for('cleaner_dashboard.dashboard') }}">Back to Dashboard</a>
+            <!-- <a href="{{ url_for('user_logout.logout') }}">Logout</a>  Fixed logout endpoint -->
         </div>
     </div>
-
-    <div class="service-details">
-        <h1>{{ service.title }}</h1>
-        <p>Price: ${{ "%.2f"|format(service.price) }}</p>
-        <p>Cleaner ID: {{ service.cleaner_id }}</p>
+    <div class="service-details-container">
+        <div class="service-info-card">
+            <div class="service-header">
+                <h2>{{ service.title }}</h2>
+                <span class="service-id">Service ID: {{ service.id }}</span>
+            </div>
+            <div class="service-category">
+                <strong>Category:</strong> {{ service.category }}
+            </div>
+            <div class="service-price">
+                <strong>Price:</strong> ${{ "%.2f"|format(service.price) }}
+            </div>
+        </div>
     </div>
-    
 </body>
 </html>

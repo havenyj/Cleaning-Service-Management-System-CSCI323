@@ -4,28 +4,6 @@ import os
 
 os.makedirs("logs", exist_ok=True)  
 
-# def create_accounts_table():
-#     conn = get_connection()
-#     cursor = conn.cursor()
-#     try:
-#         create_table_query = """
-#         CREATE TABLE IF NOT EXISTS accounts (
-#             id INT AUTO_INCREMENT PRIMARY KEY,
-#             email VARCHAR(255),
-#             first_name VARCHAR(255),
-#             last_name VARCHAR(255),
-#             username VARCHAR(255) NOT NULL,
-#             password VARCHAR(255) NOT NULL
-#         )
-#         """
-#         cursor.execute(create_table_query)
-#         conn.commit()
-#         print("Table 'accounts' created or already exists.")
-#     except mysql.connector.Error as err:
-#         print(f"Error creating accounts table: {err}")
-#     finally:
-#         cursor.close()
-#         conn.close()
 
 def create_accounts_table():
     conn = get_connection()
@@ -81,7 +59,7 @@ def create_services_table():
     conn = get_connection()
     cursor = conn.cursor()
     try:
-        # First create table if not exists
+        # Create services table
         create_table_query = """
             CREATE TABLE IF NOT EXISTS services (
                 id INT AUTO_INCREMENT PRIMARY KEY,
@@ -90,15 +68,17 @@ def create_services_table():
                 cleaner_id INT,
                 view_count INT DEFAULT 0,
                 shortlist_count INT DEFAULT 0,
+                status VARCHAR(20) DEFAULT 'active',
                 FOREIGN KEY (cleaner_id) REFERENCES accounts(id)
             )
         """
         cursor.execute(create_table_query)
         
-        # Check if status column exists
-        cursor.execute("SHOW COLUMNS FROM services LIKE 'status'")
-        if not cursor.fetchone():
-            cursor.execute("ALTER TABLE services ADD COLUMN status VARCHAR(20) DEFAULT 'active'")
+        # Check and remove legacy category_id column if exists
+        cursor.execute("SHOW COLUMNS FROM services LIKE 'category_id'")
+        if cursor.fetchone():
+            cursor.execute("ALTER TABLE services DROP COLUMN category_id")
+            print("Dropped legacy category_id column from services table")
         
         conn.commit()
         print("Table 'services' created/updated successfully.")
