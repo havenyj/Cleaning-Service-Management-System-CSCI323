@@ -3,6 +3,7 @@ from entity.category import Category
 from entity.service import Service
 import mysql.connector
 import logging
+from datetime import datetime
 
 logger = logging.getLogger(__name__)
 
@@ -153,60 +154,86 @@ class PlatformManager:
         # year_month_str format: 'YYYY-MM' (e.g., '2025-06')
         conn = get_connection()
         cursor = conn.cursor(dictionary=True)
+        print(f"generate_monthly_report from platform manager: {year_month_str} ")
+        date_obj = datetime.strptime(year_month_str, '%Y-%m-%d')
+        month_str = date_obj.strftime('%m')  # This will be '12' (as a string)
+        month_int = int(month_str)  # convert to int to match MONTH() output
+
+        print(f"generate_monthly_report month_str from platform manager: {month_str} ")
         try:
-            query_history = """
+            #    SELECT sh.*, s.title as service_title, 
+            #         a_cleaner.first_name as cleaner_first_name,
+            #         a_cleaner.last_name as cleaner_last_name,
+            #         a_homeowner.first_name as homeowner_first_name,
+            #         a_homeowner.last_name as homeowner_last_name
+            #     FROM service_history sh
+            #     JOIN services s ON sh.service_id = s.id
+            #     JOIN accounts a_cleaner ON sh.cleaner_id = a_cleaner.id
+            #     JOIN accounts a_homeowner ON sh.homeowner_id = a_homeowner.id
+            #     WHERE DATE_FORMAT(sh.booking_date, '%Y-%m') = %s
+            #     ORDER BY sh.booking_date DESC
+            query_history = """        
                 SELECT sh.*, s.title as service_title, 
                     a_cleaner.first_name as cleaner_first_name,
                     a_cleaner.last_name as cleaner_last_name,
                     a_homeowner.first_name as homeowner_first_name,
                     a_homeowner.last_name as homeowner_last_name
-                FROM service_history sh
-                JOIN services s ON sh.service_id = s.id
-                JOIN accounts a_cleaner ON sh.cleaner_id = a_cleaner.id
-                JOIN accounts a_homeowner ON sh.homeowner_id = a_homeowner.id
-                WHERE DATE_FORMAT(sh.booking_date, '%Y-%m') = %s
-                ORDER BY sh.booking_date DESC
+                FROM cleaning_service.service_history sh
+                    JOIN cleaning_service.services s ON sh.service_id = s.id
+                    JOIN cleaning_service.accounts a_cleaner ON sh.cleaner_id = a_cleaner.id
+                    JOIN cleaning_service.accounts a_homeowner ON sh.homeowner_id = a_homeowner.id
+                WHERE MONTH(sh.booking_date) = '%s'
+                ORDER BY sh.booking_date DESC;
             """
-            cursor.execute(query_history, (year_month_str,))
+            print(f"service_history: 1" )
+            cursor.execute(query_history, (month_int,))
+
+            print(f"service_history: 2" )
             service_history = cursor.fetchall()
+            print(f"service_history: {service_history}" )
 
             query_total_services = """
                 SELECT COUNT(*) AS total_services
                 FROM service_history
-                WHERE DATE_FORMAT(booking_date, '%Y-%m') = %s
+                WHERE DATE_FORMAT(booking_date, '%m') = %s
             """
-            cursor.execute(query_total_services, (year_month_str,))
+            cursor.execute(query_total_services, (month_str,))
             total_services = cursor.fetchone()['total_services']
+            print(f"total_services: {total_services}" )
 
             query_total_revenue = """
                 SELECT SUM(s.price) AS total_revenue
                 FROM service_history sh
                 JOIN services s ON sh.service_id = s.id
-                WHERE DATE_FORMAT(sh.booking_date, '%Y-%m') = %s
+                WHERE DATE_FORMAT(sh.booking_date, '%m') = %s
             """
-            cursor.execute(query_total_revenue, (year_month_str,))
+            cursor.execute(query_total_revenue, (month_str,))
             revenue = cursor.fetchone()['total_revenue']
             total_revenue = round(revenue if revenue else 0, 2)
+            print(f"total_revenue: {total_revenue}" )
 
             query_popular_service = """
                 SELECT s.title, COUNT(*) AS count
                 FROM service_history sh
                 JOIN services s ON sh.service_id = s.id
-                WHERE DATE_FORMAT(sh.booking_date, '%Y-%m') = %s
+                WHERE DATE_FORMAT(sh.booking_date, '%m') = %s
                 GROUP BY s.id
                 ORDER BY count DESC
                 LIMIT 1
             """
-            cursor.execute(query_popular_service, (year_month_str,))
+            cursor.execute(query_popular_service, (month_str,))
             popular = cursor.fetchone()
             most_popular_service = popular['title'] if popular else "N/A"
-
+            print(f"most_popular_service: {most_popular_service}" )
+ 
             return {
                 'service_history': service_history,
                 'total_services': total_services,
                 'total_revenue': total_revenue,
                 'most_popular_service': most_popular_service
             }
+        except Exception as e:
+            print(f"PLATFORM MANAGER SQL An error occurred: {e}")
         finally:
             cursor.close()
             conn.close()

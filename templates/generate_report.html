@@ -6,6 +6,8 @@
     <title>Generate Report</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
 </head>
+
+
 <body>
     <div class="navbar">
         <h1>Generate Daily Report</h1>
@@ -25,24 +27,78 @@
     </div>
 
     <div class="report-container">
-        <form method="POST" class="report-form">
-            <div class="form-group">
-                <label for="report_type">Report Type:</label>
-               <select name="report_type" id="report_type" required>
-    <option value="daily" {% if report_type = 'daily' or not report_type %}selected{% endif %}>Daily</option>
-    <option value="monthly" {% if report_type = 'monthly' %}selected{% endif %}>Monthly</option>
-    </select>
+    <form method="POST" class="report-form"  id="report-form">
+        <div class="form-group">
+            <label for="report_type">Report Type:</label>
+            <select name="report_type" id="report_type"  required data-selected="{{ report_type }}">
+                <option value="daily" {% if report_type == 'daily' or not report_type %}selected{% endif %}>Daily</option>
+                <option value="monthly" {% if report_type == 'monthly' %}selected{% endif %}>Monthly</option>
+            </select>
+        </div>
 
-            </div>
+        <div class="form-group" id="date-selector">
+            <label for="selected_date">Select Date:</label>
+            <input type="date" name="selected_date" id="selected_date" value="{{ selected_date }}" required>
+        </div>
 
-            <div class="form-group">
-                <label for="selected_date">Select Date:</label>
-                <input type="date" name="selected_date" id="selected_date" 
-                       value="{{ selected_date }}" required>
-            </div>
+        <div class="form-group" id="month-selector" style="display: none;">
+            <label for="selected_month">Select Month:</label>
+            <select name="selected_month" id="selected_month">
+                <option value="2025-01-01">January</option>
+                <option value="2025-02-01">February</option>
+                <option value="2025-03-01">March</option>
+                <option value="2025-04-01">April</option>
+                <option value="2025-05-01">May</option>
+                <option value="2025-06-01">June</option>
+                <option value="2025-07-01">July</option>
+                <option value="2025-08-01">August</option>
+                <option value="2025-09-01">September</option>
+                <option value="2025-10-01">October</option>
+                <option value="2025-11-01">November</option>
+                <option value="2025-12-01">December</option>
+            </select>
+        </div>
 
-            <button type="submit" class="generate-btn">Generate Report</button>
-        </form>
+        <button type="submit" class="generate-btn">Generate Report</button>
+    </form>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const reportTypeSelect = document.getElementById("report_type");
+        const dateSelector = document.getElementById("date-selector");
+        const monthSelector = document.getElementById("month-selector");
+        const form = document.querySelector('form.report-form');  
+
+        function toggleSelectors() {
+            const selectedType = reportTypeSelect.value;
+
+            if (reportTypeSelect.value === "monthly") {
+                monthSelector.style.display = "block";
+                dateSelector.style.display = "none";
+                form.action = "{{ url_for('monthly_report_bp.generate_monthly_report') }}";
+
+
+
+            } else {
+                monthSelector.style.display = "none";
+                dateSelector.style.display = "block";
+                form.action = "{{ url_for('report_bp.generate_report') }}";
+            } 
+        }
+
+         // Set initial state based on Flask-passed value
+        const selectedReportType = reportTypeSelect.dataset.selected;
+        if (selectedReportType) {
+            reportTypeSelect.value = selectedReportType;
+        }
+
+        reportTypeSelect.addEventListener("change", toggleSelectors);
+
+        toggleSelectors(); // run on page load to set correct visibility
+        
+    });
+</script>
+
 
         {% if report_data and report_data.service_history %}
         <div class="report-summary">

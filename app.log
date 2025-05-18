@@ -7168,3 +7168,867 @@
 [2025-05-18 08:53:59,295] INFO in _internal: 127.0.0.1 - - [18/May/2025 08:53:59] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
 [2025-05-18 08:53:59,456] INFO in _internal: 127.0.0.1 - - [18/May/2025 08:53:59] "POST /platform_manager/reports HTTP/1.1" 200 -
 [2025-05-18 08:53:59,473] INFO in _internal: 127.0.0.1 - - [18/May/2025 08:53:59] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:14:31,655] INFO in app: Logger started successfully....
+[2025-05-18 13:14:31,693] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 13:14:31,695] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 13:14:31,697] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:14:32,190] INFO in app: Logger started successfully....
+[2025-05-18 13:14:32,231] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:14:32,235] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:14:54,503] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:14:54] "[32mGET / HTTP/1.1[0m" 302 -
+[2025-05-18 13:14:54,511] INFO in user_login_boundary: login called
+[2025-05-18 13:14:54,520] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:14:54] "GET /auth/login HTTP/1.1" 200 -
+[2025-05-18 13:14:54,600] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:14:54] "GET /static/styles.css HTTP/1.1" 200 -
+[2025-05-18 13:15:02,614] INFO in user_login_boundary: login called
+[2025-05-18 13:15:02,619] INFO in user_login_controller: authenticate called
+[2025-05-18 13:15:02,636] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:15:02] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+[2025-05-18 13:15:02,643] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 13:15:02,644] INFO in category: get_all_categories called
+[2025-05-18 13:15:02,663] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:15:02] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 13:15:02,690] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:15:02] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:15:09,028] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:15:09] "[35m[1mGET /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 13:15:09,047] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:15:09] "GET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+[2025-05-18 13:15:09,053] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:15:09] "GET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+[2025-05-18 13:15:09,062] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:15:09] "GET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=cIuBJBl8cQ5YVDyq3CCz HTTP/1.1" 200 -
+[2025-05-18 13:15:09,097] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:15:09] "GET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+[2025-05-18 13:17:21,704] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:17:21] "[35m[1mGET /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 13:17:21,725] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:17:21] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:17:21,731] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:17:21] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 13:17:21,766] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:17:21] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=cIuBJBl8cQ5YVDyq3CCz HTTP/1.1[0m" 304 -
+[2025-05-18 13:17:21,780] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:17:21] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 13:17:35,966] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:17:35] "[35m[1mGET /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 13:17:35,984] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:17:35] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:17:35,985] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:17:35] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 13:17:36,023] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:17:36] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=cIuBJBl8cQ5YVDyq3CCz HTTP/1.1[0m" 304 -
+[2025-05-18 13:17:36,031] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:17:36] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 13:19:07,749] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:19:07] "GET /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:19:07,777] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:19:07] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:19:16,684] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:19:16] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:19:16,702] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:19:16] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:19:43,730] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:19:43] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:19:43,748] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:19:43] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:20:14,608] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:20:14] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:20:14,632] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:20:14] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:21:07,831] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:21:07] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:21:07,845] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:21:07] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:26:16,540] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:26:16] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:26:16,553] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:26:16] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:26:24,612] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:26:24] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:26:24,631] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:26:24] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:26:30,718] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:26:30] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:26:30,733] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:26:30] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:27:22,444] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:27:22] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:27:22,457] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:27:22] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:31:10,796] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:31:10,833] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:31:11,336] INFO in app: Logger started successfully....
+[2025-05-18 13:31:11,366] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:31:11,370] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:31:13,719] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:31:13,762] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:31:14,296] INFO in app: Logger started successfully....
+[2025-05-18 13:31:14,327] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:31:14,330] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:31:16,643] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:31:16,689] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:31:17,177] INFO in app: Logger started successfully....
+[2025-05-18 13:31:17,201] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:31:17,205] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:32:15,298] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:32:15,335] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:32:15,847] INFO in app: Logger started successfully....
+[2025-05-18 13:32:15,871] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:32:15,876] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:32:41,194] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:32:41,234] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:32:41,722] INFO in app: Logger started successfully....
+[2025-05-18 13:32:41,745] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:32:41,750] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:32:46,240] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:32:46,277] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:32:46,781] INFO in app: Logger started successfully....
+[2025-05-18 13:32:46,806] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:32:46,810] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:32:51,251] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:32:51,304] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:32:51,779] INFO in app: Logger started successfully....
+[2025-05-18 13:32:51,804] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:32:51,808] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:32:54,120] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:32:54,157] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:32:54,663] INFO in app: Logger started successfully....
+[2025-05-18 13:32:54,687] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:32:54,692] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:32:58,116] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:32:58,158] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:32:58,663] INFO in app: Logger started successfully....
+[2025-05-18 13:32:58,688] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:32:58,692] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:33:20,506] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:33:20,554] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:33:21,051] INFO in app: Logger started successfully....
+[2025-05-18 13:33:21,075] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:33:21,079] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:33:32,111] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:33:32,150] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:33:32,638] INFO in app: Logger started successfully....
+[2025-05-18 13:33:32,663] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:33:32,673] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:33:33,908] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:33:33,947] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:33:34,451] INFO in app: Logger started successfully....
+[2025-05-18 13:33:34,475] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:33:34,478] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:34:13,972] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:34:14,010] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:34:14,492] INFO in app: Logger started successfully....
+[2025-05-18 13:34:14,518] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:34:14,522] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:34:56,154] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:34:56,191] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:34:56,687] INFO in app: Logger started successfully....
+[2025-05-18 13:34:56,712] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:34:56,716] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:35:27,440] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:35:27,475] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:35:27,925] INFO in app: Logger started successfully....
+[2025-05-18 13:35:27,950] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:35:27,954] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:35:31,639] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:35:31] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:35:31,680] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:35:31] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:35:33,887] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:35:33] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:35:33,911] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:35:33] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:35:39,382] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:35:39] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:35:39,397] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:35:39] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:35:58,473] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 13:35:58,513] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:35:59,000] INFO in app: Logger started successfully....
+[2025-05-18 13:35:59,025] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:35:59,028] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:36:04,594] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 13:36:04,630] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:36:05,106] INFO in app: Logger started successfully....
+[2025-05-18 13:36:05,130] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:36:05,134] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:36:07,463] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 13:36:07,516] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:36:08,055] INFO in app: Logger started successfully....
+[2025-05-18 13:36:08,080] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:36:08,084] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:36:27,862] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 13:36:27,905] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:36:28,419] INFO in app: Logger started successfully....
+[2025-05-18 13:36:28,443] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:36:28,447] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:36:31,853] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 13:36:31,895] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:36:32,420] INFO in app: Logger started successfully....
+[2025-05-18 13:36:32,451] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:36:32,456] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:36:52,232] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:36:52,271] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:36:52,786] INFO in app: Logger started successfully....
+[2025-05-18 13:36:52,813] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:36:52,816] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:42:39,498] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:42:39,537] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:42:40,019] INFO in app: Logger started successfully....
+[2025-05-18 13:42:40,042] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:42:40,048] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:42:45,613] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:42:45,653] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:42:46,115] INFO in app: Logger started successfully....
+[2025-05-18 13:42:46,140] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:42:46,146] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:42:50,650] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:42:50,688] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:42:51,191] INFO in app: Logger started successfully....
+[2025-05-18 13:42:51,214] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:42:51,218] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:43:40,793] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:43:40,832] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:43:41,315] INFO in app: Logger started successfully....
+[2025-05-18 13:43:41,344] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:43:41,347] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:43:44,750] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:43:44,784] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:43:45,283] INFO in app: Logger started successfully....
+[2025-05-18 13:43:45,309] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:43:45,312] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:43:46,542] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:43:46,584] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:43:47,066] INFO in app: Logger started successfully....
+[2025-05-18 13:43:47,094] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:43:47,098] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:43:51,616] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:43:51,654] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:43:52,119] INFO in app: Logger started successfully....
+[2025-05-18 13:43:52,145] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:43:52,149] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:43:58,850] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:43:58,887] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:43:59,397] INFO in app: Logger started successfully....
+[2025-05-18 13:43:59,421] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:43:59,426] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:44:04,983] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:44:05,023] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:44:05,543] INFO in app: Logger started successfully....
+[2025-05-18 13:44:05,568] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:44:05,572] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:44:06,797] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:44:06,838] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:44:55,931] INFO in app: Logger started successfully....
+[2025-05-18 13:44:55,960] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 13:44:55,960] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 13:44:55,963] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:44:56,458] INFO in app: Logger started successfully....
+[2025-05-18 13:44:56,482] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:44:56,486] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:45:00,833] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:45:00] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:45:00,902] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:45:00] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:45:03,066] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:45:03] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:45:03,082] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:45:03] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:45:08,554] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:45:08] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:45:08,583] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:45:08] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:45:29,021] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 13:45:29,062] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:45:29,542] INFO in app: Logger started successfully....
+[2025-05-18 13:45:29,568] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:45:29,573] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:45:32,976] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 13:45:33,019] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:45:33,484] INFO in app: Logger started successfully....
+[2025-05-18 13:45:33,509] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:45:33,513] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:45:35,829] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 13:45:35,870] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:45:36,360] INFO in app: Logger started successfully....
+[2025-05-18 13:45:36,396] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:45:36,402] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:45:39,838] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 13:45:39,873] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:45:40,340] INFO in app: Logger started successfully....
+[2025-05-18 13:45:40,364] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:45:40,367] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:45:47,035] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 13:45:47,078] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:45:47,568] INFO in app: Logger started successfully....
+[2025-05-18 13:45:47,594] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:45:47,599] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:45:48,832] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 13:45:48,870] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:45:49,310] INFO in app: Logger started successfully....
+[2025-05-18 13:45:49,335] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:45:49,339] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:45:50,581] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 13:45:50,623] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:45:51,138] INFO in app: Logger started successfully....
+[2025-05-18 13:45:51,165] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:45:51,169] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:45:54,615] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 13:45:54,658] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:45:55,145] INFO in app: Logger started successfully....
+[2025-05-18 13:45:55,169] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:45:55,172] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:45:59,698] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 13:45:59,739] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:46:00,187] INFO in app: Logger started successfully....
+[2025-05-18 13:46:00,209] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:46:00,213] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:46:15,628] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:46:15,664] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:46:16,144] INFO in app: Logger started successfully....
+[2025-05-18 13:46:16,169] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:46:16,173] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:46:20,709] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:46:20,748] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:46:21,220] INFO in app: Logger started successfully....
+[2025-05-18 13:46:21,244] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:46:21,253] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:46:25,709] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:46:25,745] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:46:26,244] INFO in app: Logger started successfully....
+[2025-05-18 13:46:26,271] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:46:26,276] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:46:34,020] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:46:34,057] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:46:34,561] INFO in app: Logger started successfully....
+[2025-05-18 13:46:34,587] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:46:34,591] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:46:36,916] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:46:36,954] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:46:37,426] INFO in app: Logger started successfully....
+[2025-05-18 13:46:37,451] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:46:37,455] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:46:40,772] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:46:40] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:46:40,810] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:46:40] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:46:43,366] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:46:43] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:46:43,379] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:46:43] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:46:45,914] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:46:45] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:46:45,933] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:46:45] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:46:49,425] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:46:49] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:46:49,443] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:46:49] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:47:06,044] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:47:06] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:47:06,057] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:47:06] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:47:11,415] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:47:11] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:47:11,438] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:47:11] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:47:27,849] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:47:27,886] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:47:28,367] INFO in app: Logger started successfully....
+[2025-05-18 13:47:28,388] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:47:28,393] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:47:30,713] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:47:30,751] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:47:31,273] INFO in app: Logger started successfully....
+[2025-05-18 13:47:31,297] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:47:31,301] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:47:33,634] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:47:33,673] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:47:34,156] INFO in app: Logger started successfully....
+[2025-05-18 13:47:34,178] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:47:34,183] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:47:43,103] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 13:47:43,145] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:47:43,628] INFO in app: Logger started successfully....
+[2025-05-18 13:47:43,651] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:47:43,656] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:47:47,640] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:47:47] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:47:47,684] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:47:47] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:47:54,235] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:47:54] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:47:54,258] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:47:54] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:48:06,946] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:48:06] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:48:06,965] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:48:06] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:48:39,051] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 13:48:39,100] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:48:39,537] INFO in app: Logger started successfully....
+[2025-05-18 13:48:39,562] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:48:39,567] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:48:45,386] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:48:45] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:48:45,453] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:48:45] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:49:09,111] INFO in app: Logger started successfully....
+[2025-05-18 13:49:09,142] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 13:49:09,142] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 13:49:09,146] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:49:09,587] INFO in app: Logger started successfully....
+[2025-05-18 13:49:09,615] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:49:09,618] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:49:19,612] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:49:19] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:49:19,650] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:49:19] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:49:22,418] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:49:22] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:49:22,429] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:49:22] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:49:25,621] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:49:25] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 13:49:25,636] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:49:25] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:51:32,070] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:51:32] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 13:51:32,089] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:51:32] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 13:51:32,090] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:51:32] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:51:32,140] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:51:32] "GET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=6Gf1JDwyuIfMBorjBfor HTTP/1.1" 200 -
+[2025-05-18 13:51:32,158] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:51:32] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 13:56:45,331] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:56:45] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 13:56:45,345] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:56:45] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:56:45,346] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:56:45] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 13:56:45,357] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:56:45] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=6Gf1JDwyuIfMBorjBfor HTTP/1.1[0m" 304 -
+[2025-05-18 13:56:45,384] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:56:45] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 13:58:36,124] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:58:36] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 13:58:36,139] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:58:36] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:58:36,140] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:58:36] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 13:58:36,154] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:58:36] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=6Gf1JDwyuIfMBorjBfor HTTP/1.1[0m" 304 -
+[2025-05-18 13:58:36,217] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:58:36] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 13:59:25,701] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 13:59:25,742] INFO in _internal:  * Restarting with stat
+[2025-05-18 13:59:26,216] INFO in app: Logger started successfully....
+[2025-05-18 13:59:26,237] WARNING in _internal:  * Debugger is active!
+[2025-05-18 13:59:26,241] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 13:59:50,235] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:59:50] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 13:59:50,288] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:59:50] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 13:59:50,293] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:59:50] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 13:59:50,323] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:59:50] "GET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=s8lOXXQmzvh7wJvo8qcy HTTP/1.1" 200 -
+[2025-05-18 13:59:50,342] INFO in _internal: 127.0.0.1 - - [18/May/2025 13:59:50] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:01:17,763] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:01:17] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:01:17,778] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:01:17] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:01:17,778] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:01:17] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:01:17,810] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:01:17] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=s8lOXXQmzvh7wJvo8qcy HTTP/1.1[0m" 304 -
+[2025-05-18 14:01:17,829] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:01:17] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:02:19,957] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:02:19] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:02:19,971] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:02:19] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:02:19,971] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:02:19] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:02:19,995] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:02:19] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=s8lOXXQmzvh7wJvo8qcy HTTP/1.1[0m" 304 -
+[2025-05-18 14:02:20,007] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:02:20] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:02:31,741] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:02:31] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:02:31,761] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:02:31] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:02:31,761] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:02:31] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:02:31,781] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:02:31] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=s8lOXXQmzvh7wJvo8qcy HTTP/1.1[0m" 304 -
+[2025-05-18 14:02:31,794] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:02:31] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:04:10,877] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 14:04:10,919] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:04:11,454] INFO in app: Logger started successfully....
+[2025-05-18 14:04:11,480] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:04:11,485] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:04:12,722] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 14:04:12,768] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:04:13,274] INFO in app: Logger started successfully....
+[2025-05-18 14:04:13,297] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:04:13,300] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:04:16,703] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 14:04:16,742] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:04:17,232] INFO in app: Logger started successfully....
+[2025-05-18 14:04:17,257] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:04:17,261] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:04:52,535] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:04:52] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:04:52,612] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:04:52] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:04:52,613] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:04:52] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:04:52,646] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:04:52] "GET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=yF65ATWrL8yx7Mlkz9Xr HTTP/1.1" 200 -
+[2025-05-18 14:04:52,654] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:04:52] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:05:24,197] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:05:24] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:05:24,213] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:05:24] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:05:24,213] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:05:24] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:05:24,220] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:05:24] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=yF65ATWrL8yx7Mlkz9Xr HTTP/1.1[0m" 304 -
+[2025-05-18 14:05:24,251] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:05:24] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:05:55,141] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:05:55] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:05:55,161] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:05:55] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:05:57,676] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:05:57] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:05:57,693] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:05:57] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:06:00,674] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:06:00] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:06:00,698] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:06:00] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:06:09,220] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:06:09] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:06:09,235] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:06:09] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:06:24,120] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:06:24] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:06:24,140] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:06:24] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:06:24,140] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:06:24] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:06:24,161] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:06:24] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=yF65ATWrL8yx7Mlkz9Xr HTTP/1.1[0m" 304 -
+[2025-05-18 14:06:24,178] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:06:24] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:07:12,648] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 14:07:12,694] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:07:13,196] INFO in app: Logger started successfully....
+[2025-05-18 14:07:13,221] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:07:13,227] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:07:18,034] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:07:18] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:07:18,135] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:07:18] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:07:18,136] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:07:18] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:07:18,182] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:07:18] "GET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=pwOcRJAmaH1d2ofO6SzV HTTP/1.1" 200 -
+[2025-05-18 14:07:18,201] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:07:18] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:07:50,697] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:07:50] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:07:50,713] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:07:50] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:07:50,713] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:07:50] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:07:50,730] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:07:50] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=pwOcRJAmaH1d2ofO6SzV HTTP/1.1[0m" 304 -
+[2025-05-18 14:07:50,757] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:07:50] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:10:06,540] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:10:06] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:10:06,554] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:10:06] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:10:06,554] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:10:06] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:10:06,571] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:10:06] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=pwOcRJAmaH1d2ofO6SzV HTTP/1.1[0m" 304 -
+[2025-05-18 14:10:06,585] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:10:06] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:12:32,370] INFO in app: Logger started successfully....
+[2025-05-18 14:12:32,403] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 14:12:32,403] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 14:12:32,404] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:12:32,873] INFO in app: Logger started successfully....
+[2025-05-18 14:12:32,896] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:12:32,902] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:12:43,925] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 14:12:43,926] INFO in category: get_all_categories called
+[2025-05-18 14:12:43,971] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:12:43] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 14:12:44,033] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:12:44] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:12:46,446] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:12:46] "[35m[1mGET /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:12:46,467] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:12:46] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:12:46,472] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:12:46] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:12:46,506] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:12:46] "GET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=RfaDvRIfj3gaFtsxikeJ HTTP/1.1" 200 -
+[2025-05-18 14:12:46,520] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:12:46] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:13:01,692] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:01] "[35m[1mGET /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:13:01,717] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:01] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:13:01,723] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:01] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:13:01,741] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:01] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=RfaDvRIfj3gaFtsxikeJ HTTP/1.1[0m" 304 -
+[2025-05-18 14:13:14,069] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 14:13:14,071] INFO in category: get_all_categories called
+[2025-05-18 14:13:14,094] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:14] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 14:13:14,115] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:14] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:13:15,235] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 14:13:15,236] INFO in category: get_all_categories called
+[2025-05-18 14:13:15,260] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:15] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 14:13:15,290] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:15] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:13:15,861] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 14:13:15,863] INFO in category: get_all_categories called
+[2025-05-18 14:13:15,883] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:15] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 14:13:15,900] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:15] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:13:16,344] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 14:13:16,345] INFO in category: get_all_categories called
+[2025-05-18 14:13:16,370] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:16] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 14:13:16,392] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:16] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:13:17,996] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:17] "[35m[1mGET /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:13:18,032] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:18] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:13:18,042] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:18] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:13:18,053] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:18] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=RfaDvRIfj3gaFtsxikeJ HTTP/1.1[0m" 304 -
+[2025-05-18 14:13:46,923] INFO in platform_manager_boundary: dashboard called
+[2025-05-18 14:13:46,924] INFO in category: get_all_categories called
+[2025-05-18 14:13:46,939] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:46] "GET /platform_manager/dashboard HTTP/1.1" 200 -
+[2025-05-18 14:13:46,959] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:46] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:13:48,380] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:48] "GET /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:13:48,400] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:48] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:13:55,819] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:55] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:13:55,839] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:13:55] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:14:03,422] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:14:03] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:14:03,436] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:14:03] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:14:07,844] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:14:07] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:14:07,857] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:14:07] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:14:14,979] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:14:14] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:14:15,002] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:14:15] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:14:33,801] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:14:33] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:14:33,813] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:14:33] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:14:52,681] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 14:14:52,726] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:14:53,181] INFO in app: Logger started successfully....
+[2025-05-18 14:14:53,206] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:14:53,209] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:15:08,474] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:15:08] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:15:08,536] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:15:08] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:15:08,541] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:15:08] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:15:08,574] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:15:08] "GET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=4TmtjzjbxnwQhGipUN9T HTTP/1.1" 200 -
+[2025-05-18 14:15:08,590] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:15:08] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:27:56,771] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:27:56] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:27:56,792] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:27:56] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:27:56,794] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:27:56] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:27:56,816] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:27:56] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=4TmtjzjbxnwQhGipUN9T HTTP/1.1[0m" 304 -
+[2025-05-18 14:27:56,830] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:27:56] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:28:01,000] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:28:00] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:28:01,015] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:28:01] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:28:01,017] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:28:01] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:28:01,040] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:28:01] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=4TmtjzjbxnwQhGipUN9T HTTP/1.1[0m" 304 -
+[2025-05-18 14:28:01,062] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:28:01] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:30:35,878] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:30:35] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:30:35,892] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:30:35] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:30:35,893] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:30:35] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:30:35,912] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:30:35] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=4TmtjzjbxnwQhGipUN9T HTTP/1.1[0m" 304 -
+[2025-05-18 14:30:35,924] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:30:35] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:32:15,351] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:32:15] "[35m[1mPOST /platform_manager/reports HTTP/1.1[0m" 500 -
+[2025-05-18 14:32:15,366] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:32:15] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2025-05-18 14:32:15,367] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:32:15] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:32:15,383] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:32:15] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png&s=4TmtjzjbxnwQhGipUN9T HTTP/1.1[0m" 304 -
+[2025-05-18 14:32:15,395] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:32:15] "[36mGET /platform_manager/reports?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2025-05-18 14:33:51,110] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\app.py', reloading
+[2025-05-18 14:33:51,154] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:33:51,693] INFO in app: Logger started successfully....
+[2025-05-18 14:33:51,720] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:33:51,724] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:34:15,939] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\app.py', reloading
+[2025-05-18 14:34:15,978] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:35:26,208] INFO in app: Logger started successfully....
+[2025-05-18 14:35:26,238] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 14:35:26,239] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 14:35:26,243] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:35:26,715] INFO in app: Logger started successfully....
+[2025-05-18 14:35:26,739] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:35:26,743] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:35:39,955] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\app.py', reloading
+[2025-05-18 14:35:39,996] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:35:40,474] INFO in app: Logger started successfully....
+[2025-05-18 14:35:59,751] INFO in app: Logger started successfully....
+[2025-05-18 14:35:59,783] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 14:35:59,783] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 14:35:59,787] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:36:00,258] INFO in app: Logger started successfully....
+[2025-05-18 14:36:00,283] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:36:00,287] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:36:07,170] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:36:07] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:36:07,242] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:36:07] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:36:11,197] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:36:11] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 14:36:11,214] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:36:11] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:37:01,958] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:37:01] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:37:01,962] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:37:01] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:43:14,695] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:43:14] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:43:14,715] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:43:14] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:43:14,724] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:43:14] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:43:21,027] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:43:21] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 14:43:21,053] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:43:21] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:43:21,054] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:43:21] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:45:12,567] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:45:12] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 14:45:12,581] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:45:12] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:45:12,586] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:45:12] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:45:19,238] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:45:19] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:45:19,256] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:45:19] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:45:19,258] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:45:19] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:45:27,870] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:45:27] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 14:45:27,894] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:45:27] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:45:27,901] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:45:27] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:47:55,560] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 14:47:55,611] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:47:56,190] INFO in app: Logger started successfully....
+[2025-05-18 14:47:56,217] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:47:56,222] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:48:01,887] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 14:48:01,925] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:48:02,439] INFO in app: Logger started successfully....
+[2025-05-18 14:48:02,462] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:48:02,466] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:48:16,856] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 14:48:16,893] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:48:38,295] INFO in app: Logger started successfully....
+[2025-05-18 14:48:38,333] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 14:48:38,334] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 14:48:38,335] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:48:38,975] INFO in app: Logger started successfully....
+[2025-05-18 14:48:39,006] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:48:39,012] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:49:01,902] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:49:01] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:49:01,922] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:49:01] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:49:01,957] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:49:01] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:49:12,739] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:49:12] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 14:49:12,758] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:49:12] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:49:12,761] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:49:12] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:49:39,459] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 14:49:39,497] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:49:39,949] INFO in app: Logger started successfully....
+[2025-05-18 14:49:39,975] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:49:39,979] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:49:45,602] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 14:49:45,640] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:50:07,369] INFO in app: Logger started successfully....
+[2025-05-18 14:50:07,403] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 14:50:07,404] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 14:50:07,405] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:50:07,888] INFO in app: Logger started successfully....
+[2025-05-18 14:50:07,913] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:50:07,916] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:50:11,222] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:50:11] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 14:50:11,239] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:50:11] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:50:11,270] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:50:11] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:50:12,418] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:50:12] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:50:12,432] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:50:12] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:50:12,438] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:50:12] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:50:26,193] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:50:26] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 14:50:26,215] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:50:26] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:50:26,217] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:50:26] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:51:05,479] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 14:51:05,524] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:51:06,048] INFO in app: Logger started successfully....
+[2025-05-18 14:51:06,071] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:51:06,077] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:51:10,610] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 14:51:10,650] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:51:39,907] INFO in app: Logger started successfully....
+[2025-05-18 14:51:39,939] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 14:51:39,939] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 14:51:39,942] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:51:40,371] INFO in app: Logger started successfully....
+[2025-05-18 14:51:40,397] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:51:40,400] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:51:43,451] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:51:43] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 14:51:43,468] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:51:43] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:51:43,503] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:51:43] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:51:45,112] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:51:45] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:51:45,139] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:51:45] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:51:45,140] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:51:45] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:51:52,549] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:51:52] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 14:51:52,574] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:51:52] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:51:52,578] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:51:52] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:56:06,018] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:56:06] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:56:06,039] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:56:06] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:56:06,042] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:56:06] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:56:21,718] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:56:21] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 14:56:21,738] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:56:21] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:56:21,740] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:56:21] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:56:30,230] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:56:30] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 14:56:30,246] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:56:30] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:56:30,251] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:56:30] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:57:17,142] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 14:57:17,180] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:57:17,676] INFO in app: Logger started successfully....
+[2025-05-18 14:57:17,704] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:57:17,708] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:57:20,056] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\boundary\\platform_manager\\monthly_report_boundary.py', reloading
+[2025-05-18 14:57:20,091] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:57:20,543] INFO in app: Logger started successfully....
+[2025-05-18 14:57:20,569] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:57:20,573] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:57:26,526] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:57:26] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 14:57:26,549] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:57:26] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:57:26,615] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:57:26] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:57:34,728] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:57:34] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 14:57:34,756] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:57:34] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:57:34,759] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:57:34] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:57:48,892] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\controller\\platform_manager\\monthly_report_controller.py', reloading
+[2025-05-18 14:57:48,927] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:57:49,398] INFO in app: Logger started successfully....
+[2025-05-18 14:57:49,422] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:57:49,426] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:57:55,663] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:57:55] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 14:57:55,691] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:57:55] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:57:55,742] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:57:55] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:58:17,717] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 14:58:17,762] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:58:18,246] INFO in app: Logger started successfully....
+[2025-05-18 14:58:18,271] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:58:18,274] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:58:33,713] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 14:58:33,753] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:59:37,604] INFO in app: Logger started successfully....
+[2025-05-18 14:59:37,633] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 14:59:37,633] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 14:59:37,634] INFO in _internal:  * Restarting with stat
+[2025-05-18 14:59:38,101] INFO in app: Logger started successfully....
+[2025-05-18 14:59:38,128] WARNING in _internal:  * Debugger is active!
+[2025-05-18 14:59:38,133] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 14:59:41,767] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:59:41] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 14:59:41,788] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:59:41] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:59:41,825] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:59:41] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 14:59:47,929] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:59:47] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 14:59:47,960] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:59:47] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 14:59:47,970] INFO in _internal: 127.0.0.1 - - [18/May/2025 14:59:47] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:00:26,929] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 15:00:26,966] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:00:27,456] INFO in app: Logger started successfully....
+[2025-05-18 15:00:27,480] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:00:27,485] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 15:00:30,875] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 15:00:30,913] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:01:23,597] INFO in app: Logger started successfully....
+[2025-05-18 15:01:23,630] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 15:01:23,632] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 15:01:23,633] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:01:24,116] INFO in app: Logger started successfully....
+[2025-05-18 15:01:24,139] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:01:24,144] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 15:01:28,677] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:01:28] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:01:28,696] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:01:28] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:01:28,735] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:01:28] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:01:30,376] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:01:30] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:01:30,411] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:01:30] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:01:30,416] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:01:30] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:01:39,044] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:01:39] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:01:39,069] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:01:39] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:01:39,072] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:01:39] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:02:31,529] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 15:02:31,569] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:02:32,097] INFO in app: Logger started successfully....
+[2025-05-18 15:02:32,124] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:02:32,128] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 15:02:38,829] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 15:02:38,868] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:02:39,383] INFO in app: Logger started successfully....
+[2025-05-18 15:02:39,409] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:02:39,413] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 15:02:40,642] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 15:02:40,680] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:02:41,185] INFO in app: Logger started successfully....
+[2025-05-18 15:02:41,208] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:02:41,213] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 15:02:47,908] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 15:02:47,955] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:02:48,422] INFO in app: Logger started successfully....
+[2025-05-18 15:02:48,446] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:02:48,451] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 15:02:49,686] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 15:02:49,727] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:03:02,416] INFO in app: Logger started successfully....
+[2025-05-18 15:03:02,449] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 15:03:02,449] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 15:03:02,451] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:03:02,893] INFO in app: Logger started successfully....
+[2025-05-18 15:03:02,921] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:03:02,925] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 15:03:07,021] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:03:07] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:03:07,041] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:03:07] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:03:07,077] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:03:07] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:03:09,018] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:03:09] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:03:09,044] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:03:09] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:03:09,049] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:03:09] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:03:13,135] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:03:13] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:03:13,168] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:03:13] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:03:13,171] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:03:13] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:03:22,055] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:03:22] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:03:22,085] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:03:22] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:03:22,091] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:03:22] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:04:21,533] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 15:04:21,572] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:04:44,135] INFO in app: Logger started successfully....
+[2025-05-18 15:04:44,167] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-05-18 15:04:44,168] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-05-18 15:04:44,171] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:04:44,672] INFO in app: Logger started successfully....
+[2025-05-18 15:04:44,697] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:04:44,701] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 15:04:50,613] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:04:50] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:04:50,644] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:04:50] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:04:50,706] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:04:50] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:04:51,905] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:04:51] "POST /platform_manager/reports HTTP/1.1" 200 -
+[2025-05-18 15:04:51,929] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:04:51] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:04:51,931] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:04:51] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:04:55,709] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:04:55] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:04:55,727] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:04:55] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:04:55,730] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:04:55] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:05:37,078] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 15:05:37,170] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:05:37,669] INFO in app: Logger started successfully....
+[2025-05-18 15:05:37,693] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:05:37,699] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 15:05:42,343] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:05:42] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:05:42,370] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:05:42] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:05:42,411] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:05:42] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:05:54,982] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:05:54] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:05:55,013] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:05:55] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:05:55,017] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:05:55] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:06:32,156] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 15:06:32,197] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:06:32,724] INFO in app: Logger started successfully....
+[2025-05-18 15:06:32,754] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:06:32,759] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 15:06:37,655] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:06:37] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:06:37,689] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:06:37] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:06:37,757] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:06:37] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:06:48,227] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:06:48] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:06:48,256] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:06:48] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:06:48,260] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:06:48] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:07:17,749] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 15:07:17,807] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:07:18,326] INFO in app: Logger started successfully....
+[2025-05-18 15:07:18,351] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:07:18,355] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 15:07:21,772] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 15:07:21,820] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:07:22,347] INFO in app: Logger started successfully....
+[2025-05-18 15:07:22,373] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:07:22,377] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 15:07:29,089] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 15:07:29,127] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:07:29,639] INFO in app: Logger started successfully....
+[2025-05-18 15:07:29,663] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:07:29,668] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 15:07:35,291] INFO in _internal:  * Detected change in 'C:\\314Code\\cleaning_service\\entity\\platform_manager.py', reloading
+[2025-05-18 15:07:35,334] INFO in _internal:  * Restarting with stat
+[2025-05-18 15:07:35,847] INFO in app: Logger started successfully....
+[2025-05-18 15:07:35,870] WARNING in _internal:  * Debugger is active!
+[2025-05-18 15:07:35,873] INFO in _internal:  * Debugger PIN: 126-164-875
+[2025-05-18 15:07:44,612] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:07:44] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:07:44,640] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:07:44] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:07:44,675] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:07:44] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:10:46,877] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:10:46] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:10:46,894] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:10:46] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:10:46,903] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:10:46] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:10:55,927] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:10:55] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:10:55,950] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:10:55] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:10:55,958] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:10:55] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:11:19,746] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:11:19] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:11:19,760] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:11:19] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:11:19,763] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:11:19] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:12:48,716] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:12:48] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:12:48,743] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:12:48] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:12:48,745] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:12:48] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:12:56,298] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:12:56] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:12:56,320] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:12:56] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:12:56,322] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:12:56] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:16:58,252] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:16:58] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:16:58,280] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:16:58] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:16:58,282] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:16:58] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+[2025-05-18 15:17:14,628] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:17:14] "POST /platform_manager/monthlyreport HTTP/1.1" 200 -
+[2025-05-18 15:17:14,651] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:17:14] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2025-05-18 15:17:14,661] INFO in _internal: 127.0.0.1 - - [18/May/2025 15:17:14] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
