@@ -1,4 +1,3 @@
-# controller/shortlist_controller.py
 from entity.homeowner import Homeowner
 
 import logging

@@ -1,4 +1,3 @@
-# controller/user_admin/suspend_profile_controller.py
 from entity.user_profile import UserProfile
 
 class SuspendProfileController:

@@ -1,4 +1,3 @@
-
 from flask import Blueprint, request, render_template, session, redirect, url_for
 from controller.homeowner.search_cleaner_controller import SearchCleanerController
 import logging

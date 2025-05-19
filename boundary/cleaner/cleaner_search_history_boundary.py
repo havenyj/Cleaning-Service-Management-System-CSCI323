@@ -1,5 +1,3 @@
-
-# search_history_bp.py
 from flask import Blueprint, render_template, request, session, flash, redirect, url_for
 from controller.cleaner.cleaner_search_history_controller import CleanerSearchHistoryController
 

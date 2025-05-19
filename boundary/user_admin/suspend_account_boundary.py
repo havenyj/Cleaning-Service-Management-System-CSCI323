@@ -1,4 +1,3 @@
-# boundary/user_admin/suspend_account_boundary.py
 from flask import Blueprint, redirect, url_for, flash, session, render_template
 from controller.user_admin.suspend_account_controller import SuspendAccountController
 import logging

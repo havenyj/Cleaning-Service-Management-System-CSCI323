@@ -1,5 +1,3 @@
-
-
 from flask import Blueprint, render_template, request, flash, redirect, url_for, session
 from controller.platform_manager.update_category_controller import UpdateCategoryController
 from support_functions.support_functions import get_category

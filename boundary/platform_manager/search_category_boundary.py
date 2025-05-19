@@ -1,5 +1,3 @@
-
-
 from flask import Blueprint, request, render_template, session, redirect, url_for
 from controller.platform_manager.search_category_controller import SearchCategoryController
 import logging

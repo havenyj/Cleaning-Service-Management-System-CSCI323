@@ -1,5 +1,3 @@
-
-
 from flask import Blueprint, render_template, session, redirect, url_for, flash # type: ignore
 from controller.homeowner.view_cleaner_profiles_controller import ViewCleanerProfilesController
 import logging

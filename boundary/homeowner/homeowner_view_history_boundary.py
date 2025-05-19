@@ -1,4 +1,3 @@
-
 from flask import Blueprint, render_template, session, redirect, url_for, flash
 from controller.homeowner.homeowner_view_history_controller import HomeownerViewHistoryController
 

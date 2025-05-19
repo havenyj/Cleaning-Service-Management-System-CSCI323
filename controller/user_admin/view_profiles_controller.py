@@ -1,4 +1,3 @@
-
 from entity.user_profile import UserProfile
 
 class ViewProfilesController:

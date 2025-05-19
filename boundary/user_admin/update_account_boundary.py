@@ -1,4 +1,3 @@
-
 from flask import Blueprint, render_template, request, flash, redirect, url_for, session
 from controller.user_admin.update_account_controller import UpdateAccountController
 import logging

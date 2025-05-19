@@ -1,5 +1,3 @@
-
-
 from flask import Blueprint, redirect, url_for, flash, session
 from controller.user_admin.suspend_profile_controller import SuspendProfileController
 import logging
@@ -14,7 +12,6 @@ def toggle_status(profile_id):
         flash("Access denied", "error")
         return redirect(url_for('user_login.login'))
     
-    # Call the controller to handle the logic
     result = SuspendProfileController.toggle_profile_status(profile_id)
     
     if result:

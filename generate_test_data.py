@@ -1,5 +1,3 @@
-
-
 import random
 from datetime import datetime, timedelta
 from faker import Faker
@@ -10,7 +8,6 @@ fake = Faker()
 conn = get_connection()
 cursor = conn.cursor()
 
-# ========================
 # Utility Functions
 # ========================
 
@@ -61,7 +58,6 @@ def truncate_tables():
     cursor.execute("SET FOREIGN_KEY_CHECKS = 1")
     conn.commit()
 
-# ========================
 # Account Generation
 # ========================
 
@@ -313,7 +309,6 @@ def create_service_history():
             )
         )
 
-# ========================
 # Main Execution
 # ========================
 

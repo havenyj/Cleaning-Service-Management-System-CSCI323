@@ -1,5 +1,3 @@
-
-
 from entity.category import Category
 import logging
 
