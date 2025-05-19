@@ -9,9 +9,6 @@ class ReportController:
         try:
             print(f"generating monthly report...: {week_start} {week_end}")
             return PlatformManager.generate_weekly_report(week_start, week_end)
-        
-     
-
         except Exception as e:
             logger.error(f"Error generating daily report: {str(e)}")
             return []

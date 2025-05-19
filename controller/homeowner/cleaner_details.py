@@ -1,5 +1,3 @@
-
-
 from flask import render_template
 from entity.user_account import UserAccount
 from support_functions.support_functions import get_services_by_cleaner

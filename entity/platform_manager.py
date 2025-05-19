@@ -161,17 +161,6 @@ class PlatformManager:
 
         print(f"generate_monthly_report month_str from platform manager: {month_str} ")
         try:
-            #    SELECT sh.*, s.title as service_title, 
-            #         a_cleaner.first_name as cleaner_first_name,
-            #         a_cleaner.last_name as cleaner_last_name,
-            #         a_homeowner.first_name as homeowner_first_name,
-            #         a_homeowner.last_name as homeowner_last_name
-            #     FROM service_history sh
-            #     JOIN services s ON sh.service_id = s.id
-            #     JOIN accounts a_cleaner ON sh.cleaner_id = a_cleaner.id
-            #     JOIN accounts a_homeowner ON sh.homeowner_id = a_homeowner.id
-            #     WHERE DATE_FORMAT(sh.booking_date, '%Y-%m') = %s
-            #     ORDER BY sh.booking_date DESC
             query_history = """        
                 SELECT sh.*, s.title as service_title, 
                     a_cleaner.first_name as cleaner_first_name,
@@ -247,11 +236,6 @@ class PlatformManager:
         cursor = conn.cursor(dictionary=True)
         print(f"generate_weekly_report from platform manager: {week_start} ")
         print(f"generate_weekly_report from platform manager: {week_end} ")
-        # date_obj = datetime.strptime(year_month_str, '%Y-%m-%d')
-        # month_str = date_obj.strftime('%m')  # This will be '12' (as a string)
-        # month_int = int(month_str)  # convert to int to match MONTH() output
-
-        # print(f"generate_monthly_report month_str from platform manager: {month_str} ")
         try:
             query_history = """        
                 SELECT sh.*, s.title as service_title, 
@@ -284,17 +268,7 @@ class PlatformManager:
             cursor.execute(query_total_services, (week_start, week_end))
             total_services = cursor.fetchone()['total_services']
 
-            # print(f"generate_weekly_report total_services: {query_total_services} " )
-            # result = cursor.execute(query_history, (week_start, week_end))
-            # if result:
-            #     total_services = result[0]
-            # else:
-            #     total_services = 0
             print(f"generate_weekly_report total_services vvv: {total_services} " )
-            #total_services = cursor.fetchone()['total_services']
-            # row = cursor.fetchone()
-            # total_services = row[0] if row else 0
-
             print(f"generate_weekly_report total_services: {total_services}" )
 
             try:
@@ -335,8 +309,6 @@ class PlatformManager:
             """
             cursor.execute(query_popular_service, (week_start, week_end))
             popular = cursor.fetchone()
-            # row = cursor.fetchone()
-            # popular = row['popular'] if row else  "N/A"
 
             most_popular_service = popular['title'] if popular else "N/A"
             print(f"generate_weekly_report most_popular_service: {most_popular_service}" )

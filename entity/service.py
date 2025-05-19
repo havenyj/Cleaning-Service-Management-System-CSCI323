@@ -14,8 +14,8 @@ class Service:
         self.shortlist_count = shortlist_count
 
     @staticmethod
-    def create_service(title, price, cleaner_id):
-        logging.info("Service.create called")
+    def create_service(title, price, cleaner_id, category_id=None):
+        logging.info("Service.create_service called")
 
         conn = get_connection()
         cursor = conn.cursor()
@@ -23,9 +23,14 @@ class Service:
             query = "INSERT INTO services (title, price, cleaner_id) VALUES (%s, %s, %s)"
             cursor.execute(query, (title, price, cleaner_id))
             conn.commit()
-            return cursor.lastrowid  # return the new service ID if needed
+            service_id = cursor.lastrowid
+
+            if service_id and category_id:
+                Service.associate_with_category(service_id, category_id)
+
+            return service_id
         except Exception as e:
-            print(f"Error creating service: {e}")
+            logger.error(f"Error creating service: {e}")
             return None
         finally:
             cursor.close()
