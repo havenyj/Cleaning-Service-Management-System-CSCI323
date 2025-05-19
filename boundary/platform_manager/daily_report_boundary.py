@@ -1,5 +1,4 @@
 
-
 from flask import Blueprint, render_template, request, session, flash, redirect, url_for
 from controller.platform_manager.daily_report_controller import ReportController
 import logging

@@ -1,5 +1,3 @@
-
-
 from flask import Blueprint, render_template, session, redirect, url_for, flash
 from controller.platform_manager.view_category_controller import ViewCategoryController
 import logging

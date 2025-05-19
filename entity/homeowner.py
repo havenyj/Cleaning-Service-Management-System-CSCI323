@@ -1,4 +1,3 @@
-# entity/homeowner.py
 from db_config import get_connection
 
 class Homeowner:

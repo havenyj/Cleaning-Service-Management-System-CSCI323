@@ -1,4 +1,3 @@
-# boundary/user_admin/view_suspended_accounts_boundary.py
 from flask import Blueprint, render_template, session, redirect, url_for, flash
 from entity.user_account import UserAccount
 

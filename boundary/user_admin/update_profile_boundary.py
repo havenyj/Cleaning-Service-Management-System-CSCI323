@@ -1,6 +1,3 @@
-
-
-# boundary/user_admin/update_profile_boundary.py
 from flask import Blueprint, render_template, request, flash, redirect, url_for, session
 from controller.user_admin.update_profile_controller import UpdateProfileController
 from entity.user_profile import UserProfile

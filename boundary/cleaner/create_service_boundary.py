@@ -1,5 +1,3 @@
-
-
 from flask import Blueprint, render_template, request, redirect, url_for, flash, session
 from controller.cleaner.create_service_controller import CreateServiceController
 import logging

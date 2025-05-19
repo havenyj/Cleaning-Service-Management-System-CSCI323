@@ -1,5 +1,4 @@
 from flask import Blueprint, redirect, url_for
-
 import logging
 
 logger = logging.getLogger(__name__)

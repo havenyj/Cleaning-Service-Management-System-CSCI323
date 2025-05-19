@@ -1,4 +1,3 @@
-# controller/user_admin/suspend_account_controller.py
 from entity.user_account import UserAccount
 
 class SuspendAccountController:

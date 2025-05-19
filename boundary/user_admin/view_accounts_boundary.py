@@ -1,5 +1,3 @@
-
-
 from flask import Blueprint, render_template, session, redirect, url_for, flash
 from controller.user_admin.view_accounts_controller import ViewAccountsController
 import logging

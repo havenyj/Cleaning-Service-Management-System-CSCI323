@@ -1,4 +1,3 @@
-
 from flask import Blueprint, redirect, request, flash, url_for, session
 from controller.platform_manager.suspend_category_controller import SuspendCategoryController
 import logging

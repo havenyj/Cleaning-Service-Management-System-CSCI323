@@ -1,5 +1,3 @@
-
-
 from db_config import get_connection
 import mysql.connector
 import logging

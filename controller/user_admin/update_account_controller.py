@@ -1,4 +1,3 @@
-
 from entity.user_account import UserAccount
 import logging
 

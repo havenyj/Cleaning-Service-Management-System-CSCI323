@@ -1,4 +1,3 @@
-
 from flask import Blueprint, render_template, session, redirect, url_for, flash
 from entity.category import Category
 from controller.platform_manager.retrieve_category_controller import RetrieveCategoryController

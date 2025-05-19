@@ -1,4 +1,3 @@
-# controller/platform_manager/report_controller.py
 from entity.platform_manager import PlatformManager
 import logging
 

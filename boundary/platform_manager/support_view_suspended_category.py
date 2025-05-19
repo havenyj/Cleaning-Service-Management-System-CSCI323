@@ -1,5 +1,3 @@
-# boundary/platform_manager/view_suspended_category_boundary.py
-
 from flask import Blueprint, render_template, session, redirect, url_for, flash
 from controller.platform_manager.suspend_category_controller import SuspendCategoryController
 import logging

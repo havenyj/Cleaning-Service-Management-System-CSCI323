@@ -1,4 +1,3 @@
-# boundary/cleaner/view_service_details_boundary.py
 from flask import Blueprint, render_template, session, redirect, url_for, flash
 from controller.cleaner.view_service_controller import ViewCleanerServicesController
 import logging

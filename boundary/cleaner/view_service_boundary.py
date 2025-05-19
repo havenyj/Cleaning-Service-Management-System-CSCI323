@@ -1,5 +1,3 @@
-# boundary/cleaner/cleaner_dashboard.py
-
 from flask import Blueprint, render_template, session, redirect, url_for, flash
 from controller.cleaner.view_service_controller import ViewCleanerServicesController
 from support_functions.support_functions import get_services_by_cleaner
