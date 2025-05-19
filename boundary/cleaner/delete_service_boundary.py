@@ -9,7 +9,7 @@ delete_service_bp = Blueprint('delete_service', __name__)
 @delete_service_bp.route('/delete_service/<int:service_id>', methods=['POST'])
 def delete(service_id):
     logging.info("delete called")
-    cleaner_id = request.form.get('cleaner_id')  # optional, for ownership check
+    cleaner_id = request.form.get('cleaner_id') 
     controller = DeleteServiceController()
     controller.delete_service(service_id)
 

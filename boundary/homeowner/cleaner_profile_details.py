@@ -1,5 +1,3 @@
-
-
 from flask import Blueprint, render_template, request, session, redirect, url_for
 from controller.homeowner.cleaner_details import ViewCleanerProfileController
 import logging

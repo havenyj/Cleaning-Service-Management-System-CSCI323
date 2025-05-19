@@ -1,6 +1,3 @@
-
-
-
 from entity.service import Service
 import logging
 

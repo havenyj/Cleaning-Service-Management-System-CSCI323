@@ -1,4 +1,3 @@
-
 from entity.service import Service
 
 class HomeownerViewHistoryController:
